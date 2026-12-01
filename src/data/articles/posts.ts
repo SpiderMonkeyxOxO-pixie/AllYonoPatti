@@ -2128,6 +2128,100 @@ export const posts: Article[] = [
     ],
   },
   {
+    slug: "spin-dost-game-launch",
+    title: "Spin Dost: Is It Another Teen Patti App? Launch Date and Download Status",
+    seoTitle: "Spin Dost — Launch Date, Download Link & What Teen Patti Players Should Know",
+    description:
+      "Spin Dost launched 1 Dec 2026 on the Yono network. What's confirmed about its download link, and why its game type is genuinely unclear from branding alone.",
+    category: "Legal and Industry Updates",
+    featuredImage: "/images/blog/spin-dost-game-launch.webp",
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    relatedSlugs: ["rush-gala-game-launch", "teen-patti-and-indian-online-gaming-awareness"],
+    sections: [
+      {
+        paragraphs: [
+          "Short answer: it's genuinely unclear. Spin Dost launched on 1 December 2026 at 8:00 AM IST as the newest app in the Yono network — the same network that hosts several Teen Patti apps tracked on this site — and its download link is live now. See our [Spin Dost directory page](/games/spin-dost) for it. Whether it plays like Teen Patti, rummy, or a spin/slots format isn't something its name or logo settles on its own.",
+          "This page covers what's actually confirmed about Spin Dost: the launch, the download link, and an honest account of everything else, including the question most Teen Patti readers will have — is this just another card game under a different name?",
+        ],
+      },
+      {
+        heading: "What Is Spin Dost?",
+        paragraphs: [
+          "Spin Dost's branding is a gold-and-green casino-marquee wordmark built around a poker-chip icon with a spade on its face. A spade is traditionally a card-game symbol — the kind you'd expect on a Teen Patti or rummy app — but the 'Spin' half of the name and the marquee-reel presentation point just as plausibly to a slots or spinning-wheel format. Nothing in the public branding breaks the tie, and this directory hasn't installed the app to check for itself.",
+          "Because of that, Spin Dost is listed here under a provisional 'Spin-style platform' category — the closest guess the name and logo support — rather than anything more specific. Treat that classification as a guess, not a confirmed fact.",
+        ],
+      },
+      {
+        heading: "Launch and Download Status",
+        table: {
+          headers: ["Detail", "Status"],
+          rows: [
+            ["App name", "Spin Dost"],
+            ["Category", "Spin-style platform (best guess from branding; unconfirmed)"],
+            ["Launch", "1 December 2026, 8:00 AM IST — live"],
+            ["Download link", "Live — see our [Spin Dost directory page](/games/spin-dost)"],
+            ["Welcome bonus", "Not yet confirmed"],
+            ["Minimum deposit", "Not yet confirmed"],
+            ["Minimum withdrawal", "Not yet confirmed"],
+          ],
+        },
+      },
+      {
+        heading: "Does This Affect Your Teen Patti App?",
+        paragraphs: [
+          "No, regardless of how its genre question gets resolved. Spin Dost registers its own account, tracks its own promo codes, and ships on its own update cycle — none of that touches any Teen Patti or rummy app already on your phone from this network. A new install here won't move your balance, revoke a bonus, or reset a referral code anywhere else.",
+        ],
+      },
+      {
+        heading: "Card Game or Spin Format — We Don't Know Yet",
+        paragraphs: [
+          "Unlike some recent launches in this network where the game lineup was stated plainly in the operator's own listing, Spin Dost's genre is a genuine open question from the outside looking in. If it turns out to be a Teen Patti or rummy title, the 'skill game' legal reasoning Indian courts have applied to those card formats could be relevant to it. If it's a spin or slots format instead, that reasoning typically doesn't carry over, since chance-based games don't involve the same kind of player decision-making. This directory isn't guessing which one applies until the app itself clarifies it.",
+        ],
+      },
+      {
+        heading: "Bonus and Deposit Terms",
+        paragraphs: [
+          "No welcome bonus, minimum deposit, minimum withdrawal, or app size has been confirmed for Spin Dost. As with the game type itself, these details await either an operator listing or a hands-on review from this directory.",
+        ],
+      },
+      {
+        heading: "Before You Install: Where the Law Stands",
+        paragraphs: [
+          "Online money games have been prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Because Spin Dost's game type isn't confirmed, its legal classification isn't settled either — anyone considering it should check its current status and their own state's rules before depositing any money.",
+          "A few checks are worth doing before you touch the install button on any new app like this one: get it only through the link the operator itself provides, look over what permissions it's asking for on setup, and read through the withdrawal terms rather than assuming they match what you've seen elsewhere.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is Spin Dost a Teen Patti app?",
+        answer:
+          "It's genuinely unclear. Spin Dost's branding mixes a card-game spade icon with 'Spin'-style marquee-reel presentation, and this directory hasn't installed the app to confirm either way.",
+      },
+      {
+        question: "Will installing Spin Dost affect my Teen Patti app?",
+        answer:
+          "No. It keeps its own login, its own promo codes, and updates on its own schedule, so nothing about an existing Teen Patti or rummy install from this network changes when you add it.",
+      },
+      {
+        question: "When did Spin Dost launch?",
+        answer:
+          "1 December 2026, 8:00 AM IST. The download link went live at that time — find it on our [Spin Dost directory page](/games/spin-dost).",
+      },
+      {
+        question: "Does Spin Dost have a confirmed welcome bonus?",
+        answer:
+          "Not yet. No figure for the welcome bonus, minimum deposit, or minimum withdrawal has surfaced from the operator so far — we'll add it here the moment one does.",
+      },
+      {
+        question: "What kind of game is Spin Dost?",
+        answer:
+          "Unconfirmed. Its branding points partly toward card games (a spade icon) and partly toward a spin/slots format (its name and marquee-reel styling); this directory hasn't tested the app to settle which it is.",
+      },
+    ],
+  },
+  {
     slug: "jaiho-spin-promo-code",
     title:
       "Jaiho Spin Promo Code Status — and Why It's Not the Same App as Jaiho Rummy",

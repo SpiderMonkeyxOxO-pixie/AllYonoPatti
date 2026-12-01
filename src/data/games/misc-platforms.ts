@@ -313,4 +313,29 @@ export const miscPlatforms: GameEntry[] = [
     publishedAt: "2026-11-23",
     updatedAt: "2026-11-23",
   }),
+  defineGame({
+    name: "Spin Dost",
+    slug: "spin-dost",
+    downloadUrl: "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
+    // Best guess from the branding alone — a gold-and-green casino-marquee
+    // wordmark with a poker-chip/spade icon doesn't clearly point to one
+    // genre, so "Spin-style platform" is a guess, not a confirmed category.
+    category: "Spin-style platform",
+    shortDescription:
+      "Spin Dost launched 1 December 2026 on the Yono network; whether it's a Teen Patti, rummy, or spin/slots title is genuinely unconfirmed from its branding alone.",
+    fullDescription:
+      "Spin Dost launched on 1 December 2026 at 8:00 AM IST with a working download link. Its gold-and-green casino-marquee wordmark and poker-chip icon with a spade on its face don't point clearly to one genre over another — a spade is a traditional card-game symbol, but the 'Spin' name and marquee-reel styling point just as plausibly to a slots or wheel format. This directory hasn't installed or tested the app to resolve the contradiction, so no welcome bonus, promo code, minimum deposit, minimum withdrawal, or app size has been independently confirmed either.",
+    informationalStatus:
+      "Spin Dost launched 1 December 2026. This is a newly added listing — features, terms, and safety details are based on the operator's own branding and have not yet been independently confirmed.",
+    // Not reviewed: genuinely unknown whether this app's own copy documents
+    // Teen Patti content. Must not default to "none" — see TeenPattiRelevance.
+    teenPattiRelevance: "unknown",
+    tags: ["newly-launched"],
+    featured: true,
+    safetyNotes:
+      "This app launched today. No package name, permissions, or signing certificate have been independently checked yet — verify before installing.",
+    relatedArticleSlugs: ["spin-dost-game-launch"],
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+  }),
 ];
