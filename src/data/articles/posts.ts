@@ -2648,6 +2648,9 @@ export const posts: Article[] = [
     description:
       "\"Teen Patti Master\" promo code searches get messy fast because it isn't one app. What checking app-store listings directly found, and how to find your own app's real code.",
     category: "Promo-Code Awareness",
+    featuredImage: "/images/blog/teen-patti-master-promo-code.webp",
+    featuredImageAlt:
+      "Three smartphone mockups showing different card-game app variations, illustrating confusion between several unrelated apps sharing a similar name",
     publishedAt: "2026-12-02",
     updatedAt: "2026-12-02",
     relatedSlugs: [
