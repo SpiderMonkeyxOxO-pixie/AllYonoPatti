@@ -339,6 +339,20 @@ export default async function PromoPage({ params }: PageProps) {
         </Link>
       </section>
 
+      {/* Cross-link to the all-apps promo-code hub, for anyone looking for
+          more than just this one app's status */}
+      <p className="mt-6 text-sm text-slate-600">
+        Looking for a different app&apos;s code, or the status of every Yono
+        app at once?{" "}
+        <Link
+          href="/blog/all-yono-promo-codes"
+          className="font-medium text-brand-700 underline hover:text-brand-800"
+        >
+          See all Yono promo codes in one place
+        </Link>
+        .
+      </p>
+
       <FaqSection items={buildPromoFaqs(game)} />
 
       <p className="mt-10 border-t border-slate-200 pt-4 text-xs text-slate-500">
