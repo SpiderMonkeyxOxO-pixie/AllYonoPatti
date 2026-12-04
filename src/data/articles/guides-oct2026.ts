@@ -1618,7 +1618,8 @@ export const guidesOct2026: Article[] = [
     "relatedSlugs": [
       "teen-patti-rules",
       "teen-patti-terms",
-      "how-to-identify-fake-teen-patti-apps"
+      "how-to-identify-fake-teen-patti-apps",
+      "jaiho-arcade-promo-code"
     ],
     "sections": [
       {
@@ -1749,6 +1750,10 @@ export const guidesOct2026: Article[] = [
       {
         "question": "Does AllYonoPatti operate Jaiho Play?",
         "answer": "No. AllYonoPatti is an independent site that explains Teen Patti and documents platforms. It does not run any app."
+      },
+      {
+        "question": "Is Jaiho Play the same app as Jaiho Arcade?",
+        "answer": "No. They're separate apps in the Jaiho family — Jaiho Play has confirmed Teen Patti and rummy tables at launch, while Jaiho Arcade is a casual arcade-style app without a confirmed Teen Patti offering. See [Jaiho Arcade: Promo Code Status & How It's Different from Jaiho Rummy, Slot, and Spin](/blog/jaiho-arcade-promo-code) for that app's own promo-code details."
       }
     ]
   },

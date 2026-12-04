@@ -123,6 +123,7 @@ export const jaihoFamily: GameEntry[] = [
       "Jaiho Arcade rounds out the family with short-session games — the kind you open for a few minutes rather than a long evening. Reports place familiar card options in its lobby too, but the arcade titles are the differentiator from its siblings. As with all arcade-style apps here, rotating mini-games make older reviews unreliable guides to the current catalogue. Operator and reward mechanics are awaiting review.",
     tags: ["jaiho", "arcade", "casual"],
     relatedGameSlugs: ["yono-arcade", "jaiho-spin", "spin-crush"],
+    relatedArticleSlugs: ["jaiho-arcade-promo-code"],
   }),
   defineGame({
     name: "Jaiho Play",

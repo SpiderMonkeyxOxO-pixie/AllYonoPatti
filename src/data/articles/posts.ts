@@ -15,7 +15,11 @@ export const posts: Article[] = [
     featuredImage: "/images/blog/jaiho-slot-promo-code.webp",
     publishedAt: "2026-10-31",
     updatedAt: "2026-10-31",
-    relatedSlugs: ["jeet-spin-game-launch", "why-a-promo-code-may-not-work"],
+    relatedSlugs: [
+      "jeet-spin-game-launch",
+      "jaiho-arcade-promo-code",
+      "why-a-promo-code-may-not-work",
+    ],
     sections: [
       {
         paragraphs: [
@@ -68,6 +72,11 @@ export const posts: Article[] = [
         question: "Is Jaiho Slot a Teen Patti game?",
         answer:
           "No — it's a reel/slots format. It's tracked here because of its shared Jaiho network branding with other apps already covered on this site.",
+      },
+      {
+        question: "Where do I find Jaiho Arcade's promo code status instead?",
+        answer:
+          "See [Jaiho Arcade: Promo Code Status & How It's Different from Jaiho Rummy, Slot, and Spin](/blog/jaiho-arcade-promo-code), which covers that app separately from this page.",
       },
     ],
   },
@@ -2235,7 +2244,11 @@ export const posts: Article[] = [
       "Spin wheel icon beside a rummy card hand icon, illustrating Jaiho Spin as a distinct app from Jaiho Rummy",
     publishedAt: "2026-11-26",
     updatedAt: "2026-11-26",
-    relatedSlugs: ["jaiho-slot-promo-code", "why-a-promo-code-may-not-work"],
+    relatedSlugs: [
+      "jaiho-slot-promo-code",
+      "jaiho-arcade-promo-code",
+      "why-a-promo-code-may-not-work",
+    ],
     sections: [
       {
         paragraphs: [
@@ -2293,6 +2306,100 @@ export const posts: Article[] = [
         question: "Where do I find Jaiho Slot's promo code status instead?",
         answer:
           "See [Jaiho Slot: Promo Code Status & What to Know](/blog/jaiho-slot-promo-code), which covers that app separately from this page.",
+      },
+      {
+        question: "Where do I find Jaiho Arcade's promo code status instead?",
+        answer:
+          "See [Jaiho Arcade: Promo Code Status & How It's Different from Jaiho Rummy, Slot, and Spin](/blog/jaiho-arcade-promo-code), which covers that app separately from this page.",
+      },
+    ],
+  },
+  {
+    slug: "jaiho-arcade-promo-code",
+    title:
+      "Jaiho Arcade: Promo Code Status & How It's Different from Jaiho Rummy, Slot, and Spin",
+    seoTitle:
+      "Jaiho Arcade Promo Code — Current Status & How It Differs From Jaiho Rummy, Slot & Spin",
+    description:
+      "Jaiho Arcade's promo code status, confirmed separate from Jaiho Rummy, Jaiho Slot, and Jaiho Spin despite the shared branding — what's verified, what isn't, and where each app's own page is.",
+    category: "Promo-Code Awareness",
+    featuredImage: "/images/blog/jaiho-arcade-promo-code.webp",
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    relatedSlugs: [
+      "jaiho-slot-promo-code",
+      "jaiho-spin-promo-code",
+      "jaiho-play-teen-patti-check",
+      "why-a-promo-code-may-not-work",
+    ],
+    sections: [
+      {
+        paragraphs: [
+          "Jaiho Arcade is the casual-games entry in the Jaiho family of apps, separate from Jaiho Rummy, Jaiho Slot, and Jaiho Spin despite the shared branding and similar app names. Download it from jaihoarcade48.com. This page covers Jaiho Arcade's own promo code status — not Jaiho Rummy's, not Jaiho Slot's, not Jaiho Spin's — because the four are easy to confuse and each has its own listing, download link, and promo-codes page on this site.",
+        ],
+      },
+      {
+        heading: "Jaiho Arcade Is Not Jaiho Rummy, Jaiho Slot, Jaiho Spin, or Jaiho Play",
+        paragraphs: [
+          "All five carry the Jaiho name, but they are separate apps with separate download links. Jaiho Rummy centers on Indian rummy formats, with Teen Patti-style tables mentioned alongside them — see the [Jaiho Rummy profile](/games/jaiho-rummy) and its [promo-code page](/promo-codes/jaiho-rummy). Jaiho Slot is a reel-focused slots app, covered separately in [Jaiho Slot: Promo Code Status & What to Know](/blog/jaiho-slot-promo-code). Jaiho Spin is a wheel-and-reel app, covered separately in [Jaiho Spin Promo Code Status — and Why It's Not the Same App as Jaiho Rummy](/blog/jaiho-spin-promo-code). Jaiho Play is the family's newest app, with confirmed Teen Patti and rummy tables at launch — see [Jaiho Play Teen Patti: What to Check at the Table](/guides/jaiho-play-teen-patti-check). Jaiho Arcade is none of those — it's built around short, quick-session arcade-style titles rather than rummy's full-hand card play, a slots reel grid, a spin wheel, or Jaiho Play's confirmed card-table mix. If you were after Jaiho Rummy, Jaiho Slot, Jaiho Spin, or Jaiho Play specifically, those links take you to the right page; everything below is about Jaiho Arcade.",
+        ],
+      },
+      {
+        heading: "No Jaiho Arcade Promo Code Is on Record Yet",
+        paragraphs: [
+          "As of this report, AllYonoPatti.com has not independently verified a promo code for Jaiho Arcade. The [Jaiho Arcade promo-code page](/promo-codes/jaiho-arcade) tracks its status and will show a recorded code once one has been supplied and checked — it is never filled with an invented value in the meantime.",
+        ],
+      },
+      {
+        heading: "Where Jaiho Arcade Fits",
+        paragraphs: [
+          "Jaiho Arcade rounds out the family with short-session games — the kind you open for a few minutes rather than a long evening. Reports place familiar card options in its lobby too, but unlike some of its siblings, Jaiho Arcade's own descriptions don't name Teen Patti specifically; they mention card options only in general terms. As with all arcade-style apps tracked here, rotating mini-games make older reviews unreliable guides to the current catalogue. Nothing about this app's operator or game catalogue has been independently confirmed for this listing.",
+        ],
+      },
+      {
+        heading: "Is Jaiho Arcade Relevant to Teen Patti Players?",
+        paragraphs: [
+          "Not confirmed either way. Jaiho Arcade's own descriptions mention familiar card options in its lobby only in general terms, without naming Teen Patti the way Jaiho Rummy and Jaiho Play do. It's covered here because it shares the Jaiho network branding with those apps and with Jaiho Slot and Jaiho Spin — all already tracked on this site — and leaving one entry out of that lineup would make the directory incomplete rather than more focused.",
+        ],
+      },
+      {
+        heading: "How Promo Codes Work Across the Jaiho Network",
+        paragraphs: [
+          "A promo or referral code in this app segment is typically a shareable string entered during sign-up, not a private credential, and the operator can change or retire it on its own schedule. AllYonoPatti.com records a code and the date it was last checked once it can be verified through a traceable source; see [how promo codes usually work](/blog/how-promo-codes-usually-work) and [why a promo code may not work](/blog/why-a-promo-code-may-not-work) for the background that applies to every app tracked here, Jaiho Arcade included.",
+        ],
+      },
+      {
+        heading: "Safety Note",
+        paragraphs: [
+          'Treat any "exclusive" Jaiho Arcade code that asks for money, an OTP, a password, or a bank detail as a scam attempt, not a promo offer — a real code never requires a payment or a credential to redeem. This directory holds every app it covers to that same line. For more on spotting imitation apps and listings, see [how to identify fake Teen Patti apps](/blog/how-to-identify-fake-teen-patti-apps).',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is there a Jaiho Arcade promo code right now?",
+        answer:
+          "Not confirmed. AllYonoPatti.com has not verified a working Jaiho Arcade code, and the [promo-code page for Jaiho Arcade](/promo-codes/jaiho-arcade) will show one only once it has been supplied and checked.",
+      },
+      {
+        question: "Is Jaiho Arcade the same app as Jaiho Rummy, Jaiho Slot, or Jaiho Spin?",
+        answer:
+          "No. They share the Jaiho name but are separate apps with separate download links — Jaiho Rummy is a rummy-format app, Jaiho Slot is a reel-focused slots app, and Jaiho Spin is a wheel-and-reel app, while Jaiho Arcade is a casual arcade-style app. Each has its own profile and promo-code page on this site.",
+      },
+      {
+        question: "Is Jaiho Arcade a Teen Patti game?",
+        answer:
+          "Not confirmed. Its own descriptions mention familiar card options in its lobby only in general terms, without naming Teen Patti specifically the way Jaiho Rummy and Jaiho Play do. It's tracked here because of its shared Jaiho network branding with apps already covered on this site.",
+      },
+      {
+        question: "Where do I find Jaiho Slot's or Jaiho Spin's promo code status instead?",
+        answer:
+          "See [Jaiho Slot: Promo Code Status & What to Know](/blog/jaiho-slot-promo-code) and [Jaiho Spin Promo Code Status — and Why It's Not the Same App as Jaiho Rummy](/blog/jaiho-spin-promo-code), which cover those apps separately from this page.",
+      },
+      {
+        question: "What about Jaiho Play's promo code status?",
+        answer:
+          "See [Jaiho Play Teen Patti: What to Check at the Table](/guides/jaiho-play-teen-patti-check), which covers that app's confirmed Teen Patti and rummy tables plus its own promo-code details separately from this page.",
       },
     ],
   },
