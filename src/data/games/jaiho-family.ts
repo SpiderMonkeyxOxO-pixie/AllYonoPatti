@@ -59,6 +59,16 @@ export const jaihoFamily: GameEntry[] = [
       "Jaiho Slot sits next to Jaiho 777 in the family line-up, and the distinction between the two is not well documented — both are described as slots-first apps with overlapping game types. If you are comparing them, be aware that third-party pages often mix screenshots and details from one into articles about the other. Nothing about this app's operator or game catalogue has been independently confirmed for this listing.",
     tags: ["jaiho", "slots"],
     relatedGameSlugs: ["jaiho-777", "yono-slots", "ind-slots"],
+    // Title/meta override: GSC showed "jaiho slots promo code" (89 impr,
+    // pos 8.3) landing on /promo-codes/jaiho-rummy instead of this page's
+    // own /promo-codes/jaiho-slot — cannibalization by the generic
+    // jaiho-rummy title winning this page's own branded query. This
+    // override sharpens the promo page toward that exact query, honest
+    // about no code being on record (promoStatus defaults to
+    // awaiting-review).
+    promoMetaTitle: "Jaiho Slots Promo Code: What's Confirmed So Far",
+    promoMetaDescription:
+      "Jaiho Slots promo code status, checked and explained: no code is currently on record, what that means, and what a future code may include.",
   }),
   defineGame({
     name: "Jaiho Spin",
@@ -124,6 +134,17 @@ export const jaihoFamily: GameEntry[] = [
     tags: ["jaiho", "arcade", "casual"],
     relatedGameSlugs: ["yono-arcade", "jaiho-spin", "spin-crush"],
     relatedArticleSlugs: ["jaiho-arcade-promo-code"],
+    // Title/meta override: GSC showed "jaiho arcade promo code" (20 impr,
+    // pos 8.9) and "jaihoarcode" (21 impr, pos 9.0) landing on
+    // /promo-codes/jaiho-rummy instead of this page's own
+    // /promo-codes/jaiho-arcade — cannibalization by the generic
+    // jaiho-rummy title winning this page's own branded queries. This
+    // override sharpens the promo page toward those exact queries, honest
+    // about no code being on record (promoStatus defaults to
+    // awaiting-review).
+    promoMetaTitle: "Jaiho Arcade Promo Code: What's Confirmed So Far",
+    promoMetaDescription:
+      "Jaiho Arcade promo code status, checked and explained: no code is currently on record, what that means, and what a future code may include.",
   }),
   defineGame({
     name: "Jaiho Play",
