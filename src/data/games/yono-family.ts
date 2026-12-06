@@ -88,6 +88,9 @@ export const yonoFamily: GameEntry[] = [
       "Where Yono Games spreads across genres, Yono Slots narrows down to reel-based play. Public descriptions mention a catalogue of slot-machine-style games with themed variations, and some listings mention card tables on the side. Because slots-style apps in this family look very similar to one another, double-check that any review, tutorial, or promo you read actually refers to this exact app. Operator and licensing details are awaiting review.",
     tags: ["yono", "slots"],
     relatedGameSlugs: ["yono-777", "ind-slots", "saga-slots", "slots-winner"],
+    promoMetaTitle: "Yono Slots Promo Code: What's Confirmed So Far",
+    promoMetaDescription:
+      "Yono Slots promo code status, checked and explained: no code is currently on record, what that means, and what a future code may include.",
   }),
   defineGame({
     name: "Yono Arcade",

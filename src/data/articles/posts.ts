@@ -81,6 +81,82 @@ export const posts: Article[] = [
     ],
   },
   {
+    slug: "yono-slots-promo-code",
+    title: "Yono Slots: Promo Code Status & What to Know",
+    seoTitle: "Yono Slots Promo Code — Current Status & How It Differs From the Yono Card Apps",
+    description:
+      "Yono Slots' promo code status, where it fits in the Yono family of apps, and why it's not a Teen Patti game — with what's confirmed and what isn't.",
+    category: "Promo-Code Awareness",
+    featuredImage: "/images/blog/yono-slots-promo-code.webp",
+    featuredImageAlt: "A gold slot-machine reel icon set apart from a faded stack of playing cards",
+    publishedAt: "2026-12-06",
+    updatedAt: "2026-12-06",
+    relatedSlugs: [
+      "jaiho-slot-promo-code",
+      "dhangame-yono-network",
+      "why-a-promo-code-may-not-work",
+    ],
+    sections: [
+      {
+        paragraphs: [
+          "Yono Slots is the dedicated reel-and-jackpot app in the Yono family — narrower in scope than Yono Games or Yono Arcade, which both report Teen Patti-style tables alongside their other content. Download it from uonoslots.fun. This page covers its promo code status and the one distinction worth knowing if you're comparing it against the Teen Patti apps tracked on this site.",
+        ],
+      },
+      {
+        heading: "No Yono Slots Promo Code Is on Record Yet",
+        paragraphs: [
+          "As of this report, AllYonoPatti.com has not independently verified a promo code for Yono Slots. If a code is circulating anywhere outside the app's own sign-up screen, treat it as unconfirmed.",
+        ],
+      },
+      {
+        heading: "Where Yono Slots Fits",
+        paragraphs: [
+          "Public descriptions of Yono Slots mention a catalogue of slot-machine-style games with themed variations, and some listings mention card tables on the side — but nothing in its own copy names Teen Patti specifically, unlike Yono 777, Yono Arcade, and Yono Games, which each report Teen Patti-style tables as a documented part of their lobby. That makes Yono Slots the one app in this family where a reel/slots format is the whole story, not just the headline feature. Operator and licensing details are awaiting review.",
+        ],
+      },
+      {
+        heading: "How Promo Codes Work Across This Network",
+        paragraphs: [
+          "A promo or referral code here is typically a shareable string entered at sign-up, not a private credential, and the platform can change it on its own schedule. AllYonoPatti.com records a code and its last-checked date once it can be verified through a traceable source — we don't generate, issue, or guarantee any code ourselves.",
+        ],
+      },
+      {
+        heading: "Is Yono Slots Relevant to Teen Patti Players?",
+        paragraphs: [
+          "Not directly — it's a reel/slots format with no Teen Patti tables documented anywhere in its own listings, which sets it apart from its own siblings (Yono 777, Yono Arcade, Yono Games) where card tables are at least a reported secondary feature. It's covered here because it shares Yono family branding with apps already tracked on this site, and readers comparing Yono-branded apps often want the full picture, including the ones that turn out not to be card games at all.",
+        ],
+      },
+      {
+        heading: "Safety Note",
+        paragraphs: [
+          "Never pay money or share an OTP, password, or bank detail in exchange for an \"exclusive\" Yono Slots code. That pattern is a common scam, not a legitimate promo mechanic — the same standard applied to every app tracked here.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is there a Yono Slots promo code right now?",
+        answer:
+          "No, not yet confirmed. This page will be updated once a code can be independently verified.",
+      },
+      {
+        question: "Does Yono Slots have Teen Patti tables like Yono Arcade or Yono Games?",
+        answer:
+          "No — nothing in Yono Slots' own listings names Teen Patti specifically, unlike its siblings Yono 777, Yono Arcade, and Yono Games, which each report card tables as part of their lobby.",
+      },
+      {
+        question: "Is Yono Slots part of the same network as the Teen Patti apps on this site?",
+        answer:
+          "Yes — it's tracked here because it shares Yono family branding with Teen Patti apps already covered on this site, even though its own gameplay is reel/slots only.",
+      },
+      {
+        question: "Where do I find Yono Arcade's or Yono Rummy's promo code status instead?",
+        answer:
+          "See the [promo codes directory](/promo-codes) for every tracked Yono-family app's current status.",
+      },
+    ],
+  },
+  {
     slug: "jeet-spin-game-launch",
     title: "Jeet Spin Game: Launch Date, Download Status & What Teen Patti Players Should Know",
     seoTitle: "Jeet Spin Game — Launch Date, Download & Details for Teen Patti Players",
