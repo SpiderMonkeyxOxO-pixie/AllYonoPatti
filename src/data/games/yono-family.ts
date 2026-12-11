@@ -56,6 +56,13 @@ export const yonoFamily: GameEntry[] = [
     safetyNotes:
       "Multi-game hubs change their catalogues frequently. A review that praised or criticised the app months ago may describe a different set of games than the one you would see today.",
     relatedGameSlugs: ["yono-rummy", "yono-arcade", "yono-vip", "maha-games"],
+    // Title/meta override: "yono all games promo code" ranks pos 23.1 on
+    // the generic template — a near-miss query close enough to climb with a
+    // sharper promo title, honest about no code being on record
+    // (promoStatus defaults to awaiting-review).
+    promoMetaTitle: "Yono Games Promo Code: What's Confirmed So Far",
+    promoMetaDescription:
+      "Yono Games promo code status, checked and explained: no code is currently on record, what that means, and what a future code may include.",
   }),
   defineGame({
     name: "Yono 777",
@@ -73,6 +80,14 @@ export const yonoFamily: GameEntry[] = [
     teenPattiRelevance: "mode",
     tags: ["yono", "slots", "777"],
     relatedGameSlugs: ["yono-slots", "jaiho-777", "yn-777"],
+    // Title/meta override: "yono777 promo code" (pos 11.1) and "yono 777
+    // promo code" (pos 16.1) are both near-miss queries on the generic
+    // template — a sharper promo title should help both variants, honest
+    // about no code being on record (promoStatus defaults to
+    // awaiting-review).
+    promoMetaTitle: "Yono 777 Promo Code: What's Confirmed So Far",
+    promoMetaDescription:
+      "Yono 777 promo code status, checked and explained: no code is currently on record, what that means, and what a future code may include.",
   }),
   defineGame({
     name: "Yono Slots",
