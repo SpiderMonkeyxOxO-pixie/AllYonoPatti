@@ -62,3 +62,16 @@ export function formatDate(iso: string): string {
     timeZone: "UTC",
   });
 }
+
+/**
+ * Per-app /promo-codes/[slug] pages allowed into Google's index. Empty by
+ * default: after the December 2026 spam update these pages shared one
+ * near-identical template (~94% pairwise text overlap) and duplicated each
+ * app's /games/[slug] page. Add a slug only once its promo page has been
+ * rewritten with genuinely unique content.
+ */
+export const INDEXABLE_PROMO_SLUGS: ReadonlySet<string> = new Set<string>([]);
+
+export function isIndexablePromoPage(slug: string): boolean {
+  return INDEXABLE_PROMO_SLUGS.has(slug);
+}

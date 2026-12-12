@@ -19,7 +19,7 @@ import {
   PROMO_CHANGE_NOTICE,
   promoStatusLabels,
 } from "@/lib/compliance";
-import { buildMetadata, formatDate } from "@/lib/seo";
+import { buildMetadata, formatDate, isIndexablePromoPage } from "@/lib/seo";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -53,6 +53,9 @@ export async function generateMetadata({
       `Current ${game.name} promo code status: ${promoStatusLabels[game.promoStatus]}. What a ${game.name} code may provide, eligibility conditions, and why codes stop working.`,
     path: `/promo-codes/${game.slug}`,
     image: game.featuredImage,
+    // Dec 2026 spam update: templated promo pages stay out of the index
+    // (still followable) until rewritten; see INDEXABLE_PROMO_SLUGS.
+    noindex: !isIndexablePromoPage(game.slug),
   });
 }
 

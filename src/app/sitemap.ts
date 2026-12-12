@@ -1,3 +1,4 @@
+import { isIndexablePromoPage } from "@/lib/seo";
 import type { MetadataRoute } from "next";
 import { blogPosts, guideArticles } from "@/data/articles";
 import { games } from "@/data/games";
@@ -37,11 +38,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       images: [absoluteUrl(game.logo)],
     },
-    {
-      url: absoluteUrl(`/promo-codes/${game.slug}`),
-      lastModified: new Date(game.updatedAt),
-      changeFrequency: "weekly" as const,
-    },
+    // Only indexable promo pages are listed (see INDEXABLE_PROMO_SLUGS).
+    ...(isIndexablePromoPage(game.slug)
+      ? [
+          {
+            url: absoluteUrl(`/promo-codes/${game.slug}`),
+            lastModified: new Date(game.updatedAt),
+            changeFrequency: "weekly" as const,
+          },
+        ]
+      : []),
   ]);
 
   const articleRoutes = [
