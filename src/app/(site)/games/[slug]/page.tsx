@@ -24,7 +24,7 @@ import {
   getModesDescription,
   getReportedFeatures,
 } from "@/lib/game-content";
-import { buildMetadata, formatDate } from "@/lib/seo";
+import { buildMetadata, formatDate, isIndexableGamePage } from "@/lib/seo";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -51,6 +51,9 @@ export async function generateMetadata({
     description: `Neutral directory information about ${game.name}: reported features of this ${game.category.toLowerCase()}, promo-code status, access guidance, and safety checks before installing.`,
     path: `/games/${game.slug}`,
     image: game.featuredImage,
+    // Dec 2026 spam update: templated game pages stay out of the index
+    // (still followable) until rewritten; see INDEXABLE_GAME_SLUGS.
+    noindex: !isIndexableGamePage(game.slug),
   });
 }
 

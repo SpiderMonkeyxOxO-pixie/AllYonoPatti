@@ -75,3 +75,18 @@ export const INDEXABLE_PROMO_SLUGS: ReadonlySet<string> = new Set<string>([]);
 export function isIndexablePromoPage(slug: string): boolean {
   return INDEXABLE_PROMO_SLUGS.has(slug);
 }
+
+/**
+ * Per-app /games/[slug] pages allowed into Google's index. Empty by default:
+ * these pages share one near-identical template (~80% pairwise text overlap,
+ * identical headings, 13-16 "not verified" hedges each). Add a slug only once
+ * its page has been rewritten with genuinely unique, first-hand content.
+ */
+export const INDEXABLE_GAME_SLUGS: ReadonlySet<string> = new Set<string>([]);
+
+export function isIndexableGamePage(slug: string): boolean {
+  return INDEXABLE_GAME_SLUGS.has(slug);
+}
+
+/** Fresh lastModified for noindexed URLs kept in the sitemap temporarily (Dec 2026 spam update). */
+export const NOINDEX_RECRAWL_LASTMOD = new Date("2026-12-12");

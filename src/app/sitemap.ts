@@ -1,4 +1,4 @@
-import { isIndexablePromoPage } from "@/lib/seo";
+import { isIndexableGamePage, isIndexablePromoPage, NOINDEX_RECRAWL_LASTMOD } from "@/lib/seo";
 import type { MetadataRoute } from "next";
 import { blogPosts, guideArticles } from "@/data/articles";
 import { games } from "@/data/games";
@@ -32,22 +32,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const gameRoutes = games.flatMap((game) => [
+    // Dec 2026 spam update: noindexed game and promo pages stay listed
+    // TEMPORARILY with a fresh lastModified so Google recrawls them and sees
+    // the noindex sooner. Drop non-indexable entries once GSC shows them as
+    // "Excluded by noindex" (target: early January 2027).
     {
       url: absoluteUrl(`/games/${game.slug}`),
-      lastModified: new Date(game.updatedAt),
+      lastModified: isIndexableGamePage(game.slug) ? new Date(game.updatedAt) : NOINDEX_RECRAWL_LASTMOD,
       changeFrequency: "weekly" as const,
       images: [absoluteUrl(game.logo)],
     },
-    // Only indexable promo pages are listed (see INDEXABLE_PROMO_SLUGS).
-    ...(isIndexablePromoPage(game.slug)
-      ? [
-          {
-            url: absoluteUrl(`/promo-codes/${game.slug}`),
-            lastModified: new Date(game.updatedAt),
-            changeFrequency: "weekly" as const,
-          },
-        ]
-      : []),
+    {
+      url: absoluteUrl(`/promo-codes/${game.slug}`),
+      lastModified: isIndexablePromoPage(game.slug) ? new Date(game.updatedAt) : NOINDEX_RECRAWL_LASTMOD,
+      changeFrequency: "weekly" as const,
+    },
   ]);
 
   const articleRoutes = [
