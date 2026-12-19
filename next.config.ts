@@ -56,6 +56,11 @@ const nextConfig: NextConfig = {
     // for the same "teen patti rules"/"variant rules" query intent).
     return [
       {
+        source: "/blog/dhan-game-launch-details",
+        destination: "/blog/dhangame-yono-network",
+        permanent: true,
+      },
+      {
         source: "/guides/joker-teen-patti-rules",
         destination: "/guides/teen-patti-rules#joker",
         permanent: true,

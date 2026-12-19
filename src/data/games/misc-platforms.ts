@@ -26,7 +26,6 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "777 Game",
     slug: "777-game",
-    downloadUrl: "https://www.777game2.com/?code=H53WZ731GKT&t=1781948890",
     aliases: ["777Game"],
     category: "Slots-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -58,7 +57,6 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Bet 213",
     slug: "bet-213",
-    downloadUrl: "https://www.bet213app.com/?code=2QTMHNTC4J9&t=1781949147",
     aliases: ["Bet213"],
     category: "Multi-game platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.

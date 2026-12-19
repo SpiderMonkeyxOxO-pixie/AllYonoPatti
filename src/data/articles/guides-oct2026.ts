@@ -2112,12 +2112,12 @@ export const guidesOct2026: Article[] = [
     "slug": "teen-patti-legal-india-2025",
     "title": "Is Teen Patti Legal in India? The 2025 Rules",
     "seoTitle": "Is Teen Patti Legal in India? The 2025 Rules",
-    "description": "The Online Gaming Act, 2025 distinguishes prohibited money games from permitted skill/social games. Here's where Teen Patti sits — and why that answer isn't one-size-fits-all.",
+    "description": "Real-money online Teen Patti has been prohibited across India since 1 May 2026. Free versions without stakes are treated differently. Here is what the 2025 Act says.",
     "category": "Legal and Industry Updates",
     "featuredImage": "/images/blog/teen-patti-legal-india-2025.webp",
     "featuredImageAlt": "Gavel beside a smartphone showing a Teen Patti app, representing India's 2025 online gaming law",
     "publishedAt": "2026-10-26",
-    "updatedAt": "2026-10-26",
+    "updatedAt": "2026-12-19",
     "relatedSlugs": [
       "is-teen-patti-skill-or-chance",
       "teen-patti-and-indian-online-gaming-awareness",
@@ -2127,7 +2127,7 @@ export const guidesOct2026: Article[] = [
     "sections": [
       {
         "paragraphs": [
-          "There's no single yes/no answer. The Promotion and Regulation of Online Gaming Act, 2025 (in force since 1 May 2026) distinguishes between prohibited \"online money games\" and permitted skill-based or social games — and where a specific Teen Patti app falls depends on whether real money changes hands and how the app itself is classified, not on the fact that it's \"Teen Patti.\" Nothing here is legal advice."
+          "Online Teen Patti played for real money is prohibited across India. The Promotion and Regulation of Online Gaming Act, 2025, in force since 1 May 2026, bans online money games, meaning games where you pay money or other stakes expecting to win something of value. The ban applies whether a game is based on skill, chance or both. Free versions with no stakes and no cash winnings are treated differently. Nothing here is legal advice."
         ]
       },
       {
@@ -2136,13 +2136,13 @@ export const guidesOct2026: Article[] = [
           "The Act's core distinction is between:"
         ],
         "list": [
-          "Online money games — games played for stakes with the possibility of monetary winnings, which the Act restricts.",
-          "Online games (non-money) — including many skill-based and social games, which the Act treats differently."
+          "Online money games — games played for stakes with the expectation of winnings. The Act prohibits these, along with advertising them and processing payments for them.",
+          "Online social games — played for recreation or skill development, with no stakes and no monetary gain in return for stakes. A subscription or one-time access fee is allowed."
         ]
       },
       {
         "paragraphs": [
-          "Teen Patti itself, as a card game, has historically been argued in Indian courts to involve an element of skill (similar to rummy) rather than being purely chance-based — but that legal history predates the 2025 Act, and how individual apps are classified under the new framework is a separate, evolving question."
+          "Older arguments about whether Teen Patti is a game of skill or chance do not change this. The definition in the Act covers stakes games of either kind. You can read a plain summary at prsindia.org (PRS Legislative Research)."
         ]
       },
       {
@@ -2162,7 +2162,7 @@ export const guidesOct2026: Article[] = [
       {
         "heading": "What we're not saying",
         "paragraphs": [
-          "We're not telling you Teen Patti is legal or illegal for you specifically — that depends on the app, the stakes, and your jurisdiction, and is genuinely unsettled in places.",
+          "We have not classified any specific app, and this page does not cover playing cards in person, where state gambling laws apply. An app being available to download does not mean it is permitted.",
           "18+ only. This is informational content, not legal advice — consult a qualified professional for your specific situation."
         ]
       }
@@ -2170,11 +2170,11 @@ export const guidesOct2026: Article[] = [
     "faq": [
       {
         "question": "Does the 2025 Act ban Teen Patti outright?",
-        "answer": "No — it distinguishes between money games (restricted) and non-money/skill games (treated differently), so the answer depends on how a specific app operates, not the game's name."
+        "answer": "It bans online Teen Patti played for money or other stakes. It does not ban free versions with no stakes and no cash winnings."
       },
       {
         "question": "Is Teen Patti legally a game of skill or chance?",
-        "answer": "Indian courts have historically treated it similarly to rummy, with a skill-element argument, but this predates the 2025 Act and isn't a blanket legal guarantee for every app."
+        "answer": "Teen Patti is generally treated as a game of chance, because the cards dealt decide most outcomes. For online play with stakes the question no longer matters: the 2025 Act covers games of skill and games of chance."
       },
       {
         "question": "Can state laws add further restrictions?",
@@ -2293,9 +2293,9 @@ export const guidesOct2026: Article[] = [
         ]
       },
       {
-        "heading": "What we'll update once it's checkable",
+        "heading": "What we have not checked",
         "paragraphs": [
-          "Once an official APK is available, we'll run the same inspection we apply to every app in this category: package name, permission list, signing certificate, and whether KYC/withdrawal terms are disclosed anywhere in the app or its official page."
+          "We have not inspected the VIP Rummy APK. Its package name, permission list, signing certificate and KYC or withdrawal terms are all unconfirmed here."
         ]
       },
       {

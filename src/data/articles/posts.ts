@@ -166,7 +166,7 @@ export const posts: Article[] = [
     featuredImage: "/images/blog/jeet-spin-game.webp",
     publishedAt: "2026-09-29",
     updatedAt: "2026-09-30",
-    relatedSlugs: ["dhan-game-launch-details", "how-to-identify-fake-teen-patti-apps"],
+    relatedSlugs: ["dhangame-yono-network", "how-to-identify-fake-teen-patti-apps"],
     sections: [
       {
         paragraphs: [
@@ -616,12 +616,12 @@ export const posts: Article[] = [
     slug: "teen-patti-and-indian-online-gaming-awareness",
     title: "Teen Patti and Indian Online Gaming: An Awareness Primer",
     description:
-      "How India's state-by-state approach to online gaming shapes what Teen Patti players should check — the law where you live, skill-versus-chance framing, and why 'legal' never means 'safe'.",
+      "Online money games are prohibited across India since 1 May 2026. What that means for Teen Patti players, why skill versus chance no longer decides it, and why 'legal' never means 'safe'.",
     category: "Legal and Industry Updates",
     featuredImage:
       "/images/blog/teen-patti-and-indian-online-gaming-awareness.webp",
     publishedAt: "2026-07-17",
-    updatedAt: "2026-07-17",
+    updatedAt: "2026-12-19",
     relatedSlugs: [
       "responsible-teen-patti-gaming",
       "how-to-review-a-teen-patti-platform-safely",
@@ -629,21 +629,21 @@ export const posts: Article[] = [
     sections: [
       {
         paragraphs: [
-          "Teen Patti sits at an awkward junction: a traditional festival game, now delivered through real-money apps, in a country where gambling law is decided state by state and much of it was written long before smartphones existed. This post is an orientation for players, not legal analysis — it maps the shape of the topic and the questions worth asking, and deliberately stops short of conclusions that depend on where you live and when you read this.",
+          "Teen Patti sits at an awkward junction: a traditional festival game, now delivered through real-money apps, in a country that has prohibited online money games since 1 May 2026. The Promotion and Regulation of Online Gaming Act, 2025 applies nationally, whether a game is based on skill or chance. This post is an orientation for players, not legal advice.",
         ],
       },
       {
-        heading: "A state-by-state patchwork",
+        heading: "One national rule online, state laws for play in person",
         paragraphs: [
-          "In India, gambling regulation is largely a state subject, and the states have gone very different ways. Some prohibit real-money games broadly, some restrict specific formats, some have moved toward licensing and regulating online play, and several have changed position more than once in recent years. Layered on top, national-level rules for online gaming have been developing too, and court challenges keep parts of the picture in motion.",
-          "The practical consequence is that no general statement about Teen Patti's legal status in India survives contact with the map. The only question with a usable answer is specific: what is the current position in the state where you are — and 'current' is doing real work in that sentence, because summaries more than a year old are routinely out of date.",
+          "Gambling regulation has traditionally been a state subject in India, and the states went very different ways. For online games played for money or other stakes, the 2025 Act now sets one national position: they are prohibited, and so are advertising them and processing payments for them.",
+          "State laws still matter for card games played in person. Free online versions with no stakes and no cash winnings are treated differently from money games. Check the date on anything you read, because articles written before May 2026 often describe the old position.",
         ],
       },
       {
         heading: "Skill, chance, and why the framing matters",
         paragraphs: [
           "A long-running thread in Indian jurisprudence separates games of skill from games of chance, with different legal treatment flowing from the classification. Courts have treated some formats — rummy, and certain poker formats — as skill-predominant in some rulings, while Teen Patti's shorter decision structure has generally not received the same treatment; the position varies by state and continues to evolve.",
-          "Two boundaries matter more to a player than the doctrine itself. First, the skill-versus-chance question mainly concerns real-money play — free-to-play apps using virtual chips with no cash-out sit in a different category. Second, classification is not something an app decides about itself: a marketing page declaring a game '100% legal' or 'skill-based' is a claim, not a ruling.",
+          "Two boundaries matter more to a player than the doctrine itself. First, for online games played with stakes, the 2025 Act applies to skill and chance alike, so those older rulings do not make an app permitted. Free-to-play apps using virtual chips with no cash-out sit in a different category. Second, classification is not something an app decides about itself: a marketing page declaring a game '100% legal' or 'skill-based' is a claim, not a ruling.",
         ],
       },
       {
@@ -652,16 +652,16 @@ export const posts: Article[] = [
           "None of this requires a player to become a legal scholar. It requires a few habits:",
         ],
         list: [
-          "Check the current position in your own state, from current sources — official notifications or reputable recent reporting, not an app's FAQ or a years-old blog post",
+          "Check the current law, from current sources — official notifications or reputable recent reporting, not an app's FAQ or a years-old blog post",
           "Establish whether an app involves real money at all — deposits, withdrawals, or anything convertible to cash — since that is the boundary most regulation cares about",
-          "Treat an app's own compliance claims as marketing until verified; an operator accepting players from states that restrict real-money play is telling you how seriously it takes such rules",
-          "Respect age restrictions wherever you are — real-money gaming is adults-only everywhere it is permitted at all",
+          "Treat an app's own compliance claims as marketing until verified; an operator still taking deposits from players in India is telling you how seriously it takes the law",
+          "Respect age restrictions wherever you are — and remember that an age check does not make a money game permitted",
         ],
       },
       {
         heading: "Legal is not the same as safe",
         paragraphs: [
-          "Suppose real-money play is permitted where you live. That settles one question and none of the others: legality says nothing about whether a particular operator identifies itself, pays withdrawals, secures your data, or writes honest bonus terms. The gap between 'permitted' and 'trustworthy' is where most player harm actually happens, and it is covered by a different kind of checking — our [platform review guide](/guides/how-to-review-a-teen-patti-platform-safely) walks through it step by step.",
+          "Suppose a game is permitted, such as a free version with no stakes. That settles one question and none of the others: legality says nothing about whether a particular operator identifies itself, pays withdrawals, secures your data, or writes honest bonus terms. The gap between 'permitted' and 'trustworthy' is where most player harm actually happens, and it is covered by a different kind of checking — our [platform review guide](/guides/how-to-review-a-teen-patti-platform-safely) walks through it step by step.",
           "The same applies to the personal dimension: a legal table can still take more time and money than intended. Our [responsible gaming guide](/blog/responsible-teen-patti-gaming) covers limits, warning signs, and where support exists.",
         ],
       },
@@ -676,17 +676,17 @@ export const posts: Article[] = [
       {
         question: "Is Teen Patti legal in India?",
         answer:
-          "There is no single answer. Gambling regulation is largely a state subject, the states have gone very different ways, and several have changed position more than once in recent years. The only question with a usable answer is what the current position is in the state where you are — from current sources, since summaries more than a year old are routinely out of date.",
+          "Online Teen Patti played for money or other stakes is prohibited across India since 1 May 2026, under the Promotion and Regulation of Online Gaming Act, 2025. Free versions with no stakes are treated differently, and state gambling laws cover play in person. This is not legal advice.",
       },
       {
         question: "Is Teen Patti a game of skill or chance?",
         answer:
-          "The classification varies and continues to evolve. Courts have treated some rummy and poker formats as skill-predominant in some rulings, while Teen Patti's shorter decision structure has generally not received the same treatment — and the position differs by state.",
+          "The classification varies and continues to evolve. Courts have treated some rummy and poker formats as skill-predominant in some rulings, while Teen Patti's shorter decision structure has generally not received the same treatment. For online games with stakes, the 2025 Act covers both kinds.",
       },
       {
         question: "Do free-to-play Teen Patti apps face the same rules?",
         answer:
-          "They sit in a different category. The skill-versus-chance question mainly concerns real-money play, and whether an app involves real money at all — deposits, withdrawals, or anything convertible to cash — is the boundary most regulation cares about.",
+          "They sit in a different category. The 2025 Act prohibits online games played for stakes, so whether an app involves real money at all — deposits, withdrawals, or anything convertible to cash — is the question that matters.",
       },
       {
         question: "Can I trust an app that says it is '100% legal'?",
@@ -694,85 +694,9 @@ export const posts: Article[] = [
           "Treat it as marketing until verified. Classification is not something an app decides about itself — a page declaring a game legal or skill-based is a claim, not a ruling.",
       },
       {
-        question: "If real-money play is permitted in my state, is it safe?",
+        question: "If a game is legal, is it safe?",
         answer:
           "Legality settles one question and none of the others. It says nothing about whether a particular operator identifies itself, pays withdrawals, secures your data, or writes honest bonus terms — the gap between permitted and trustworthy is where most player harm actually happens.",
-      },
-    ],
-  },
-  {
-    slug: "dhan-game-launch-details",
-    title: "DhanGame: Launch Date, Welcome Bonus, and What's Confirmed So Far",
-    description:
-      "DhanGame is scheduled to launch 23 July 2026. Here's what the operator advertises for its welcome bonus and first-deposit match, what's still unverified, and where the promo code will actually appear.",
-    category: "Platform Guides",
-    featuredImage: "/images/blog/dhan-game-launch-details.jpg",
-    publishedAt: "2026-07-19",
-    updatedAt: "2026-07-19",
-    relatedSlugs: [
-      "how-to-review-a-teen-patti-platform-safely",
-      "why-a-promo-code-may-not-work",
-      "how-to-identify-fake-teen-patti-apps",
-    ],
-    sections: [
-      {
-        paragraphs: [
-          "DhanGame is a new platform scheduled to join this directory's [catalogue](/games/dhan-game) on 23 July 2026, between 8:00 and 9:00 AM IST. This post covers what's been announced so far — a welcome bonus, a first-deposit match, and where the promo code will appear — and, just as importantly, what hasn't been confirmed yet.",
-          "A note on scope before the numbers: DhanGame has not launched. Nothing below has been independently verified by this directory. What follows is what the operator itself advertises, clearly labelled as such, not a claim we're making on the platform's behalf.",
-        ],
-      },
-      {
-        heading: "What DhanGame advertises",
-        paragraphs: [
-          "According to DhanGame's own promotional materials, the platform advertises a welcome bonus in the ₹100–₹500 range and a first-deposit match reported as up to 200%. Both figures come directly from the operator, not from any independent testing or documentation review — we haven't seen the underlying terms and conditions that would normally define eligibility, wagering requirements, minimum deposit thresholds, or expiry windows for offers like these.",
-          "That gap matters. Our [guide to why a promo code may not work](/blog/why-a-promo-code-may-not-work) covers this in detail: an advertised bonus percentage is rarely the whole story. A '200% match' with a high wagering multiplier or a short redemption window can behave very differently from what the headline number implies. Treat the figures above as a starting point for questions to ask once the app is actually available, not as a guarantee of what you'll receive.",
-        ],
-      },
-      {
-        heading: "The promo code — not released yet",
-        paragraphs: [
-          "No DhanGame promo code exists yet, and none is published anywhere on this site. The operator states that a code will be released inside the app itself, alongside a separate voucher code, once the platform is live. Until then, any 'DhanGame code' circulating elsewhere should be treated with the same skepticism this directory applies everywhere else: codes are only published here once supplied and dated, never invented or guessed.",
-          "When a code is released, it will appear on [DhanGame's promo-code page](/promo-codes/dhan-game) with a status label and the date it was added — the same system used for every other listing in this [directory](/promo-codes).",
-        ],
-      },
-      {
-        heading: "What's still unknown",
-        paragraphs: [
-          "The official domain isn't public yet — the operator has said it's 'coming soon' alongside the 23 July launch, which is also why this post can't link to one. Game modes, supported languages, official download source, and the exact wagering conditions behind the advertised bonuses are all unconfirmed as of this writing. This directory does not host APK files or install links from unofficial sources, and won't publish a download link for DhanGame until the operator supplies its own official one — the same rule applied to every other listing here.",
-        ],
-      },
-      {
-        heading: "Before you deposit anything",
-        paragraphs: [
-          "Once DhanGame is actually live, run it through the same checks you'd apply to any new platform before depositing real money — operator identity, documented terms, how withdrawals are described, and what the bonus conditions actually say in writing rather than in a headline. Our [platform review guide](/guides/how-to-review-a-teen-patti-platform-safely) walks through exactly what to look for, and it's worth doing before the excitement of a launch-day bonus outweighs the five minutes it takes to check.",
-        ],
-      },
-    ],
-    faq: [
-      {
-        question: "When does DhanGame launch?",
-        answer:
-          "23 July 2026, between 8:00 and 9:00 AM IST, according to the operator. This directory will update DhanGame's listing once the platform is actually live.",
-      },
-      {
-        question: "What welcome bonus does DhanGame advertise?",
-        answer:
-          "The operator advertises a welcome bonus in the ₹100–₹500 range and a first-deposit match reported as up to 200%. These are the operator's own stated figures, not independently verified, and the underlying terms (wagering requirements, eligibility, expiry) haven't been reviewed.",
-      },
-      {
-        question: "Is the DhanGame bonus guaranteed?",
-        answer:
-          "No. Advertised bonus percentages are marketing figures until you can read the actual terms and conditions. Nothing here should be read as a promise of what any specific player will receive.",
-      },
-      {
-        question: "Where do I get the DhanGame promo code?",
-        answer:
-          "Nowhere yet — no code has been released. The operator says one will appear inside the app and as a separate voucher code once DhanGame launches. It will be published on this site's DhanGame promo page only once supplied and dated.",
-      },
-      {
-        question: "What is DhanGame's official website?",
-        answer:
-          "Not public yet. The operator has described it as 'coming soon' alongside the 23 July launch date.",
       },
     ],
   },
@@ -1588,7 +1512,7 @@ export const posts: Article[] = [
   {
     slug: "cash-rummy-where-it-fits",
     title: "Cash Rummy: Where It Fits (and Where It Doesn't)",
-    seoTitle: "Cash Rummy: Is It a Teen Patti App? | AllYonoPatti",
+    seoTitle: "Cash Rummy: Is It a Teen Patti App?",
     description:
       "Cash Rummy launched 5 Nov 2026 as a 10-game platform — not a Teen Patti title. What's confirmed about its bonus, games, and why it's tracked here anyway.",
     featuredImage: "/images/blog/cash-rummy-where-it-fits.webp",
@@ -1832,7 +1756,7 @@ export const posts: Article[] = [
           "The current answer is: no. DhanGame's own description doesn't mention Teen Patti anywhere, and nothing in this portfolio's existing DhanGame coverage names a card-game mode of any kind.",
           "DhanGame launched on 23 July 2026 and is listed here and elsewhere under the slots category — a \"crown-and-coins\" title, in the operator's own framing. Every description of it checked across this portfolio (including AllYonoReward and AllYonoOfficial) agrees on the same framing, with zero mention of cards anywhere — a cleaner case than the other three apps below, where a card-game claim exists and needs qualifying rather than simply confirming an absence.",
           "Teen Patti is a three-card game played against other people — you're dealt a hand, you bet, and you fold or call based on the strength of those cards or your read on the table. Slot and reel games, which is what DhanGame's own marketing centers on, work on a completely different mechanic: you spin, symbols land somewhere, and the outcome is random rather than a contest between players. There's no opponent to read, no hand to build — if Teen Patti is specifically what someone's after, DhanGame is built around an entirely different kind of game.",
-          "No — not for Teen Patti specifically. DhanGame may still be worth a look if its slots catalogue is the actual draw, but go in with that expectation. For DhanGame's launch date, advertised welcome bonus and what's still unconfirmed about those figures, see this directory's [DhanGame launch details](/blog/dhan-game-launch-details) post, and its full listing on the [DhanGame profile page](/games/dhan-game).",
+          "No — not for Teen Patti specifically. DhanGame may still be worth a look if its slots catalogue is the actual draw, but go in with that expectation. For DhanGame's launch date, advertised welcome bonus and what's still unconfirmed about those figures, see the [DhanGame profile page](/games/dhan-game).",
         ],
       },
       {
@@ -2492,7 +2416,6 @@ export const posts: Article[] = [
     publishedAt: "2026-11-27",
     updatedAt: "2026-11-27",
     relatedSlugs: [
-      "dhan-game-launch-details",
       "does-this-app-include-teen-patti",
       "how-to-identify-fake-teen-patti-apps",
     ],
@@ -2526,7 +2449,7 @@ export const posts: Article[] = [
       {
         heading: "What DhanGame Actually Is",
         paragraphs: [
-          "DhanGame launched on 23 July 2026 at dhanwinplay.com. It's catalogued here as a multi-game platform, and the operator's own promotional material advertises a welcome bonus in the ₹100–500 range plus a first-deposit match reported as up to 200% — figures that come directly from DhanGame's marketing, not from independent testing, and which have not been confirmed by this directory. See the [DhanGame launch-details post](/blog/dhan-game-launch-details) for the full breakdown of what was announced at launch and what's still unverified, and the [DhanGame profile page](/games/dhan-game) for its current listing.",
+          "DhanGame launched on 23 July 2026 at dhanwinplay.com. It's catalogued here as a multi-game platform, and the operator's own promotional material advertises a welcome bonus in the ₹100–500 range plus a first-deposit match reported as up to 200% — figures that come directly from DhanGame's marketing, not from independent testing, and which have not been confirmed by this directory. See the [DhanGame profile page](/games/dhan-game) for its current listing and what is still unverified.",
           "DhanGame's exact game catalogue — specifically whether Teen Patti is a confirmed part of it — is covered separately in this directory's [Teen Patti feature check across four platforms](/blog/does-this-app-include-teen-patti#dhangame), since that's a distinct question from the network/branding question this page answers. Readers after DhanGame's welcome bonus, promo-code status, or Teen Patti coverage specifically should start from those two pages rather than this one.",
         ],
       },
@@ -2593,7 +2516,7 @@ export const posts: Article[] = [
     seoTitle:
       "JaihoRummyCode.com Explained — Jaiho Rummy's Real Domain & Promo Code",
     description:
-      "JaihoRummyCode.com doesn't resolve to any live site when checked directly — here's what that means, Jaiho Rummy's actual verified domain, and where its promo-code status is tracked on this site.",
+      "JaihoRummyCode.com doesn't resolve to any live site when checked directly — here's what that means, the Jaiho Rummy link this site lists, and where its promo-code status is tracked on this site.",
     category: "Promo-Code Awareness",
     featuredImage: "/images/blog/jaihorummycode-com-explained.webp",
     featuredImageAlt:
@@ -2608,7 +2531,7 @@ export const posts: Article[] = [
     sections: [
       {
         paragraphs: [
-          "A specific text string has started showing up often enough in how people reach this topic to be worth addressing on its own: \"jaihorummycode.com,\" searched almost exactly as if it were a web address. Almost nobody who searches it ends up clicking through to anything — which lines up with what this directory found when it checked the domain directly: it does not resolve to a live website. This page covers what that means, what Jaiho Rummy's actual verified domain is, and where its promo-code status is tracked on this site.",
+          "A specific text string has started showing up often enough in how people reach this topic to be worth addressing on its own: \"jaihorummycode.com,\" searched almost exactly as if it were a web address. Almost nobody who searches it ends up clicking through to anything — which lines up with what this directory found when it checked the domain directly: it does not resolve to a live website. This page covers what that means, what the Jaiho Rummy link this site lists is, and where its promo-code status is tracked on this site.",
         ],
       },
       {
@@ -2618,9 +2541,9 @@ export const posts: Article[] = [
         ],
       },
       {
-        heading: "Jaiho Rummy's Actual Verified Domain",
+        heading: "The Jaiho Rummy Link This Site Lists",
         paragraphs: [
-          "Jaiho Rummy, the real app this directory tracks, is reached through jaihorummyagent.club, not jaihorummycode.com — a different domain entirely, not a typo variant of it. That is the download link listed on this site's own [Jaiho Rummy profile page](/games/jaiho-rummy), and it is the only Jaiho Rummy link this directory has independently listed and checked. If you arrived here looking for a way to install or sign into Jaiho Rummy, that profile page is the place to go, not a guessed domain name.",
+          "Jaiho Rummy, the real app this directory tracks, is reached through jaihorummyagent.club, not jaihorummycode.com — a different domain entirely, not a typo variant of it. That is the download link listed on this site's own [Jaiho Rummy profile page](/games/jaiho-rummy), and it is the only Jaiho Rummy link listed in this directory. We have not confirmed who operates it. If you arrived here looking for a way to install or sign into Jaiho Rummy, that profile page is the place to go, not a guessed domain name.",
         ],
       },
       {
@@ -2657,7 +2580,7 @@ export const posts: Article[] = [
       {
         question: "What is Jaiho Rummy's real domain?",
         answer:
-          "jaihorummyagent.club, per this site's own verified Jaiho Rummy listing. jaihorummycode.com is a different, non-resolving domain name, not an alternate or shortened version of the real one.",
+          "jaihorummyagent.club, which is the link listed on this site. We have not confirmed who operates it. jaihorummycode.com is a different, non-resolving domain name, not an alternate or shortened version of the real one.",
       },
       {
         question:
@@ -2708,13 +2631,13 @@ export const posts: Article[] = [
         table: {
           headers: ["App", "Category", "Main code on record", "Daily codes"],
           rows: [
-            ["Yono Rummy", "Rummy-focused platform", "None confirmed", "Checked up to 3x/day"],
-            ["Yono Games", "Multi-game hub (rummy, Teen Patti-style tables, spin)", "None confirmed", "Checked up to 3x/day"],
-            ["Yono 777", "Slots-style, with card tables", "None confirmed", "Checked up to 3x/day"],
-            ["Yono Slots", "Slots-style", "None confirmed", "Checked up to 3x/day"],
-            ["Yono Arcade", "Arcade & casual, with card tables", "None confirmed", "Checked up to 3x/day"],
-            ["Yono Vip", "Multi-game, VIP/membership branding", "None confirmed", "Checked up to 3x/day"],
-            ["Yn 777", "Slots-style (Yono-adjacent naming)", "None confirmed", "Checked up to 3x/day"],
+            ["Yono Rummy", "Rummy-focused platform", "None confirmed", "None on record"],
+            ["Yono Games", "Multi-game hub (rummy, Teen Patti-style tables, spin)", "None confirmed", "None on record"],
+            ["Yono 777", "Slots-style, with card tables", "None confirmed", "None on record"],
+            ["Yono Slots", "Slots-style", "None confirmed", "None on record"],
+            ["Yono Arcade", "Arcade & casual, with card tables", "None confirmed", "None on record"],
+            ["Yono Vip", "Multi-game, VIP/membership branding", "None confirmed", "None on record"],
+            ["Yn 777", "Slots-style (Yono-adjacent naming)", "None confirmed", "None on record"],
           ],
         },
         paragraphs: [

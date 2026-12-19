@@ -30,9 +30,9 @@ export const jaihoFamily: GameEntry[] = [
     slug: "jaiho-rummy",
     downloadUrl: "https://jaihorummyagent.club/?code=3NPMVPS8ECT&t=1781957652",
     aliases: ["JaihoRummy"],
-    promoMetaTitle: "Jaiho Rummy Promo Code — Verified Site & Status",
+    promoMetaTitle: "Jaiho Rummy Promo Code Status",
     promoMetaDescription:
-      "Jaiho Rummy promo code status, checked against its verified download site, jaihorummyagent.club. Searching for a different Jaiho Rummy domain? We haven't confirmed it's the same operator — see what's actually verified here.",
+      "Jaiho Rummy promo code status, with the link this site lists, jaihorummyagent.club. We have not confirmed who operates it or any other Jaiho Rummy domain.",
     category: "Rummy-focused platform",
     shortDescription:
       "The Jaiho family's rummy app, reportedly pairing Indian rummy tables with Teen Patti-style games.",

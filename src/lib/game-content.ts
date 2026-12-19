@@ -92,7 +92,7 @@ export function buildGameFaqs(game: GameEntry): FaqItem[] {
     },
     {
       question: `Is ${game.name} legal in my state?`,
-      answer: `Rules for online real-money gaming differ between Indian states and change over time, so no listing here can answer that for you. Check your state's current position before registering — our legalities overview explains why the answer varies.`,
+      answer: `Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether based on skill or chance. We have not classified ${game.name}. Our legalities page explains the rule.`,
     },
   ];
 }

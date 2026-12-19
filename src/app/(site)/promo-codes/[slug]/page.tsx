@@ -166,10 +166,10 @@ export default async function PromoPage({ params }: PageProps) {
           )}
         </div>
 
-        {/* Daily release slots */}
+        {/* Release slots */}
         <div className="mt-5 border-t border-slate-100 pt-4">
           <h3 className="text-sm font-semibold text-slate-900">
-            Daily release slots
+            Release slots
             {game.promoDaily?.date &&
               ` — ${formatDate(game.promoDaily.date)}`}
           </h3>
@@ -202,7 +202,7 @@ export default async function PromoPage({ params }: PageProps) {
                   </>
                 ) : (
                   <dd className="flex-1 text-xs text-slate-400">
-                    Not released yet
+                    No code on record
                   </dd>
                 )}
               </div>

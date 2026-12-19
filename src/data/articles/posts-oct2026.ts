@@ -1055,29 +1055,30 @@ export const postsOct2026: Article[] = [
   },
   {
     "slug": "teen-patti-gst-online-gaming-tax",
-    "title": "Does GST Apply to Teen Patti Deposits? The 28% Online Gaming Tax Explained",
-    "seoTitle": "Does GST Apply to Teen Patti Deposits? The 28% Online Gaming Tax Explained",
-    "description": "Real-money Teen Patti deposits are commonly taxed under GST at 28% of the full deposit amount, not just platform commission. Here's how that differs from TDS. Not tax advice.",
+    "title": "Does GST Apply to Teen Patti Deposits? The 40% Online Gaming Tax Explained",
+    "seoTitle": "Does GST Apply to Teen Patti Deposits? The 40% Online Gaming Tax Explained",
+    "description": "Real-money Teen Patti deposits fall under a 40% GST rate since 22 September 2025, up from 28%. Here's how that differs from TDS. Not tax advice.",
     "category": "Legal and Industry Updates",
-    "featuredImage": "/images/blog/teen-patti-gst-online-gaming-tax.webp",
-    "featuredImageAlt": "GST tax stamp on a rupee deposit sliding into a digital wallet, with a smaller amount landing as playable balance, representing India's 28% online gaming tax on Teen Patti deposits",
+    "featuredImage": "/images/blog/teen-patti-gst-40-online-gaming-tax.webp",
+    "featuredImageAlt": "Phone screen showing a rupee deposit entering a wallet with a 40% GST badge, and a smaller playable balance below",
     "publishedAt": "2026-11-21",
-    "updatedAt": "2026-11-21",
+    "updatedAt": "2026-12-19",
     "relatedSlugs": ["teen-patti-winnings-tax-tds", "teen-patti-legal-india-2025"],
     "sections": [
       {
         "paragraphs": [
-          "Quick answer: yes — under India's current GST framework, real-money card games like Teen Patti are commonly treated as \"online money gaming,\" and GST is charged at 28% on the full face value of each deposit or bet placed, not just on the platform's commission or margin. The platform itself is responsible for collecting this GST and remitting it to the government — a structurally different tax from the TDS deducted from your winnings, covered separately in [our TDS guide](/blog/teen-patti-winnings-tax-tds). This page explains the commonly cited general framework. It is not tax advice."
+          "Quick answer: yes — under India's current GST framework, real-money card games like Teen Patti are commonly treated as \"online money gaming,\" and the rate has been 40% since 22 September 2025. Before that it was 28%. It is charged on the full face value of the deposit, not just on the platform's commission or margin. The platform itself is responsible for collecting this GST and remitting it to the government — a structurally different tax from the TDS deducted from your winnings, covered separately in [our TDS guide](/blog/teen-patti-winnings-tax-tds). This page explains the general framework. It is not tax advice.",
+          "A tax rate does not make a game legal. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether they are based on skill or chance. The 40% rate comes from the GST Council's September 2025 FAQ on gstcouncil.gov.in (question 73). Correction, 19 December 2026: this page previously gave the old 28% rate as current."
         ]
       },
       {
         "heading": "How GST on real-money online gaming works",
         "paragraphs": [
-          "India's GST law treats real-money games where an outcome carries a possibility of winnings — including real-cash Teen Patti — as \"online money gaming,\" a specific category commonly cited as carrying a 28% GST rate. The distinguishing feature of this rate, compared to GST on most other goods and services, is what it's charged on: the full face value of the amount deposited or staked, rather than only the platform's revenue share (sometimes called gross gaming revenue, or GGR) after payouts.",
+          "India's GST law treats real-money games where an outcome carries a possibility of winnings — including real-cash Teen Patti — as \"online money gaming,\" a specific category that carries a 40% GST rate. The distinguishing feature of this rate, compared to GST on most other goods and services, is what it's charged on: the full face value of the amount deposited or staked, rather than only the platform's revenue share (sometimes called gross gaming revenue, or GGR) after payouts.",
           "In practice, this means GST isn't something that happens only when you win or lose — it's commonly understood to trigger at the point money enters play, on the deposit or bet itself, regardless of that hand or session's eventual outcome."
         ],
         "list": [
-          "Rate: commonly cited as 28%, applied under rules for \"online money gaming\" specifically — not the lower rates that apply to most ordinary goods and services.",
+          "Rate: 40% since 22 September 2025 (28% before that), applied under rules for \"online money gaming\" specifically — not the lower rates that apply to most ordinary goods and services.",
           "Base: the full face value of the deposit/bet, not just the platform's commission or margin on it.",
           "Who remits it: the platform itself is generally responsible for collecting and depositing this GST with the government — it isn't something you separately file or pay as a player.",
           "When it applies: at the deposit/staking stage, independent of whether that specific hand or session results in a win or a loss."
@@ -1092,7 +1093,7 @@ export const postsOct2026: Article[] = [
           "headers": ["Step", "What commonly happens", "What to check on your own app"],
           "rows": [
             ["You deposit a given amount", "The deposit amount is treated as the GST base", "Whether the deposit screen shows GST as a separate line item or as a built-in deduction"],
-            ["GST is calculated at 28%", "Charged on the full deposit value, not the platform's margin", "The app's own stated GST or deposit-terms page, if published"],
+            ["GST is calculated at 40%", "Charged on the full deposit value, not the platform's margin", "The app's own stated GST or deposit-terms page, if published"],
             ["Platform remits GST to the government", "Happens on the platform's side, not something you separately file", "You generally don't need to take any action yourself for this specific tax"],
             ["Remaining amount becomes playable balance", "Can be meaningfully less than the amount you deposited", "Compare what you paid against the credited balance shown in-app"]
           ]
@@ -1107,7 +1108,7 @@ export const postsOct2026: Article[] = [
           "headers": ["", "GST on deposits", "TDS on winnings"],
           "rows": [
             ["What it taxes", "The deposit/bet's full face value", "Your net real-money winnings for the financial year"],
-            ["Commonly cited rate", "28%, under \"online money gaming\" GST rules", "Around 30% under Section 115BBJ-style rules, on net winnings"],
+            ["Commonly cited rate", "40% since 22 September 2025 (previously 28%)", "Around 30% under Section 115BBJ-style rules, on net winnings"],
             ["When it's triggered", "At the point you deposit or place a stake", "At withdrawal, or at financial year-end on unwithdrawn winnings"],
             ["Who remits/pays it", "The platform, to the GST authorities", "The platform withholds it, or you self-declare it in your ITR"],
             ["Where it shows up for you", "Reflected in a smaller playable balance than your deposit", "Reflected in Form 26AS / AIS and a Form 16A certificate"],
@@ -1123,7 +1124,7 @@ export const postsOct2026: Article[] = [
       {
         "heading": "How this fits with the legal classification question",
         "paragraphs": [
-          "This also sits alongside — but is distinct from — the question covered in [our explainer on whether Teen Patti is legal in India](/guides/teen-patti-legal-india-2025), which is about how an app is classified under the Online Gaming Act, 2025 as a prohibited \"online money game\" versus a permitted skill-based or social game. GST law uses its own, separate \"online money gaming\" classification under tax statutes, administered by tax authorities rather than whoever enforces the Online Gaming Act. The two frameworks use overlapping language and both key off real-money stakes, but they're different laws serving different purposes — a game's classification under one doesn't automatically determine its classification, or its tax treatment, under the other."
+          "This also sits alongside — but is distinct from — the question covered in [our explainer on whether Teen Patti is legal in India](/guides/teen-patti-legal-india-2025), which is about how an app is classified under the Online Gaming Act, 2025 as a prohibited \"online money game\" or a permitted social game without stakes. GST law uses its own, separate \"online money gaming\" classification under tax statutes, administered by tax authorities rather than whoever enforces the Online Gaming Act. The two frameworks use overlapping language and both key off real-money stakes, but they're different laws serving different purposes — a game's classification under one doesn't automatically determine its classification, or its tax treatment, under the other."
         ]
       },
       {
@@ -1135,11 +1136,11 @@ export const postsOct2026: Article[] = [
       }
     ],
     "faq": [
-      { "question": "Does GST apply to Teen Patti deposits in India?", "answer": "Yes — real-money Teen Patti deposits are commonly treated as \"online money gaming\" under India's GST rules, taxed at 28% on the full face value of the deposit. This is general information, not tax advice." },
+      { "question": "Does GST apply to Teen Patti deposits in India?", "answer": "Yes — real-money Teen Patti deposits are commonly treated as \"online money gaming\" under India's GST rules, taxed at 40% on the full face value of the deposit since 22 September 2025. The earlier rate was 28%. This is general information, not tax advice." },
       { "question": "Is GST charged on my winnings or on my deposit?", "answer": "On the deposit/stake itself, at the point money enters play — not specifically on winnings. Tax on winnings is a separate mechanism, TDS, covered in our guide to tax on Teen Patti winnings." },
-      { "question": "Why is my playable balance less than what I deposited?", "answer": "Because GST, commonly cited at 28% of the full deposit value, is collected by the platform at the point of deposit — the remaining amount is what becomes playable credit. Check your specific app's deposit screen for how it displays this." },
+      { "question": "Why is my playable balance less than what I deposited?", "answer": "Because GST, charged at 40% on the full deposit value, is collected by the platform at the point of deposit — the remaining amount is what becomes playable credit. Check your specific app's deposit screen for how it displays this." },
       { "question": "Do I need to pay or file this GST myself?", "answer": "No — GST on deposits is generally the platform's responsibility to collect and remit, unlike TDS on winnings, which can fall back to you to self-declare if a platform doesn't handle it." },
-      { "question": "Is GST the same as the tax on Teen Patti winnings (TDS)?", "answer": "No — they're separate taxes under separate rules. GST applies to deposits at 28% of face value; TDS applies to net winnings at withdrawal, commonly cited around 30%. See our TDS guide for details on that mechanism." }
+      { "question": "Is GST the same as the tax on Teen Patti winnings (TDS)?", "answer": "No — they're separate taxes under separate rules. GST applies to deposits at 40% of face value; TDS applies to net winnings at withdrawal, commonly cited around 30%. See our TDS guide for details on that mechanism." }
     ]
   },
   {
@@ -1307,7 +1308,7 @@ export const postsOct2026: Article[] = [
           "headers": ["Deduction", "Who keeps it", "When it applies", "What it's based on"],
           "rows": [
             ["Table fee / rake / commission", "The app itself", "Deducted from the pot at the end of a winning hand", "The pot size for that hand"],
-            ["GST", "Government (collected by the platform)", "At deposit/bet", "28% of the deposit or bet's face value — see our [GST explainer](/blog/teen-patti-gst-online-gaming-tax)"],
+            ["GST", "Government (collected by the platform)", "At deposit/bet", "40% of the deposit's face value since 22 September 2025 — see our [GST explainer](/blog/teen-patti-gst-online-gaming-tax)"],
             ["TDS", "Government (withheld or self-declared)", "On net winnings, typically at withdrawal", "Net winnings over the applicable threshold — see our [TDS explainer](/blog/teen-patti-winnings-tax-tds)"]
           ]
         }

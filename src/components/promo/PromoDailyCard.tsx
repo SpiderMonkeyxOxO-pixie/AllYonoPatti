@@ -27,7 +27,7 @@ type PromoDailyCardProps = {
 
 /**
  * Per-platform daily promo card: morning / afternoon / evening code slots.
- * A slot without a supplied code renders "Not released yet" — slots are
+ * A slot without a supplied code renders "No code on record" — slots are
  * never filled with invented codes.
  */
 export function PromoDailyCard({ game }: PromoDailyCardProps) {
@@ -104,7 +104,7 @@ export function PromoDailyCard({ game }: PromoDailyCardProps) {
                 </dd>
               ) : (
                 <dd className="flex-1 text-xs text-slate-400">
-                  Not released yet
+                  No code on record
                 </dd>
               )}
             </div>

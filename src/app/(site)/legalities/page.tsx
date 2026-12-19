@@ -33,16 +33,15 @@ export default function LegalitiesPage() {
           the current rules where you live.
         </p>
 
-        <h2>Why there is no single answer</h2>
+        <h2>The national rule for online money games</h2>
         <p>
-          In India, betting and gambling are primarily matters for individual
-          states, which is why the same app can be accessible in one state and
-          restricted in a neighbouring one. On top of state rules, central
-          legislation has increasingly addressed online real-money gaming
-          specifically — including recent central law aimed at online money
-          games — and tax law treats winnings from online games under its own
-          provisions. The result is a layered, shifting picture rather than a
-          single national rule.
+          Online money games have been prohibited across India since 1 May 2026
+          under the Promotion and Regulation of Online Gaming Act, 2025. The
+          Act covers online games where a user pays money or other stakes
+          expecting to win something of value, whether the game is based on
+          skill, chance or both. Free social games with no stakes are treated
+          differently. State gambling laws still matter for play in person, and
+          tax law has its own separate rules.
         </p>
 
         <h2>The skill-versus-chance distinction</h2>
@@ -51,17 +50,16 @@ export default function LegalitiesPage() {
           predominantly one of skill or of chance, because several legal
           frameworks treat the two differently. Courts have examined games
           like rummy and certain poker formats through this lens over the
-          decades. How any particular Teen Patti format is classified can
-          differ by state and by the specific way a platform implements the
-          game — this directory takes no position on the classification of
-          any listed platform&apos;s games.
+          decades. The 2025 Act does not use that distinction for online money
+          games: it covers both. This directory takes no position on the
+          classification of any listed platform.
         </p>
 
         <h2>What this means practically</h2>
         <ul>
           <li>
-            The legality of using a real-money gaming app depends on your
-            state, the game format, and current law — all three can change.
+            If an online game takes money or other stakes and pays winnings, the
+            national prohibition applies in every state.
           </li>
           <li>
             A platform being downloadable in your state is not evidence that

@@ -14,8 +14,8 @@ import { absoluteUrl, siteConfig } from "@/lib/site";
 export const dynamic = "force-dynamic";
 
 export const metadata = buildMetadata({
-  title: `Teen Patti Promo Code Status Updates — All ${games.length} Games`,
-  description: `Daily promo-code status for all ${games.length} Teen Patti games, with separate morning, afternoon, and evening release slots per platform. Codes are recorded when supplied — never invented or guaranteed.`,
+  title: `Promo Code Status for ${games.length} Card and Casual Apps`,
+  description: `Promo code status for ${games.length} apps. A code appears here only when one has been supplied to us, with its date. Codes are never guessed or guaranteed.`,
   path: "/promo-codes",
 });
 
@@ -23,7 +23,7 @@ const hubFaqs = [
   {
     question: "How often are promo codes updated?",
     answer:
-      'Codes are entered manually up to three times a day — morning, afternoon, and evening — as each platform releases them and the information is supplied to this directory. Slots without a supplied code show "Not released yet" rather than an invented value.',
+      'There is no fixed schedule. A code is added only when one has been supplied to this directory, and its date is shown with it. Slots without a supplied code stay empty rather than showing an invented value.',
   },
   {
     question: "Are promo codes active for the whole day?",
@@ -31,7 +31,7 @@ const hubFaqs = [
       "Not always. A code can change by release period, timing, app version, or platform notice. Check the morning, afternoon, and evening slots for the latest recorded value, and treat every code as subject to change.",
   },
   {
-    question: 'What does "Not released yet" mean?',
+    question: 'What does "No code on record" mean?',
     answer:
       "It means no code for that release period has been supplied and recorded for that platform. It may not have been published yet, or it may not exist — this directory does not fill empty slots with guesses. Check back later or open the platform's promo page for context.",
   },
@@ -109,13 +109,12 @@ export default function PromoCodesPage() {
           id="daily-codes"
           className="scroll-mt-24 text-2xl font-bold text-slate-900"
         >
-          <span id="daily-codes-heading">Daily promo codes by platform</span>
+          <span id="daily-codes-heading">Promo codes by platform</span>
         </h2>
         <p className="mt-2 max-w-3xl text-sm text-slate-600">
-          Codes below are entered manually up to three times a day — morning,
-          afternoon, and evening — as each platform releases them and the
-          information reaches this directory. Tap Copy to copy a code to your
-          clipboard. Empty slots show &quot;Not released yet&quot;.
+          A code appears below only when one has been supplied to this
+          directory. Tap Copy to copy a code to your clipboard. Empty slots
+          mean we have no code on record.
         </p>
         <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
           {games.map((game) => (
