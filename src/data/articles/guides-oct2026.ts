@@ -1139,7 +1139,7 @@ export const guidesOct2026: Article[] = [
         "list": [
           "It describes the deal, not your results. A rare hand can arrive twice in a row, and a common hand can lose to a rare one.",
           "It does not account for other players' cards, betting or folds.",
-          "It changes with variations. In [AK47](/guides/teen-patti-rules#ak47) or [Joker](/guides/teen-patti-rules#joker) games, wild cards make strong hands much more common.",
+          "It changes with variations. In [AK47](/guides/teen-patti-rules#ak47) or [Joker](/guides/teen-patti-rules#joker) games, wild cards make strong hands much more common. The [variant odds tables](/guides/common-teen-patti-variations) give the figures for each one.",
           "It does not predict streaks. Cards have no memory. Getting no pairs in twenty hands does not make a pair more likely next time."
         ]
       },

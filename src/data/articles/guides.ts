@@ -74,7 +74,7 @@ export const guides: Article[] = [
     category: "Rules and Hand Rankings",
     featuredImage: "/images/blog/teen-patti-rules.webp",
     publishedAt: "2026-07-17",
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-12-19",
     relatedSlugs: ["what-is-teen-patti", "teen-patti-hand-rankings", "teen-patti-terms"],
     sections: [
       {
@@ -142,7 +142,7 @@ export const guides: Article[] = [
         ],
         list: [
           "Printed joker — one or two jokers are added to the 52-card deck, and a player holding one can use it as any card.",
-          "Random joker rank — a card is drawn from the deck (often face up) and every card of that rank becomes wild for the hand. If a 9 is drawn, all four nines are wild.",
+          "Random joker rank — a card is drawn from the deck (often face up) and every card of that rank becomes wild for the hand. If a 9 is drawn, the nines are wild: all four if the rank is simply declared, or the other three if the drawn card is set aside.",
         ],
       },
       {
@@ -155,7 +155,7 @@ export const guides: Article[] = [
           rows: [
             ["9♣ K♦ K♠", "1", "Trail of Ks"],
             ["9♥ 9♦ 4♣", "2", "Trail of 4s"],
-            ["9♠ 5♦ 6♦", "1", "Pure sequence (the 9 becomes 4♦ or 7♦)"],
+            ["9♠ 5♦ 6♦", "1", "Pure sequence, 5♦-6♦-7♦ (the 9 becomes 7♦, the higher of the two runs it could complete)"],
             ["2♣ 8♦ J♠", "0", "Plain high card, J-high"],
           ],
         },
@@ -163,14 +163,14 @@ export const guides: Article[] = [
       {
         heading: "Fixed joker or changing joker?",
         list: [
-          "Fixed joker (printed joker in the deck): the odds are stable, and few players hold one, so strong hands are only a little more common than standard play.",
-          "Changing joker (random rank each hand): four cards of that rank are wild, so roughly one hand in five holds a wild. A card you would normally ignore, such as a 3, may be the most important card on the table that round.",
+          "Fixed joker (printed joker in the deck): the odds are stable, and few players hold one, so strong hands stay rare. With one printed joker added, a trail comes about once in 180 hands instead of once in 425, and plain high-card hands fall from 74.39% to 70.18%.",
+          "Changing joker (random rank each hand): if the rank is declared and all four cards of it are wild, plain high-card hands fall to 57.22%; if the joker card is drawn face up and set aside, three wilds remain and the figure is 60.73%. A card you would normally ignore, such as a 3, may be the most important card on the table that round. The [variant odds tables](/guides/common-teen-patti-variations) give the full figures for each method.",
         ],
       },
       {
         heading: "Joker vs AK47 at a glance",
         paragraphs: [
-          "The hand ranking order itself never changes in any wild-card variant — only how often each hand appears. For the fixed-wild version, see [AK47](#ak47) below; for the version where the wild card is private to each player instead of shared by the table, see [Lowest Card Joker](#lowest-card-joker).",
+          "The hand ranking order stays the same in every wild-card variant. What changes is how often each hand appears, and with enough wilds the order stops matching rarity: in AK47 a colour is rarer than a sequence but still ranks below it, and a trail is far more common than a pure sequence but still ranks above it. For the fixed-wild version, see [AK47](#ak47) below; for the version where the wild card is private to each player instead of shared by the table, see [Lowest Card Joker](#lowest-card-joker).",
         ],
         table: {
           headers: ["", "Joker", "AK47"],
@@ -266,7 +266,7 @@ export const guides: Article[] = [
         list: [
           "A-K-5: two wilds and a 5. The wilds become fives, giving a trail of 5-5-5.",
           "7-9-9: one wild and a pair of nines. The wild becomes a nine, giving a trail of 9-9-9.",
-          "4-8-9: one wild (the 4) with an 8 and a 9. The wild becomes a 7 or a 10 to complete a sequence (7-8-9 or 8-9-10), or a 9 to make a pair — whichever gives the best hand.",
+          "4-8-9: one wild (the 4) with an 8 and a 9. The wild becomes a 10, giving the sequence 8-9-10, or a pure sequence if the 8 and 9 share a suit. A 7 would also complete a run, but 8-9-10 is the higher one, and either run beats the pair of nines the wild could otherwise make.",
           "4-7-6: two wilds (the 4 and 7) and a 6. Both wilds become sixes, giving a trail of 6-6-6.",
         ],
       },
@@ -276,9 +276,9 @@ export const guides: Article[] = [
         table: {
           headers: ["Effect", "Result"],
           rows: [
-            ["Trails", "Much more common"],
-            ["Pure sequences", "More common"],
-            ["Weak hands", "Rarer, and a plain high card is seldom enough"],
+            ["Trails", "Much more common: 26.15% of hands, against 0.24% in the classic game"],
+            ["Pure sequences", "More common: 3.24% of hands, against 0.22%"],
+            ["Weak hands", "Rarer: plain high-card hands fall from 74.39% to 21.99%"],
             ["Strategy", "Hands that feel strong in standard play become ordinary"],
           ],
         },
@@ -293,7 +293,7 @@ export const guides: Article[] = [
           rows: [
             ["A♣ K♦ 9♠", "2 (A, K)", "Trail of 9s"],
             ["7♥ 7♦ 2♣", "2 (both 7s)", "Trail of 2s"],
-            ["4♠ 8♦ 9♦", "1 (the 4)", "Pure sequence (7♦-8♦-9♦)"],
+            ["4♠ 8♦ 9♦", "1 (the 4)", "Pure sequence (8♦-9♦-10♦)"],
             ["5♣ 6♣ 10♥", "0", "Plain high card, 10-high"],
           ],
         },
@@ -361,7 +361,7 @@ export const guides: Article[] = [
           rows: [
             ["Goal", "Get as close to 999 as possible", "Make the highest-ranked hand"],
             ["Best possible hand", "999 (three nines)", "Trail of aces"],
-            ["Worst possible hand", "000", "Low unmatched cards, e.g. 5-3-2"],
+            ["Worst possible hand", "000", "Low unmatched cards in mixed suits, e.g. 5-3-2"],
             ["Card values", "Ace = 1, 2–9 face value, 10/picture = 0", "Ace high"],
             ["Betting structure", "Unchanged", "Boot, blind, chaal, show"],
           ],
@@ -396,7 +396,7 @@ export const guides: Article[] = [
         heading: "Lowest Card Joker worked example",
         paragraphs: [
           "Take a hand of 7♠ 7♦ 3♣. Ranked by value, the 3♣ is the lowest card dealt, so it becomes this player's joker. Without the joker rule, this hand is just a pair of sevens with a 3 kicker — decent but ordinary. Once the 3♣ is treated as wild, it can stand in for another 7, and the pair becomes a trail of sevens, jumping several rungs up the ranking for free.",
-          "Compare that with a hand of A♦ 9♠ 4♥. Here the 4♥ is lowest and becomes wild, but there is nothing worth copying — no pair to extend, no run to complete. The wild card still has to resolve to something, so it is set to whatever gives the best result, typically leaving the hand as a high-card A hand with a disguised sequence attempt at best. The same rule, a very different outcome, purely because of what else was in the hand.",
+          "Compare that with a hand of A♦ 9♠ 4♥. Here the 4♥ is lowest and becomes wild. There is no pair to extend and no run to complete, but the wild can still copy the ace, so the hand becomes a pair of aces. Under this rule no hand is ever left as a plain high card; the weakest possible result is a pair. The same rule gives a trail in one hand and a pair in the other, purely because of what else was dealt.",
         ],
       },
       {
@@ -418,7 +418,7 @@ export const guides: Article[] = [
             ],
             [
               "Effect on hand strength",
-              "Variable and personal: a weak-looking hand can jump several ranks if the lowest card matches another card held; a hand with no duplicate ranks gains little",
+              "Variable and personal: a hand can jump several ranks when the lowest card copies a pair (7-7-3 becomes a trail of sevens), and even a hand with no pair becomes at least a pair, so a plain high card never happens",
               "Uniform across the table: everyone's odds of holding a wild rise or fall together, since it is the same rank for all",
               "Very large and constant: with 16 cards always wild, strong hands become routine at every table",
             ],
@@ -427,7 +427,7 @@ export const guides: Article[] = [
       },
       {
         paragraphs: [
-          "The practical difference is information. With a shared joker, every player can work out roughly how often a wild should appear once the rank is known. With Lowest Card Joker, you only ever know your own wild rank — an opponent's seemingly weak low card could just as easily be duplicating a pair in their hand as sitting there dead.",
+          "The practical difference is information. With a shared joker, every player can work out roughly how often a wild should appear once the rank is known. With Lowest Card Joker, you only ever know your own wild rank, and nobody else's low card is ever dead: it makes at least a pair, and it may be turning a pair into a trail.",
         ],
       },
       {
@@ -919,65 +919,247 @@ export const guides: Article[] = [
   },
   {
     slug: "common-teen-patti-variations",
-    title: "Common Teen Patti Variations: Muflis, AK47, Joker and More",
+    title: "Teen Patti Variations and How Each One Changes the Odds",
+    seoTitle: "Teen Patti Variations and Their Hand Odds",
     description:
-      "The best-known Teen Patti variants — Muflis, AK47, joker rounds, Lowest Card Joker, Best of Four, and 999 — and how each one changes the base game's odds.",
+      "Muflis, AK47, joker rounds, Lowest Card Joker, Best of Four and 999: what each variant changes, with exact hand odds counted for every one.",
     category: "Teen Patti Basics",
-    featuredImage: "/images/blog/common-teen-patti-variations.webp",
+    featuredImage: "/images/blog/teen-patti-variations-hand-odds.webp",
     publishedAt: "2026-07-17",
-    updatedAt: "2026-07-17",
+    updatedAt: "2026-12-19",
     relatedSlugs: [
       "teen-patti-rules",
+      "teen-patti-hand-probabilities",
       "teen-patti-hand-rankings",
-      "teen-patti-sequence-guide",
+      "best-of-four-teen-patti-rules",
     ],
     sections: [
       {
         paragraphs: [
-          "The base game of Teen Patti is remarkably stable — boot, blind, chaal, show — but almost nobody plays only the base game. Home tables rotate variants round by round at the dealer's whim, and apps bundle their own selections of variant tables. This guide covers the variants you are most likely to meet and what each one does to the game.",
+          "The base game of Teen Patti is stable: boot, blind, chaal, show. Home tables and apps add variants that change how hands are made or ranked. This guide covers the variants you are most likely to meet and shows, with numbers, what each one does to the hands players are dealt. The full rules of each variant, with worked examples, are in the [Teen Patti rules guide](/guides/teen-patti-rules). This page is about hand strength.",
+          "How the numbers were worked out: every possible hand was counted exactly, not simulated. A 52-card deck gives 22,100 different three-card hands, and each one was checked under each variant's rules.",
           "One note on scope: this is a general guide to variants that exist across the Teen Patti world. Which variants any specific app offers changes with updates and differs table by table, and we have not verified variant availability for [the games listed in this directory](/games). Treat the rules screen of the actual table you join as the only authority.",
         ],
       },
       {
+        heading: "The assumptions behind every table",
+        list: [
+          "The ace is high. A-K-Q and A-2-3 both count as sequences, so there are 12 possible runs, as in our [hand rankings guide](/guides/teen-patti-hand-rankings).",
+          "A wild card becomes whichever card gives the best hand type. Here it may complete a colour or a pure sequence; some tables do not allow that.",
+          "Two or more wild cards in one hand always make a trail.",
+          "The tables count hand types only. Tie rules, such as ranking a natural trail above one made with wilds, decide who wins between equal hand types but do not change how often each type is dealt.",
+          "Muflis and 999 have no wild cards. Muflis uses the classic counts; 999 has its own score table further down.",
+          "A table with different rules will have different figures.",
+        ],
+      },
+      {
+        heading: "All variants at a glance",
+        paragraphs: [
+          "Share of all hands by best hand type. Each variant has its own table further down, with the counts and how often each hand turns up.",
+        ],
+        table: {
+          headers: ["Variant", "Trail", "Pure sequence", "Sequence", "Colour", "Pair", "High card"],
+          rows: [
+            ["Classic", "0.24%", "0.22%", "3.26%", "4.96%", "16.94%", "74.39%"],
+            ["AK47", "26.15%", "3.24%", "10.37%", "8.71%", "29.54%", "21.99%"],
+            ["Joker rank declared (4 wilds)", "2.84%", "1.70%", "7.10%", "7.06%", "24.08%", "57.22%"],
+            ["Joker card drawn face up (3 wilds)", "1.96%", "1.40%", "6.32%", "6.63%", "22.97%", "60.73%"],
+            ["One printed joker", "0.55%", "0.63%", "4.35%", "5.58%", "18.70%", "70.18%"],
+            ["Two printed jokers", "1.05%", "1.00%", "5.32%", "6.13%", "20.22%", "66.28%"],
+            ["Lowest Card Joker", "17.18%", "8.83%", "26.50%", "11.87%", "35.62%", "0%"],
+            ["Best of Four", "0.93%", "0.85%", "10.73%", "15.28%", "26.54%", "45.66%"],
+          ],
+        },
+      },
+      {
+        heading: "Classic Teen Patti: the baseline",
+        paragraphs: [
+          "Every variant is measured against the standard game. Three hands in four are a plain high card, and a trail turns up about once in 425 hands. The [hand probabilities guide](/guides/teen-patti-hand-probabilities) explains these classic figures in more detail.",
+        ],
+        table: {
+          headers: ["Hand type", "Hands (of 22,100)", "Share", "How often"],
+          rows: [
+            ["Trail", "52", "0.24%", "1 in 425"],
+            ["Pure sequence", "48", "0.22%", "1 in 460"],
+            ["Sequence", "720", "3.26%", "1 in 30.7"],
+            ["Colour", "1,096", "4.96%", "1 in 20.2"],
+            ["Pair", "3,744", "16.94%", "1 in 5.9"],
+            ["High card", "16,440", "74.39%", "1 in 1.3"],
+          ],
+        },
+      },
+      {
         heading: "Muflis: lowest hand wins",
         paragraphs: [
-          "Muflis inverts the entire [ranking table](/guides/teen-patti-hand-rankings): the lowest hand wins, so the classic worst hand — 5-3-2 in mixed suits — becomes the best, and a trail of aces becomes a disaster. Nothing else about the betting changes.",
-          "The strategic effect is disorienting in the best way. Hands you have spent years folding become monsters, and the instinct to bet big on a pair works exactly against you. Expect to misread your own cards for the first few rounds — everyone does.",
+          "Muflis reverses the [ranking table](/guides/teen-patti-hand-rankings): the lowest hand wins, so the classic worst hand, 5-3-2 in mixed suits, becomes the best, and a trail of aces becomes the worst. The deal and the betting do not change.",
+          "Because the cards are dealt the same way, the classic table above still applies; only the order is turned upside down. The best Muflis hand type, high card, is also the most common, at 74.39% of hands. The worst, a trail, comes about once in 425 hands. Inside the high-card group the lowest cards win, which is why the table's rule on the ace matters. See the full [Muflis rules](/guides/teen-patti-rules#muflis).",
         ],
       },
       {
-        heading: "AK47: fixed wild cards",
+        heading: "AK47: sixteen fixed wild cards",
         paragraphs: [
-          "In AK47, every ace, king, four, and seven is a joker — a wild card its holder can count as any card needed. With sixteen of the 52 cards wild, strong hands stop being rare: trails and pure sequences appear constantly, and a hand containing no wilds at all is usually in trouble.",
-          "The adjustment is recalibrating what 'strong' means. A trail assembled from wilds is ordinary here, and the betting habits of classic Teen Patti — where a single pair is a playable hand — lose steadily at an AK47 table.",
+          "In AK47, every ace, king, four and seven is wild: 16 of the 52 cards. Only 7,140 of the 22,100 hands (32.31%) contain no wild at all.",
+        ],
+        table: {
+          headers: ["Hand type", "Hands (of 22,100)", "Share", "How often"],
+          rows: [
+            ["Trail", "5,780", "26.15%", "1 in 3.8"],
+            ["Pure sequence", "716", "3.24%", "1 in 30.9"],
+            ["Sequence", "2,292", "10.37%", "1 in 9.6"],
+            ["Colour", "1,924", "8.71%", "1 in 11.5"],
+            ["Pair", "6,528", "29.54%", "1 in 3.4"],
+            ["High card", "4,860", "21.99%", "1 in 4.5"],
+          ],
+        },
+      },
+      {
+        paragraphs: [
+          "Two things stand out. A trail (26.15%) is now dealt more often than a plain high card (21.99%), and only a pair is more common. And the ranking no longer follows rarity. A colour (8.71%) is rarer than a sequence (10.37%) but still ranks below it, and a pure sequence (3.24%) is far rarer than a trail but still ranks below it.",
+          "So a trail built from wild cards is an ordinary hand at an AK47 table, and a pair, which beats only lower pairs and plain high cards, is a modest one. The full [AK47 rules](/guides/teen-patti-rules#ak47) show how to read a hand by counting its wilds first.",
         ],
       },
       {
-        heading: "Joker rounds: random wilds",
+        heading: "Joker rounds: how the joker is chosen matters",
         paragraphs: [
-          "The broader family of joker variants designates wilds freshly each round — typically the dealer draws one or more cards from the deck, and every card of that rank becomes a joker for the hand. The character of the round then depends on luck twice over: the deal and the draw.",
-          "The habit to build is checking what is wild before betting, every single round. A hand that looks mediocre may contain two jokers; a hand that looks strong may contain none.",
+          "Joker tables pick their wild cards in different ways, and the method changes the odds. The next four tables cover the common methods. For how the game is played, see [Joker Teen Patti](/guides/teen-patti-rules#joker).",
+          "Joker rank declared: a rank is named and all four cards of that rank are wild. The figures are averaged over all 13 possible wild ranks, 287,300 rank-and-hand combinations in all.",
+        ],
+        table: {
+          headers: ["Hand type", "Combinations (of 287,300)", "Share", "How often"],
+          rows: [
+            ["Trail", "8,164", "2.84%", "1 in 35.2"],
+            ["Pure sequence", "4,880", "1.70%", "1 in 58.9"],
+            ["Sequence", "20,400", "7.10%", "1 in 14.1"],
+            ["Colour", "20,288", "7.06%", "1 in 14.2"],
+            ["Pair", "69,168", "24.08%", "1 in 4.2"],
+            ["High card", "164,400", "57.22%", "1 in 1.7"],
+          ],
+        },
+      },
+      {
+        heading: "Joker card drawn face up: three wilds left",
+        paragraphs: [
+          "A card is turned face up and set aside, and the other three cards of its rank are wild. With three wilds in the remaining 51 cards, strong hands are a little rarer than when a rank is declared. The figures cover every possible face-up card and every hand from the cards left, 1,082,900 combinations in all.",
+        ],
+        table: {
+          headers: ["Hand type", "Combinations (of 1,082,900)", "Share", "How often"],
+          rows: [
+            ["Trail", "21,268", "1.96%", "1 in 50.9"],
+            ["Pure sequence", "15,120", "1.40%", "1 in 71.6"],
+            ["Sequence", "68,400", "6.32%", "1 in 15.8"],
+            ["Colour", "71,824", "6.63%", "1 in 15.1"],
+            ["Pair", "248,688", "22.97%", "1 in 4.4"],
+            ["High card", "657,600", "60.73%", "1 in 1.6"],
+          ],
+        },
+      },
+      {
+        heading: "One printed joker added",
+        paragraphs: [
+          "One printed joker is added to the deck, making 53 cards and 23,426 possible hands. Only the joker is wild.",
+        ],
+        table: {
+          headers: ["Hand type", "Hands (of 23,426)", "Share", "How often"],
+          rows: [
+            ["Trail", "130", "0.55%", "1 in 180"],
+            ["Pure sequence", "148", "0.63%", "1 in 158"],
+            ["Sequence", "1,020", "4.35%", "1 in 23.0"],
+            ["Colour", "1,308", "5.58%", "1 in 17.9"],
+            ["Pair", "4,380", "18.70%", "1 in 5.3"],
+            ["High card", "16,440", "70.18%", "1 in 1.4"],
+          ],
+        },
+      },
+      {
+        heading: "Two printed jokers added",
+        paragraphs: [
+          "With two printed jokers the deck has 54 cards and 24,804 possible hands.",
+        ],
+        table: {
+          headers: ["Hand type", "Hands (of 24,804)", "Share", "How often"],
+          rows: [
+            ["Trail", "260", "1.05%", "1 in 95.4"],
+            ["Pure sequence", "248", "1.00%", "1 in 100"],
+            ["Sequence", "1,320", "5.32%", "1 in 18.8"],
+            ["Colour", "1,520", "6.13%", "1 in 16.3"],
+            ["Pair", "5,016", "20.22%", "1 in 4.9"],
+            ["High card", "16,440", "66.28%", "1 in 1.5"],
+          ],
+        },
+      },
+      {
+        paragraphs: [
+          "Put side by side, the method makes a clear difference. A trail comes about once in 35.2 hands when a rank is declared, once in 50.9 when the joker card is drawn face up, and once in 180 with one printed joker, against once in 425 in the classic game. Plain high-card hands fall from 74.39% in the classic game to 57.22%, 60.73% and 70.18% under those three methods. The same name, Joker, can cover all of them, so check which one the table uses.",
         ],
       },
       {
-        heading: "Lowest Card Joker",
+        heading: "Lowest Card Joker: no hand is left weak",
         paragraphs: [
-          "Here each player's own lowest card is wild — for that player only, along with any other cards of the same rank in their hand. Everyone therefore holds at least one joker, but nobody knows which rank is wild in anyone else's cards.",
-          "It is a subtler variant than AK47: hands run stronger than classic Teen Patti without being saturated in wilds, and reading opponents gets harder because their wild rank is private information. See the full [Lowest Card Joker Teen Patti rules](/guides/teen-patti-rules#lowest-card-joker) for a worked example and the questions to confirm before playing.",
+          "Here each player's own lowest card is wild, for that player only, together with any other card of the same rank in their hand. Everyone holds at least one wild, but nobody knows anyone else's wild rank.",
+        ],
+        table: {
+          headers: ["Hand type", "Hands (of 22,100)", "Share", "How often"],
+          rows: [
+            ["Trail", "3,796", "17.18%", "1 in 5.8"],
+            ["Pure sequence", "1,952", "8.83%", "1 in 11.3"],
+            ["Sequence", "5,856", "26.50%", "1 in 3.8"],
+            ["Colour", "2,624", "11.87%", "1 in 8.4"],
+            ["Pair", "7,872", "35.62%", "1 in 2.8"],
+            ["High card", "0", "0%", "Never"],
+          ],
+        },
+      },
+      {
+        paragraphs: [
+          "A plain high card cannot happen. The wild can always copy one of the other two cards, so the weakest possible result is a pair. Of the 22,100 hands, 20,768 end up as a better hand type than they would be in the classic game. Sequences (26.50%) are more common here than in AK47 (10.37%), even though AK47 has 16 wild cards shared by the whole table.",
+          "These figures treat the ace as high, so in A-9-4 the lowest card is the 4. A table that counts the ace as low would give different figures. The [Lowest Card Joker rules](/guides/teen-patti-rules#lowest-card-joker) include a worked example.",
         ],
       },
       {
-        heading: "Best of Four",
+        heading: "Best of Four: four cards, best three count",
         paragraphs: [
-          "Each player receives four cards instead of three and plays the best three-card hand they can make from them. Rankings and betting are unchanged; only average hand strength rises, since everyone is choosing the best of four possible combinations.",
-          "The practical effect is inflation. Pairs become commonplace, high-card hands become weak holdings, and the thresholds for betting and packing need to shift up accordingly. See the [full Best of Four rules guide](/guides/best-of-four-teen-patti-rules) for worked examples.",
+          "Each player receives four cards and uses the best three-card hand they can make from them. Rankings and betting are unchanged. The figures cover all 270,725 possible four-card hands.",
+        ],
+        table: {
+          headers: ["Hand type", "Hands (of 270,725)", "Share", "How often"],
+          rows: [
+            ["Trail", "2,509", "0.93%", "1 in 108"],
+            ["Pure sequence", "2,308", "0.85%", "1 in 117"],
+            ["Sequence", "29,052", "10.73%", "1 in 9.3"],
+            ["Colour", "41,376", "15.28%", "1 in 6.5"],
+            ["Pair", "71,856", "26.54%", "1 in 3.8"],
+            ["High card", "123,624", "45.66%", "1 in 2.2"],
+          ],
+        },
+      },
+      {
+        paragraphs: [
+          "High-card hands drop from 74.39% to 45.66%, colours rise from 4.96% to 15.28%, and about one hand in four is a pair (26.54%). See the [full Best of Four rules guide](/guides/best-of-four-teen-patti-rules) for worked examples.",
         ],
       },
       {
-        heading: "999",
+        heading: "999: a score instead of a ranking",
         paragraphs: [
-          "999 abandons hand rankings altogether. In the usual form, each card contributes a digit — ace as one, two through nine at face value, tens and picture cards as zero — and players arrange their three digits to get as close to 999 as possible. Closest to 999 wins the show.",
-          "Because the goal changes completely, so does hand reading: a hand full of nines and picture cards is the dream, and the trail-hunting instincts of the base game are simply irrelevant.",
+          "999 drops hand rankings altogether. In the usual form, each card becomes a digit (ace as one, two through nine at face value, tens and picture cards as zero), and players arrange their three digits into the highest number they can. Closest to 999 wins the show.",
+          "Nines are the cards that matter. Tens and picture cards count as zero, so a trail of kings, the second-best hand in the classic game, scores 000. The table counts all 22,100 three-card hands by the score they reach.",
+        ],
+        table: {
+          headers: ["Score reached", "Hands (of 22,100)", "Share"],
+          rows: [
+            ["Exactly 999", "4", "4 hands in 22,100"],
+            ["990 or more", "292", "1.32%"],
+            ["980 or more", "1,020", "4.62%"],
+            ["900 or more", "4,804", "21.74%"],
+            ["800 or more", "8,856", "40.07%"],
+            ["500 or more", "17,140", "77.56%"],
+            ["100 or more", "21,540", "97.47%"],
+            ["Exactly 000", "560", "2.53%"],
+          ],
+        },
+      },
+      {
+        paragraphs: [
+          "The median score is 730 and the average is 663.6. Only the four hands made of three nines reach 999 exactly. The [999 rules](/guides/teen-patti-rules#999-paplu) cover tie handling and the table options to confirm.",
         ],
       },
       {
@@ -986,14 +1168,14 @@ export const guides: Article[] = [
           "Community: some cards are dealt face up and shared by all players, a structure borrowed from poker",
           "Stud: a mix of face-up and face-down cards, so part of every hand is public",
           "High-Low split: the pot divides between the highest and lowest hands, rewarding both ends of the rankings",
-          "Dealer's-choice hybrids: home-table inventions that combine the mechanics above in local ways — always ask for the rules before anteing",
+          "Dealer's-choice hybrids: home-table inventions that combine the mechanics above in local ways. Always ask for the rules first",
         ],
       },
       {
-        heading: "How to approach a variant table",
+        heading: "Before you sit at a variant table",
         paragraphs: [
-          "Two things change at any variant table: the odds, and your intuitions — and the second lags the first. Wild cards in particular transform hand frequencies so thoroughly that experience from classic Teen Patti actively misleads until you recalibrate, which argues for watching a few rounds, or playing at minimal stakes, before treating any new variant as understood.",
-          "And confirm the rules where you actually play. Apps implement the 'same' variant differently — which cards are wild, how ties resolve, whether A-2-3 counts — and the rules screen for the specific table is the only description that binds. Our [rules guide](/guides/teen-patti-rules) and [sequence guide](/guides/teen-patti-sequence-guide) cover the base game these variants are built on.",
+          "Experience from the classic game misleads at a wild-card table, because the hand frequencies are so different. In AK47 a trail is dealt more often than a plain high card, and in Lowest Card Joker a plain high card never appears. Learn what an ordinary hand looks like under the variant before judging your own cards.",
+          "Confirm the rules where you actually play. Apps implement the 'same' variant differently (which cards are wild, how ties resolve, whether A-2-3 counts), and the rules screen for the specific table is the only description that binds. Our [rules guide](/guides/teen-patti-rules) and [sequence guide](/guides/teen-patti-sequence-guide) cover the base game these variants are built on.",
         ],
       },
     ],
@@ -1001,27 +1183,37 @@ export const guides: Article[] = [
       {
         question: "What is Muflis in Teen Patti?",
         answer:
-          "A variant where the lowest hand wins. The ranking table is inverted, so 5-3-2 in mixed suits becomes the best hand and a trail of aces becomes a disaster — nothing else about the betting changes.",
+          "A variant where the lowest hand wins. The ranking table is reversed, so 5-3-2 in mixed suits becomes the best hand and a trail of aces the worst. The deal is the same, so the classic odds still apply, read in reverse.",
       },
       {
         question: "Which cards are wild in AK47?",
         answer:
-          "Every ace, king, four, and seven — sixteen of the 52 cards. Strong hands stop being rare, so the betting habits of classic Teen Patti need recalibrating at an AK47 table.",
+          "Every ace, king, four and seven: 16 of the 52 cards. With that many wilds, 26.15% of hands are trails, against 0.24% in the classic game.",
+      },
+      {
+        question: "How much does a joker change Teen Patti odds?",
+        answer:
+          "It depends on how the joker is chosen. A trail comes about once in 35.2 hands when a rank is declared (four wilds), once in 50.9 when the joker card is drawn face up (three wilds), and once in 180 with one printed joker. In the classic game it is about once in 425.",
+      },
+      {
+        question: "Can you get a high-card hand in Lowest Card Joker?",
+        answer:
+          "No. Your lowest card is wild and can always copy one of your other cards, so the weakest possible hand is a pair.",
       },
       {
         question: "How does the 999 variant work?",
         answer:
-          "It abandons hand rankings altogether. Each card contributes a digit — ace as one, two through nine at face value, tens and picture cards as zero — and players arrange their three digits to get as close to 999 as possible.",
+          "It drops hand rankings altogether. Each card becomes a digit (ace as one, two through nine at face value, tens and picture cards as zero), and players arrange their three digits to get as close to 999 as possible. Only 4 of the 22,100 possible hands score exactly 999.",
+      },
+      {
+        question: "How were these odds calculated?",
+        answer:
+          "Every possible hand was counted exactly: all 22,100 three-card hands from a 52-card deck, more when printed jokers are added, and all 270,725 four-card hands for Best of Four. The assumptions, such as ace high and A-2-3 counting as a sequence, are listed on the page.",
       },
       {
         question: "Do all apps offer the same variants?",
         answer:
           "No. Variant selections change with updates and differ table by table, and this directory has not verified variant availability for its listed games. The rules screen of the actual table you join is the only authority.",
-      },
-      {
-        question: "How should I approach an unfamiliar variant table?",
-        answer:
-          "Watch a few rounds, or play at minimal stakes, before treating any new variant as understood. Wild cards in particular change hand frequencies so thoroughly that experience from classic Teen Patti actively misleads until you recalibrate.",
       },
     ],
   },
