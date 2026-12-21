@@ -100,6 +100,16 @@ export default async function GamePage({ params }: PageProps) {
           </div>
         </div>
       </header>
+      {game.heroImage ? (
+        <Image
+          src={game.heroImage}
+          alt={game.heroImageAlt ?? `${game.name} featured image`}
+          width={1200}
+          height={675}
+          className="mt-6 h-auto w-full rounded-2xl border border-slate-200"
+          priority
+        />
+      ) : null}
 
       <p className="mt-5 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-amber-900">
         {game.informationalStatus} This page is an independent listing, not an

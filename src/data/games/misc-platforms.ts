@@ -336,4 +336,29 @@ export const miscPlatforms: GameEntry[] = [
     publishedAt: "2026-12-01",
     updatedAt: "2026-12-01",
   }),
+  defineGame({
+    name: "KKK Rummy",
+    slug: "kkk-rummy",
+    downloadUrl: "https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392",
+    // Name-based category, same as the other "X Rummy" apps; the icon shows slot reels, so never describe it as rummy-only.
+    category: "Rummy-focused platform",
+    shortDescription:
+      "KKK Rummy went live on 21 December 2026. The icon puts slot reels beside the word Rummy, and no game list has been published yet.",
+    fullDescription:
+      "This page now carries the KKK Rummy download link. The app became playable on 21 December 2026, 8:00 AM IST. The download page it opens is branded Saga Slots, and the file it offers is named sagaslots; the operator confirmed this is the KKK Rummy link. The name says rummy, but the icon is built around slot reels, so the app may not be card games only. No game list has been published that we can check. The operator or developer, welcome bonus, promo code, minimum deposit and withdrawal, app size, version number and Play Store listing are all unconfirmed too. If you see figures for any of these elsewhere, they have not been confirmed here.",
+    informationalStatus:
+      "Added on launch day, 21 December 2026. Apart from the launch time and the download link, every detail of KKK Rummy is still unconfirmed.",
+    // Not reviewed: no app copy available, so Teen Patti relevance is
+    // genuinely unknown. Must not default to "none" (see TeenPattiRelevance).
+    teenPattiRelevance: "unknown",
+    tags: ["newly-launched"],
+    featured: true,
+    featuredImage: "/images/games/kkk-rummy-featured.webp",
+    heroImage: "/images/games/kkk-rummy-featured.webp",
+    heroImageAlt: "Minimal flat-lay of a phone, a neat stack of playing cards and three small reel-shaped tokens on a light grey desk",
+    safetyNotes:
+      "This directory has not checked the app's package name, requested permissions or signing certificate. Look at those on your own phone before installing.",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+  }),
 ];

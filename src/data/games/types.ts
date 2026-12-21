@@ -92,6 +92,9 @@ export type GameEntry = {
   logo: string;
   /** Path under /public used for social sharing / featured slots. */
   featuredImage: string;
+  /** Optional 16:9 image shown on the game page under the header. Only set when one exists. */
+  heroImage?: string;
+  heroImageAlt?: string;
   /** Only set when a documented official source has been supplied. */
   officialWebsite?: string;
   /** Owner-supplied download/redirect link (their own affiliate/tracking URL). Only set when explicitly supplied — never invented. */

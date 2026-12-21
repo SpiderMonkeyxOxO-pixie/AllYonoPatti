@@ -28,17 +28,7 @@ export type UpcomingGame = {
 // launched 2026-11-16, Rush Gala launched 2026-11-23, and Spin Dost
 // launched 2026-12-01; all moved into the main game collection
 // (src/data/games).
-export const upcomingGames: UpcomingGame[] = [
-  {
-    slug: "kkk-rummy",
-    name: "KKK Rummy",
-    logo: "/images/games/kkk-rummy.webp",
-    releaseDate: "2026-12-21",
-    windowStart: "08:00",
-    blurb:
-      "Only the launch time is known so far. There is no official link, bonus, promo code or confirmed game list yet, so we will add details after it goes live.",
-  },
-];
+export const upcomingGames: UpcomingGame[] = [];
 
 const IST_OFFSET_MINUTES = 5 * 60 + 30;
 
