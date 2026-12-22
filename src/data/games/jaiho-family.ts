@@ -35,7 +35,7 @@ export const jaihoFamily: GameEntry[] = [
       "Jaiho Rummy promo code status, with the link this site lists, which now leads to rushgala.club (shared with Rush Gala). We have not confirmed who operates it or any other Jaiho Rummy domain.",
     category: "Rummy-focused platform",
     shortDescription:
-      "The Jaiho family's rummy app, reportedly pairing Indian rummy tables with Teen Patti-style games.",
+      "The Jaiho family's rummy app, reportedly pairing Indian rummy tables with Teen Patti-style games. Shares Rush Gala's referral link.",
     fullDescription:
       "Jaiho Rummy takes the family's card-game slot, with Indian rummy formats as the advertised core and Teen Patti-style tables commonly mentioned in the same breath. Rummy apps in this segment tend to emphasise quick matchmaking and small-stakes tables, but we have not confirmed how this particular app handles stakes, accounts, or withdrawals. Treat its published claims as unverified until you have checked them at the source. Jaiho Rummy now shares its referral link with Rush Gala, so the download button opens the Rush Gala download site (rushgala.club).",
     // Mode: rummy is the advertised core, but Teen Patti-style tables are
@@ -79,7 +79,7 @@ export const jaihoFamily: GameEntry[] = [
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
     shortDescription:
-      "The Jaiho family's spin-branded app, built around wheel and spin-style games by most accounts.",
+      "The Jaiho family's spin-branded app, built around wheel and spin-style games by most accounts. Shares Rummy Zip's referral link.",
     fullDescription:
       "Jaiho Spin is described around spin-wheel mechanics — short rounds where a wheel or reel decides the outcome — rather than the longer card sessions of its rummy sibling. Spin-style apps rely heavily on reward-style presentation, which is worth keeping in mind when you evaluate screenshots or promotional videos. This directory has not verified its mechanics, odds disclosures, or operator details. Jaiho Spin now shares its referral link with Rummy Zip, so the download button opens the Rummy Zip download site (rummyzip7.com).",
     tags: ["jaiho", "spin"],
