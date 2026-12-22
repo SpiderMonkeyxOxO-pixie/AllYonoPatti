@@ -8,7 +8,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "ABC Rummy",
     slug: "abc-rummy",
-    downloadUrl: "https://www.11abcrummy.com/?code=6X4TN4LWGST&t=1781949033",
+    downloadUrl: "/go/abc-rummy",
     category: "Rummy-focused platform",
     shortDescription:
       "A rummy app with a back-to-basics name, reportedly offering standard Indian rummy formats.",
@@ -23,7 +23,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Boss Rummy",
     slug: "boss-rummy",
-    downloadUrl: "https://www.bossrummyv.com/?code=9HF54MYMV8X&t=1781969528",
+    downloadUrl: "/go/boss-rummy",
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -37,7 +37,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Game Rummy",
     slug: "game-rummy",
-    downloadUrl: "https://gamerummyq.com/?code=GAF5Y5CUMVU&t=1781950990",
+    downloadUrl: "/go/game-rummy",
     category: "Rummy-focused platform",
     shortDescription:
       "A generically-named rummy app reported to carry the standard mix of Indian rummy tables.",
@@ -54,7 +54,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Gogo Rummy",
     slug: "gogo-rummy",
-    downloadUrl: "https://www.gogorummy30.com/?code=V4U7LU1TUDZ&t=1781951275",
+    downloadUrl: "/go/gogo-rummy",
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -68,7 +68,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Hi Rummy",
     slug: "hi-rummy",
-    downloadUrl: "https://joinhirummy.cc/?code=RX37ZA9H7G7&t=1781952763",
+    downloadUrl: "/go/hi-rummy",
     category: "Rummy-focused platform",
     // Reviewed: copy names only "the usual companion card games" generically,
     // no Teen Patti text.
@@ -83,7 +83,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Ind Rummy",
     slug: "ind-rummy",
-    downloadUrl: "https://indrummyvip30.com/?code=2BAB6MWU1ST&t=1781954340",
+    downloadUrl: "/go/ind-rummy",
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -97,7 +97,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "INR Rummy",
     slug: "inr-rummy",
-    downloadUrl: "https://inrrummysvip.net/?code=JMQK62EW7RW&t=1781969140",
+    downloadUrl: "/go/inr-rummy",
     aliases: ["INR-Rummy"],
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -114,7 +114,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Joy Rummy",
     slug: "joy-rummy",
-    downloadUrl: "https://www.joyrummy8.com/?code=J5KZREFFUG5&t=1781969686",
+    downloadUrl: "/go/joy-rummy",
     aliases: ["Joy-Rummy"],
     category: "Rummy-focused platform",
     // Reviewed: copy names only "occasional side games" generically, no
@@ -130,7 +130,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Love Rummy",
     slug: "love-rummy",
-    downloadUrl: "https://www.loverummy88.com/?code=R6KTL37DEVW&t=1781958746",
+    downloadUrl: "/go/love-rummy",
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -144,7 +144,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Max Rummy",
     slug: "max-rummy",
-    downloadUrl: "https://www.maxrummy99.com/?code=QUMV1MBQR7L&t=1783566019",
+    downloadUrl: "/go/max-rummy",
     aliases: ["MAX RUMMY"],
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -161,7 +161,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "OkRummy",
     slug: "ok-rummy",
-    downloadUrl: "https://www.okrummy48.com/?code=H2GNJTTB4TP&t=1781959294",
+    downloadUrl: "/go/ok-rummy",
     aliases: ["OK Rummy", "OkRUMMY"],
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -176,7 +176,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Rumble Rummy",
     slug: "rumble-rummy",
-    downloadUrl: "https://www.rumblerummy333.net/?code=82MDH43NXH9&t=1781961857",
+    downloadUrl: "/go/rumble-rummy",
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -223,7 +223,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Rummy888",
     slug: "rummy-888",
-    downloadUrl: "https://rummy888vip37.com/?code=TPUREFESN3G&t=1781963064",
+    downloadUrl: "/go/rummy-888",
     aliases: ["Rummy 888"],
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -239,7 +239,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Rummy Ludo",
     slug: "rummy-ludo",
-    downloadUrl: "https://www.rummyludo1.com/?code=UWPCL2TP9N3&t=1781963324",
+    downloadUrl: "/go/rummy-ludo",
     aliases: ["Rummy-Ludo"],
     category: "Multi-game platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -268,7 +268,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Win Rummy",
     slug: "win-rummy",
-    downloadUrl: "https://www.winrummy10.com/?code=8JT9D83WCC3&t=1785293043",
+    downloadUrl: "/go/winrummy",
     category: "Multi-game platform",
     logo: "/images/games/win-rummy.png",
     featuredImage: "/images/games/win-rummy.png",
@@ -311,7 +311,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Money Rummy",
     slug: "money-rummy",
-    downloadUrl: "https://moneyrummyff.com/?code=T1XR7S7YJ9T&t=1788922546",
+    downloadUrl: "/go/money-rummy",
     category: "Rummy-focused platform",
     logo: "/images/games/money-rummy.jpg",
     featuredImage: "/images/games/money-rummy.jpg",

@@ -139,8 +139,12 @@ function validate(entries: GameEntry[]): GameEntry[] {
 
     // A downloadUrl must be a real, syntactically valid link — not an
     // unfilled template placeholder that would otherwise ship silently as
-    // a broken Download button.
-    if (g.downloadUrl) {
+    // a broken Download button. A "/go/<key>" path is also valid: it goes
+    // through the server-side click tracker, which redirects to the
+    // owner-approved destination.
+    if (g.downloadUrl && /^\/go\/[a-z0-9][a-z0-9_-]{0,59}$/.test(g.downloadUrl)) {
+      // tracked referral link, nothing more to check here
+    } else if (g.downloadUrl) {
       let parsed: URL | null = null;
       try {
         parsed = new URL(g.downloadUrl);

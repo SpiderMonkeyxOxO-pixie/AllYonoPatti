@@ -9,7 +9,7 @@ export const yonoFamily: GameEntry[] = [
   defineGame({
     name: "Yono Rummy",
     slug: "yono-rummy",
-    downloadUrl: "https://yonorummy044.com/?code=VIPDW9AGUXM&t=1781968802",
+    downloadUrl: "/go/yono-rummy",
     aliases: ["YonoRummy", "Yono Rummy App"],
     category: "Rummy-focused platform",
     featured: true,
@@ -41,7 +41,7 @@ export const yonoFamily: GameEntry[] = [
   defineGame({
     name: "Yono Games",
     slug: "yono-games",
-    downloadUrl: "https://yonogamese.com/?code=GK19NGYEZT2&t=1781968659",
+    downloadUrl: "/go/yono-games",
     aliases: ["YonoGames", "Yono Game"],
     category: "Multi-game platform",
     featured: true,
@@ -67,7 +67,7 @@ export const yonoFamily: GameEntry[] = [
   defineGame({
     name: "Yono 777",
     slug: "yono-777",
-    downloadUrl: "https://yononewgames.vip/?code=SCHFQRY8DAS",
+    downloadUrl: "/go/yono-777",
     aliases: ["Yono777"],
     category: "Slots-style platform",
     featured: true,
@@ -92,7 +92,7 @@ export const yonoFamily: GameEntry[] = [
   defineGame({
     name: "Yono Slots",
     slug: "yono-slots",
-    downloadUrl: "https://www.uonoslots.fun/?code=59YLFBFUNDL&t=1781968918",
+    downloadUrl: "/go/yono-slots",
     aliases: ["YonoSlots"],
     category: "Slots-style platform",
     // Reviewed: copy names only "card tables" generically, no Teen Patti text.
@@ -110,7 +110,7 @@ export const yonoFamily: GameEntry[] = [
   defineGame({
     name: "Yono Arcade",
     slug: "yono-arcade",
-    downloadUrl: "https://yonoofficial1.com/?code=96LVCHSK6LN&t=1781968544",
+    downloadUrl: "/go/yono-arcade",
     aliases: ["YonoArcade"],
     category: "Arcade & casual games",
     shortDescription:
@@ -133,7 +133,7 @@ export const yonoFamily: GameEntry[] = [
   defineGame({
     name: "Yono Vip",
     slug: "yono-vip",
-    downloadUrl: "https://uonovipplay.vip/?code=9U8GYEWZ9LN&t=1781969008",
+    downloadUrl: "/go/yono-vip",
     aliases: ["Yono VIP"],
     category: "Multi-game platform",
     // Reviewed: copy names only "card tables" generically, no Teen Patti text.
@@ -150,7 +150,7 @@ export const yonoFamily: GameEntry[] = [
   defineGame({
     name: "Yn 777",
     slug: "yn-777",
-    downloadUrl: "https://www.y754.com/?code=4SW8P8RDE8P&t=1781968442",
+    downloadUrl: "/go/yn-777",
     aliases: ["YN777", "Yn777"],
     category: "Slots-style platform",
     // Reviewed: copy names only "card tables" generically, no Teen Patti text.

@@ -1547,7 +1547,7 @@ export const posts: Article[] = [
       {
         heading: "Downloading Cash Rummy",
         paragraphs: [
-          "Download Cash Rummy here: [Cash Rummy](https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345).",
+          "Download Cash Rummy here: [Cash Rummy](/go/cash-rummy).",
         ],
       },
       {

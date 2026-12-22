@@ -8,7 +8,7 @@ export const slotsFamily: GameEntry[] = [
   defineGame({
     name: "567 Slots",
     slug: "567-slots",
-    downloadUrl: "https://join567slots.cc/?code=9UXNF2XJ68V&t=1781948821",
+    downloadUrl: "/go/567-slots",
     aliases: ["567Slots"],
     category: "Slots-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -23,7 +23,7 @@ export const slotsFamily: GameEntry[] = [
   defineGame({
     name: "Ind Slots",
     slug: "ind-slots",
-    downloadUrl: "https://www.indslotsgame.com/?code=T2QAZY5XRX5&t=1781954995",
+    downloadUrl: "/go/ind-slots",
     category: "Slots-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -37,7 +37,7 @@ export const slotsFamily: GameEntry[] = [
   defineGame({
     name: "Saga Slots",
     slug: "saga-slots",
-    downloadUrl: "https://www.sagaslots23.com/?code=0QHQQDQR832&t=1781963464",
+    downloadUrl: "/go/saga-slots",
     category: "Slots-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -67,7 +67,7 @@ export const slotsFamily: GameEntry[] = [
   defineGame({
     name: "Slots Winner",
     slug: "slots-winner",
-    downloadUrl: "https://slotswinnerk.com/?code=PGVZ35PE57E&t=1781965038",
+    downloadUrl: "/go/slots-winner",
     category: "Slots-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",

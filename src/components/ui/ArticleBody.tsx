@@ -39,6 +39,19 @@ function renderWithLinks(text: string): ReactNode[] {
           {label}
         </a>,
       );
+    } else if (href.startsWith("/go/")) {
+      // Referral link through the server-side click tracker. Must stay a
+      // plain <a>: a Next.js <Link> would try to load /go/... as an app page.
+      nodes.push(
+        <a
+          key={`link-${key++}`}
+          href={href}
+          target="_blank"
+          rel="sponsored nofollow noopener noreferrer"
+        >
+          {label}
+        </a>,
+      );
     } else {
       // Strip any "#anchor" suffix before checking the target article
       // exists — the fragment points at a subsection, not a separate slug.

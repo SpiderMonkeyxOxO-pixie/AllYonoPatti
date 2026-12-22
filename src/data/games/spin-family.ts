@@ -22,7 +22,7 @@ export const spinFamily: GameEntry[] = [
   defineGame({
     name: "Spin 101",
     slug: "spin-101",
-    downloadUrl: "https://spin101-f.com/?code=Z9BRWVJXE7T&t=1781966141",
+    downloadUrl: "/go/spin-101",
     category: "Spin-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -36,7 +36,7 @@ export const spinFamily: GameEntry[] = [
   defineGame({
     name: "Spin Crush",
     slug: "spin-crush",
-    downloadUrl: "https://spincrush61.com/?code=ADE75XVN5W2&t=1782646860",
+    downloadUrl: "/go/spin-crush",
     category: "Spin-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -52,7 +52,7 @@ export const spinFamily: GameEntry[] = [
   defineGame({
     name: "Spin Gold",
     slug: "spin-gold",
-    downloadUrl: "https://spingoldvipagent.cc/?code=S9VSKRLMRJB&t=1781965765",
+    downloadUrl: "/go/spin-gold",
     category: "Spin-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -67,7 +67,7 @@ export const spinFamily: GameEntry[] = [
   defineGame({
     name: "Spin Winner",
     slug: "spin-winner",
-    downloadUrl: "https://spinwinner-y.com/?code=QVT5YKQQ4ZZ&t=1781966029",
+    downloadUrl: "/go/spin-winner",
     category: "Spin-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -81,7 +81,7 @@ export const spinFamily: GameEntry[] = [
   defineGame({
     name: "Yes Spin",
     slug: "yes-spin",
-    downloadUrl: "https://www.yesspinclub.com/?code=47TPM5YAUBY&t=1781968075",
+    downloadUrl: "/go/yes-spin",
     category: "Spin-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -95,7 +95,7 @@ export const spinFamily: GameEntry[] = [
   defineGame({
     name: "Jeet Spin",
     slug: "jeet-spin",
-    downloadUrl: "https://www.jeetspin12.com/?code=SYHPBD5M972&t=1790735445",
+    downloadUrl: "/go/jeet-spin",
     category: "Spin-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",

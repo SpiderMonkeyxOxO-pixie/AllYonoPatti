@@ -8,7 +8,7 @@ export const jaihoFamily: GameEntry[] = [
   defineGame({
     name: "Jaiho 777",
     slug: "jaiho-777",
-    downloadUrl: "https://jaiho77790.com/?code=RZP8TTL2EXP&t=1781955169",
+    downloadUrl: "/go/jaiho-777",
     aliases: ["Jahio 777", "Jaiho777"],
     category: "Slots-style platform",
     featured: true,
@@ -48,7 +48,7 @@ export const jaihoFamily: GameEntry[] = [
   defineGame({
     name: "Jaiho Slot",
     slug: "jaiho-slot",
-    downloadUrl: "https://www.jaihoslots24.com/?code=QJS2Y15LD48&t=1781957788",
+    downloadUrl: "/go/jaiho-slots",
     aliases: ["Jaiho Slots"],
     category: "Slots-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -88,7 +88,7 @@ export const jaihoFamily: GameEntry[] = [
   defineGame({
     name: "Jaiho Win",
     slug: "jaiho-win",
-    downloadUrl: "https://www.jaihowin11.com/?code=XZD1DCCQ3N4&t=1781958256",
+    downloadUrl: "/go/jaiho-win",
     aliases: ["JaihoWin"],
     category: "Multi-game platform",
     // Reviewed: copy names only "card tables" generically, no Teen Patti text.
@@ -105,7 +105,7 @@ export const jaihoFamily: GameEntry[] = [
   defineGame({
     name: "Jaiho91",
     slug: "jaiho-91",
-    downloadUrl: "https://jaiho91agents.com/?code=C42CFSG9NU1&t=1781970545",
+    downloadUrl: "/go/jaiho-91",
     aliases: ["Jaiho 91"],
     category: "Multi-game platform",
     shortDescription:
@@ -121,7 +121,7 @@ export const jaihoFamily: GameEntry[] = [
   defineGame({
     name: "Jaiho Arcade",
     slug: "jaiho-arcade",
-    downloadUrl: "https://www.jaihoarcade48.com/?code=74SY92P3WEB&t=1781955258",
+    downloadUrl: "/go/jaiho-arcade",
     aliases: ["JaihoArcade"],
     category: "Arcade & casual games",
     // Reviewed: copy names only "familiar card options" generically, no

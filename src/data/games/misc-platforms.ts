@@ -9,7 +9,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "101Z",
     slug: "101z",
-    downloadUrl: "https://101z19.com/?code=398FMU1E4UC&t=1781948650",
+    downloadUrl: "/go/101z",
     aliases: ["101z", "101 Z"],
     category: "Multi-game platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -40,7 +40,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "789 Jackpot",
     slug: "789-jackpot",
-    downloadUrl: "https://join789jackpots.cc/?code=VJJL7DL96SG&t=1781948943",
+    downloadUrl: "/go/789-jackpots",
     aliases: ["789Jackpot"],
     category: "Slots-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -73,7 +73,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Bingo 101",
     slug: "bingo-101",
-    downloadUrl: "https://bingo101.info/?code=3WFYXGESSL8&t=1781949273",
+    downloadUrl: "/go/bingo-101",
     aliases: ["Bingo101"],
     category: "Bingo-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -88,7 +88,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Club INR",
     slug: "club-inr",
-    downloadUrl: "https://clubinr2.top/?code=WZJ9KYQMY2X&t=1781949863",
+    downloadUrl: "/go/club-inr",
     aliases: ["ClubINR"],
     category: "Multi-game platform",
     // Reviewed: copy names only "card tables" generically, no Teen Patti text.
@@ -104,7 +104,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Hindi777",
     slug: "hindi-777",
-    downloadUrl: "https://www.hindi777agent4.com/?code=7LFAXV7ZFX2&t=1781953691",
+    downloadUrl: "/go/hindi-777",
     aliases: ["Hindi 777"],
     category: "Slots-style platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -119,7 +119,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Ind Club",
     slug: "ind-club",
-    downloadUrl: "https://indclub38.com/?code=W231VYT9S4K&t=1781953944",
+    downloadUrl: "/go/ind-club",
     category: "Multi-game platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
@@ -133,7 +133,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Maha Games",
     slug: "maha-games",
-    downloadUrl: "https://mahagames-a.com/?code=J245HMNW4C3&t=1781958855",
+    downloadUrl: "/go/maha-games",
     aliases: ["MahaGames"],
     category: "Multi-game platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -148,7 +148,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "MBM Bet",
     slug: "mbm-bet",
-    downloadUrl: "https://www.mbmbet21.com/?code=UPHZHE49PH6&t=1781958952",
+    downloadUrl: "/go/mbm-bet",
     aliases: ["MBMBet"],
     category: "Multi-game platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -165,7 +165,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Neta Vip",
     slug: "neta-vip",
-    downloadUrl: "https://neta7.vip/?code=DR0TFBX29CG&t=1781959176",
+    downloadUrl: "/go/neta-vip",
     aliases: ["Neta VIP", "NetaVip"],
     category: "Multi-game platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -204,7 +204,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "VIP Rummy",
     slug: "vip-rummy",
-    downloadUrl: "https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153",
+    downloadUrl: "/go/vip-rummy",
     category: "Rummy-focused platform",
     shortDescription:
       "VIP Rummy pairs a crowned-rummy branding with a green-diamond background — launched 20 October 2026.",
@@ -225,7 +225,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Spin Rummy",
     slug: "spin-rummy",
-    downloadUrl: "https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810",
+    downloadUrl: "/go/spin-rummy",
     category: "Rummy-focused platform",
     shortDescription:
       "Spin Rummy pairs a spin-wheel icon with the rummy format in the same green-diamond branding as others in this network — launched 30 October 2026.",
@@ -246,7 +246,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Cash Rummy",
     slug: "cash-rummy",
-    downloadUrl: "https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345",
+    downloadUrl: "/go/cash-rummy",
     category: "Multi-game platform",
     shortDescription:
       "Cash Rummy is a ten-game platform — Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, and Roulette — launched 5 November 2026.",
@@ -269,7 +269,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "123Rummy",
     slug: "123-rummy",
-    downloadUrl: "https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556",
+    downloadUrl: "/go/123-rummy",
     aliases: ["123 Rummy"],
     category: "Rummy-focused platform",
     shortDescription:
@@ -291,7 +291,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Rush Gala",
     slug: "rush-gala",
-    downloadUrl: "https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331",
+    downloadUrl: "/go/rush-gala",
     category: "Multi-game platform",
     shortDescription:
       "Rush Gala is a four-game casino-style app — Slots, Fishing, Fly, and Roulette — launched 23 November 2026. Not a Teen Patti or rummy title.",
@@ -314,7 +314,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "Spin Dost",
     slug: "spin-dost",
-    downloadUrl: "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
+    downloadUrl: "/go/spindost",
     // Best guess from the branding alone — a gold-and-green casino-marquee
     // wordmark with a poker-chip/spade icon doesn't clearly point to one
     // genre, so "Spin-style platform" is a guess, not a confirmed category.
@@ -339,7 +339,7 @@ export const miscPlatforms: GameEntry[] = [
   defineGame({
     name: "KKK Rummy",
     slug: "kkk-rummy",
-    downloadUrl: "https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392",
+    downloadUrl: "/go/saga-slots",
     // Name-based category, same as the other "X Rummy" apps; the icon shows slot reels, so never describe it as rummy-only.
     category: "Rummy-focused platform",
     shortDescription:
