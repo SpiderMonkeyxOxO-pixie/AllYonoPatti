@@ -2543,13 +2543,13 @@ export const posts: Article[] = [
       {
         heading: "The Jaiho Rummy Link This Site Lists",
         paragraphs: [
-          "Jaiho Rummy, the real app this directory tracks, is reached through jaihorummyagent.club, not jaihorummycode.com — a different domain entirely, not a typo variant of it. That is the download link listed on this site's own [Jaiho Rummy profile page](/games/jaiho-rummy), and it is the only Jaiho Rummy link listed in this directory. We have not confirmed who operates it. If you arrived here looking for a way to install or sign into Jaiho Rummy, that profile page is the place to go, not a guessed domain name.",
+          "Jaiho Rummy, the real app this directory tracks, is reached through the download link on this site, which now leads to rushgala.club because Jaiho Rummy shares its referral link with Rush Gala. It does not go to jaihorummycode.com — a different domain entirely, not a typo variant of it. That is the download link listed on this site's own [Jaiho Rummy profile page](/games/jaiho-rummy), and it is the only Jaiho Rummy link listed in this directory. We have not confirmed who operates it. If you arrived here looking for a way to install or sign into Jaiho Rummy, that profile page is the place to go, not a guessed domain name.",
         ],
       },
       {
         heading: "Why the Confusion Likely Happened",
         paragraphs: [
-          "\"Jaihorummycode.com\" reads like a reasonable guess — app name, plus \"code,\" plus \".com\" — but it doesn't match how any app in this family actually names its domain. Checked against this directory's own listings, the real domains are jaihorummyagent.club (Jaiho Rummy), jaihoslots24.com (Jaiho Slot), jaihowin11.com (Jaiho Win), jaiho91agents.com (Jaiho91), jaiho77790.com (Jaiho 777), and 7jaihospinagent.com (Jaiho Spin). None of them put the word \"code\" in the domain itself — the promo code is a parameter in the link, not part of the web address. A search for \"[app name]code.com\" is an understandable pattern to try, especially for anyone who has seen a referral code and assumed it belonged in the domain, but it isn't how this operator (or most apps in this segment) actually structures its links.",
+          "\"Jaihorummycode.com\" reads like a reasonable guess — app name, plus \"code,\" plus \".com\" — but it doesn't match how any app in this family actually names its domain. The download links this directory lists currently lead to rushgala.club (Jaiho Rummy, shared with Rush Gala), l7k4j3xx.jaihogo.com (Jaiho Slot), jaihowin9.com (Jaiho Win), jaiho91api.com (Jaiho91), jaiho77792.com (Jaiho 777), and rummyzip7.com (Jaiho Spin, shared with Rummy Zip). None of them put the word \"code\" in the domain itself — the promo code is a parameter in the link, not part of the web address. A search for \"[app name]code.com\" is an understandable pattern to try, especially for anyone who has seen a referral code and assumed it belonged in the domain, but it isn't how this operator (or most apps in this segment) actually structures its links.",
         ],
       },
       {
@@ -2580,7 +2580,7 @@ export const posts: Article[] = [
       {
         question: "What is Jaiho Rummy's real domain?",
         answer:
-          "jaihorummyagent.club, which is the link listed on this site. We have not confirmed who operates it. jaihorummycode.com is a different, non-resolving domain name, not an alternate or shortened version of the real one.",
+          "The download link listed on this site, which now leads to rushgala.club because Jaiho Rummy shares its referral link with Rush Gala. We have not confirmed who operates it. jaihorummycode.com is a different, non-resolving domain name, not an alternate or shortened version of the real one.",
       },
       {
         question:

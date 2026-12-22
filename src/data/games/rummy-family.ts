@@ -208,7 +208,7 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Rummy77",
     slug: "rummy-77",
-    downloadUrl: "https://rummy77z.vip/?code=F3VMY7HUKLD&t=1781962775",
+    downloadUrl: "/go/maha-games",
     aliases: ["Rummy 77"],
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
@@ -216,7 +216,7 @@ export const rummyFamily: GameEntry[] = [
     shortDescription:
       "A 77-numbered rummy app reported to blend classic tables with lightweight bonus mechanics.",
     fullDescription:
-      "Rummy77 pairs standard Indian rummy with the number-luck branding common to this family of apps. Some listings mention daily bonus mechanics layered over the tables — the kind of retention feature that is easy to overstate in promotional material, so weigh such claims accordingly. Operator identity, bonus terms, and table rules all remain unverified for this listing.",
+      "Rummy77 pairs standard Indian rummy with the number-luck branding common to this family of apps. Some listings mention daily bonus mechanics layered over the tables — the kind of retention feature that is easy to overstate in promotional material, so weigh such claims accordingly. Operator identity, bonus terms, and table rules all remain unverified for this listing. Rummy77 now shares its referral link with Maha Games, so the download button opens the Maha Games download site (mahagames49.com).",
     tags: ["rummy", "numbered"],
     relatedGameSlugs: ["rummy-91", "rummy-888", "hindi-777"],
   }),
@@ -254,14 +254,14 @@ export const rummyFamily: GameEntry[] = [
   defineGame({
     name: "Top Rummy",
     slug: "top-rummy",
-    downloadUrl: "https://www.toprummy.cc/?code=M4GW3PJNE81&t=1781967667",
+    downloadUrl: "/go/spin-rummy",
     category: "Rummy-focused platform",
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
     shortDescription:
       "A rummy app whose superlative branding positions it as a leading option, a claim to weigh carefully.",
     fullDescription:
-      "Top Rummy's name is a marketing claim in itself, and it is the kind of claim this directory exists to put in context: 'top' reflects branding, not any ranking or endorsement. Its reported offering is conventional — Indian rummy formats with standard table types. Judge it by verifiable specifics like operator identity and withdrawal terms rather than the name, none of which have been confirmed here.",
+      "Top Rummy's name is a marketing claim in itself, and it is the kind of claim this directory exists to put in context: 'top' reflects branding, not any ranking or endorsement. Its reported offering is conventional — Indian rummy formats with standard table types. Judge it by verifiable specifics like operator identity and withdrawal terms rather than the name, none of which have been confirmed here. Top Rummy now shares its referral link with Spin Rummy, so the download button opens the Spin Rummy download site (spinrummy.cx).",
     tags: ["rummy", "card-games"],
     relatedGameSlugs: ["boss-rummy", "max-rummy", "rumble-rummy"],
   }),
