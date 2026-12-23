@@ -163,9 +163,9 @@ export const jaihoFamily: GameEntry[] = [
     featured: true,
     tags: ["jaiho", "teen-patti", "rummy", "multi-game", "newly-launched"],
     safetyNotes:
-      "Confirm the operator name and read the terms inside the app before depositing — this directory has not independently verified Yonotech Pvt. Ltd. as the operator.",
+      "Confirm the operator name and read the terms inside the app before signing up — this directory has not independently verified Yonotech Pvt. Ltd. as the operator.",
     publishedAt: "2026-10-14",
-    updatedAt: "2026-10-15",
+    updatedAt: "2026-12-23",
     relatedGameSlugs: ["jaiho-win", "jaiho-rummy", "jaiho-91"],
     relatedArticleSlugs: ["jaiho-play-teen-patti-check"],
   }),

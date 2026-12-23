@@ -5,7 +5,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "Legalities of Online Gaming in India — An Overview",
   description:
-    "A high-level educational overview of how online real-money gaming is regulated in India, why the position varies by state, and how to check the rules where you live.",
+    "Online money games have been banned across India since 1 May 2026, whether based on skill or chance. A plain overview of the rule and how to check it.",
   path: "/legalities",
 });
 
@@ -29,8 +29,8 @@ export default function LegalitiesPage() {
           </strong>{" "}
           It describes the general shape of how online gaming is regulated in
           India without reaching conclusions about any specific platform,
-          game, or state. Laws in this area change frequently; always check
-          the current rules where you live.
+          game, or state. Laws in this area change; always check the current
+          rules.
         </p>
 
         <h2>The national rule for online money games</h2>
@@ -78,8 +78,8 @@ export default function LegalitiesPage() {
 
         <h2>How to check your position</h2>
         <p>
-          Look for current, primary sources: your state government&apos;s
-          publications, central ministry announcements on online gaming, and
+          Look for current, primary sources: the text of the 2025 Act and the
+          2026 Rules, central ministry announcements on online gaming, and
           reporting from established news organisations — dated within the
           last year, because older material in this area misleads. Platform
           marketing pages are not a source for whether that platform is legal

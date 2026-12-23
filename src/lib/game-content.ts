@@ -91,7 +91,7 @@ export function buildGameFaqs(game: GameEntry): FaqItem[] {
         : `This directory does not host downloads or APK files and has no verified official source on record for ${game.name}. If you decide to install it, locate the operator's documented official channel yourself and avoid third-party APK mirrors, which are a common route for tampered apps.`,
     },
     {
-      question: `Is ${game.name} legal in my state?`,
+      question: `Is ${game.name} legal in India?`,
       answer: `Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether based on skill or chance. We have not classified ${game.name}. Our legalities page explains the rule.`,
     },
   ];

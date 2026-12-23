@@ -62,12 +62,12 @@ export const miscPlatforms: GameEntry[] = [
     // Reviewed: no Teen Patti text anywhere in this entry's copy.
     teenPattiRelevance: "none",
     shortDescription:
-      "An explicitly betting-branded app, which makes local-law checks especially important.",
+      "An explicitly betting-branded app: staked gaming, which India has banned online since 1 May 2026.",
     fullDescription:
-      "Bet 213 carries 'bet' directly in its name, which removes any ambiguity about its category: this is staked gaming, presented as such. That directness has a practical consequence — the legal considerations that apply to real-money gaming apply squarely here, and several Indian states restrict or prohibit such products. Check your state's current rules before going further. The app's operator, catalogue, and licensing are all unverified.",
+      "Bet 213 carries 'bet' directly in its name, which removes any ambiguity about its category: this is staked gaming, presented as such. That directness has a practical consequence — the legal considerations that apply to real-money gaming apply squarely here, and online money games have been banned across India since 1 May 2026. The app's operator, catalogue, and licensing are all unverified.",
     tags: ["betting", "multi-game"],
     safetyNotes:
-      "Betting-branded apps sit clearly inside real-money gaming regulation. Confirm the current legal position in your state before creating an account or depositing.",
+      "A betting-branded app is staked gaming, and the national ban on online money games applies to staked play.",
     relatedGameSlugs: ["mbm-bet", "club-inr", "789-jackpot"],
   }),
   defineGame({

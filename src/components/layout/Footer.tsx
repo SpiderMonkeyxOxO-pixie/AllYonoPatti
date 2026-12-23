@@ -77,9 +77,9 @@ export function Footer() {
         <div className="mt-10 space-y-3 border-t border-brand-800 pt-6 text-xs leading-relaxed text-brand-300">
           <p>{INDEPENDENCE_NOTICE}</p>
           <p>
-            This website is for adults. Real-money gaming carries financial
-            risk and is restricted or prohibited in some Indian states. Follow
-            your local laws and applicable age restrictions. If gaming stops
+            This website is for adults. Online money games have been banned
+            across India since 1 May 2026, and real-money gaming carries
+            financial risk. Follow the law and applicable age restrictions. If gaming stops
             being fun, see our{" "}
             <Link
               href="/responsible-gaming"

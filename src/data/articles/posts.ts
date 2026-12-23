@@ -165,7 +165,7 @@ export const posts: Article[] = [
     category: "Legal and Industry Updates",
     featuredImage: "/images/blog/jeet-spin-game.webp",
     publishedAt: "2026-09-29",
-    updatedAt: "2026-09-30",
+    updatedAt: "2026-12-23",
     relatedSlugs: ["dhangame-yono-network", "how-to-identify-fake-teen-patti-apps"],
     sections: [
       {
@@ -218,14 +218,14 @@ export const posts: Article[] = [
       {
         heading: "Safety Checks Before You Download",
         paragraphs: [
-          "The same safety checks that apply to Teen Patti apps apply here: download only from the platform's own website, verify what permissions the app requests, and read the withdrawal terms and KYC requirements before depositing. Our [fake app identification guide](/blog/how-to-identify-fake-teen-patti-apps) covers the red flags to watch for — they apply equally to spin-category apps.",
+          "The same safety checks that apply to Teen Patti apps apply here: download only from the platform's own website, verify what permissions the app requests, and read the app's terms before signing up. Our [fake app identification guide](/blog/how-to-identify-fake-teen-patti-apps) covers the red flags to watch for — they apply equally to spin-category apps.",
           "Do not trust any \"Jeet Spin APK\" links circulating before the launch date. Pre-launch APKs are not from the platform's source.",
         ],
       },
       {
         heading: "Legal Note",
         paragraphs: [
-          "Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Free spin games that do not involve real money or stakes are not affected. Players should confirm Jeet Spin's classification and their state's specific regulations before playing.",
+          "Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Free spin games that do not involve real money or stakes are not affected. If Jeet Spin is played for money or other stakes, that ban applies to it.",
         ],
       },
     ],
@@ -253,7 +253,7 @@ export const posts: Article[] = [
       {
         question: "Is Jeet Spin safe to download?",
         answer:
-          "Safety cannot be assessed before launch. Apply the same checks you would for any Teen Patti app: verify the source, review permissions, and read the terms before depositing.",
+          "Safety cannot be assessed before launch. Apply the same checks you would for any Teen Patti app: verify the source, review permissions, and read the terms before signing up.",
       },
     ],
   },
@@ -472,7 +472,7 @@ export const posts: Article[] = [
     category: "Promo-Code Awareness",
     featuredImage: "/images/blog/why-a-promo-code-may-not-work.webp",
     publishedAt: "2026-07-17",
-    updatedAt: "2026-07-17",
+    updatedAt: "2026-12-23",
     relatedSlugs: ["how-promo-codes-usually-work", "how-to-identify-fake-teen-patti-apps"],
     sections: [
       {
@@ -495,7 +495,7 @@ export const posts: Article[] = [
       {
         heading: "A cap or region lock intervened",
         paragraphs: [
-          "Some codes carry redemption ceilings — first N users — and die early without any public signal. Others check region: a code distributed for one market fails elsewhere, which in India can even track state-level restrictions on real-money play. Both failures are invisible from the outside and produce the same unhelpful error message.",
+          "Some codes carry redemption ceilings — first N users — and die early without any public signal. Others check region: a code distributed for one market fails elsewhere. Both failures are invisible from the outside and produce the same unhelpful error message.",
         ],
       },
       {
@@ -621,7 +621,7 @@ export const posts: Article[] = [
     featuredImage:
       "/images/blog/teen-patti-and-indian-online-gaming-awareness.webp",
     publishedAt: "2026-07-17",
-    updatedAt: "2026-12-19",
+    updatedAt: "2026-12-23",
     relatedSlugs: [
       "responsible-teen-patti-gaming",
       "how-to-review-a-teen-patti-platform-safely",
@@ -642,7 +642,7 @@ export const posts: Article[] = [
       {
         heading: "Skill, chance, and why the framing matters",
         paragraphs: [
-          "A long-running thread in Indian jurisprudence separates games of skill from games of chance, with different legal treatment flowing from the classification. Courts have treated some formats — rummy, and certain poker formats — as skill-predominant in some rulings, while Teen Patti's shorter decision structure has generally not received the same treatment; the position varies by state and continues to evolve.",
+          "A long-running thread in Indian jurisprudence separates games of skill from games of chance, with different legal treatment flowing from the classification. Courts have treated some formats — rummy, and certain poker formats — as skill-predominant in some rulings, while Teen Patti's shorter decision structure has generally not received the same treatment.",
           "Two boundaries matter more to a player than the doctrine itself. First, for online games played with stakes, the 2025 Act applies to skill and chance alike, so those older rulings do not make an app permitted. Free-to-play apps using virtual chips with no cash-out sit in a different category. Second, classification is not something an app decides about itself: a marketing page declaring a game '100% legal' or 'skill-based' is a claim, not a ruling.",
         ],
       },
@@ -668,7 +668,7 @@ export const posts: Article[] = [
       {
         heading: "Where this directory stands",
         paragraphs: [
-          "Our position is the modest one: we describe, we do not advise. Our [legalities page](/legalities) holds a high-level overview of the framework, [every game page](/games) carries the same reminder, and none of it substitutes for checking the current rules where you live. In a landscape this uneven and this mobile, the habit of verifying beats any snapshot of the law — including this one.",
+          "Our position is the modest one: we describe, we do not advise. Our [legalities page](/legalities) holds a high-level overview of the framework, [every game page](/games) carries the same reminder, and none of it substitutes for checking the current law yourself. The habit of verifying beats any snapshot of the law — including this one.",
         ],
       },
     ],
@@ -681,7 +681,7 @@ export const posts: Article[] = [
       {
         question: "Is Teen Patti a game of skill or chance?",
         answer:
-          "The classification varies and continues to evolve. Courts have treated some rummy and poker formats as skill-predominant in some rulings, while Teen Patti's shorter decision structure has generally not received the same treatment. For online games with stakes, the 2025 Act covers both kinds.",
+          "Courts have treated some rummy and poker formats as skill-predominant in some rulings, while Teen Patti's shorter decision structure has generally not received the same treatment. For online games with stakes the question no longer matters: the 2025 Act covers both kinds.",
       },
       {
         question: "Do free-to-play Teen Patti apps face the same rules?",
@@ -709,7 +709,7 @@ export const posts: Article[] = [
     category: "Game Comparisons",
     featuredImage: "/images/blog/win-rummy-teen-patti-card-games.webp",
     publishedAt: "2026-07-28",
-    updatedAt: "2026-07-28",
+    updatedAt: "2026-12-23",
     relatedSlugs: [
       "what-is-teen-patti",
       "teen-patti-rules",
@@ -743,7 +743,7 @@ export const posts: Article[] = [
           ],
         },
         paragraphs: [
-          "Readers can follow the main [Win Rummy platform profile](/games/win-rummy) for changing APK, publisher and game-catalogue information, and this directory's [rewards and incentives explained](/rewards) page for how bonus terms typically work across these platforms. Real-money card games are also subject to India's evolving regulatory landscape — see this directory's [online gaming legalities overview](/legalities) for the state-by-state picture.",
+          "Readers can follow the main [Win Rummy platform profile](/games/win-rummy) for changing APK, publisher and game-catalogue information, and this directory's [rewards and incentives explained](/rewards) page for how bonus terms typically work across these platforms. Online money games, rummy included, have been banned across India since 1 May 2026; this directory's [legalities overview](/legalities) explains the rule.",
         ],
       },
       {
@@ -1186,7 +1186,7 @@ export const posts: Article[] = [
     category: "Game Comparisons",
     featuredImage: "/images/blog/money-rummy-teen-patti-card-games.jpg",
     publishedAt: "2026-09-08",
-    updatedAt: "2026-09-09",
+    updatedAt: "2026-12-23",
     relatedSlugs: [
       "what-is-teen-patti",
       "teen-patti-rules",
@@ -1215,7 +1215,7 @@ export const posts: Article[] = [
           ],
         },
         paragraphs: [
-          "Readers can follow the main [Money Rummy platform profile](/games/money-rummy) for changing APK, publisher and game-catalogue information, and this directory's [rewards and incentives explained](/rewards) page for how bonus terms typically work across these platforms. Real-money card games are also subject to India's evolving regulatory landscape — see this directory's [online gaming legalities overview](/legalities) for the state-by-state picture.",
+          "Readers can follow the main [Money Rummy platform profile](/games/money-rummy) for changing APK, publisher and game-catalogue information, and this directory's [rewards and incentives explained](/rewards) page for how bonus terms typically work across these platforms. Since 1 May 2026, the 2025 Act has banned online money games in India whether skill or chance, which covers real-money rummy; see the [legalities overview](/legalities).",
         ],
       },
       {
@@ -1410,11 +1410,11 @@ export const posts: Article[] = [
     title: "Teen Patti Dhan: Welcome Bonus, Minimum Withdrawal, and What to Check First",
     seoTitle: "Teen Patti Dhan Bonus & Minimum Withdrawal Explained",
     description:
-      "Teen Patti Dhan lists a ₹175 welcome bonus and a ₹100 minimum withdrawal. Here's what those figures mean, how they compare to similar apps, and what to verify before you deposit.",
+      "Teen Patti Dhan lists a ₹175 welcome bonus and a ₹100 minimum withdrawal. Here's what those figures mean, how they compare to similar apps, and what they don't tell you.",
     featuredImage: "/images/blog/teen-patti-dhan-welcome-bonus-and-withdrawal.webp",
     category: "Platform Guides",
     publishedAt: "2026-11-04",
-    updatedAt: "2026-11-04",
+    updatedAt: "2026-12-23",
     relatedSlugs: [
       "how-to-review-a-teen-patti-platform-safely",
       "teen-patti-withdrawal-explained",
@@ -1475,9 +1475,9 @@ export const posts: Article[] = [
         ],
       },
       {
-        heading: "Before you deposit anything",
+        heading: "What these figures don't tell you",
         paragraphs: [
-          "A welcome bonus and a low minimum withdrawal are both easy to notice and easy to advertise. Neither one tells you who operates the app, whether its terms are written clearly, or how it actually handles a withdrawal request once you submit one. Run Teen Patti Dhan through the same checks you'd apply to any new real-money platform — operator identity, documented terms, and how withdrawals are described in writing rather than in a headline — before relying on either figure above with your own money. [How to review a Teen Patti platform safely](/guides/how-to-review-a-teen-patti-platform-safely) walks through exactly what to look for.",
+          "A welcome bonus and a low minimum withdrawal are both easy to notice and easy to advertise. Neither one tells you who operates the app, whether its terms are written clearly, or how it actually handles a withdrawal request once you submit one. Run Teen Patti Dhan through the same checks you'd apply to any new real-money platform — operator identity, documented terms, and how withdrawals are described in writing rather than in a headline — before relying on either figure above. Online money games have been banned across India since 1 May 2026. [How to review a Teen Patti platform safely](/guides/how-to-review-a-teen-patti-platform-safely) walks through exactly what to look for.",
         ],
       },
     ],
@@ -1854,7 +1854,7 @@ export const posts: Article[] = [
     category: "Game Comparisons",
     featuredImage: "/images/blog/gold-rummy-teen-patti-card-games.webp",
     publishedAt: "2026-11-16",
-    updatedAt: "2026-11-16",
+    updatedAt: "2026-12-23",
     relatedSlugs: [
       "what-is-teen-patti",
       "teen-patti-rules",
@@ -1883,7 +1883,7 @@ export const posts: Article[] = [
           ],
         },
         paragraphs: [
-          "Readers can follow the main [Gold Rummy platform profile](/games/gold-rummy) for changing APK, publisher and game-catalogue information, and this directory's [rewards and incentives explained](/rewards) page for how bonus terms typically work across these platforms. Real-money card games are also subject to India's evolving regulatory landscape — see this directory's [online gaming legalities overview](/legalities) for the state-by-state picture.",
+          "Readers can follow the main [Gold Rummy platform profile](/games/gold-rummy) for changing APK, publisher and game-catalogue information, and this directory's [rewards and incentives explained](/rewards) page for how bonus terms typically work across these platforms. Real-money rummy counts as an online money game under the 2025 Act, banned across India since 1 May 2026. The [legalities overview](/legalities) has the details.",
         ],
       },
       {
@@ -1950,7 +1950,7 @@ export const posts: Article[] = [
     category: "Legal and Industry Updates",
     featuredImage: "/images/blog/123-rummy-game.webp",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-11-16",
+    updatedAt: "2026-12-23",
     relatedSlugs: ["jeet-spin-game-launch", "teen-patti-vs-rummy"],
     sections: [
       {
@@ -2002,14 +2002,14 @@ export const posts: Article[] = [
       {
         heading: "Safety Checks Before You Download",
         paragraphs: [
-          "The same safety checks that apply to Teen Patti apps apply here: download only from the platform's own linked source, verify what permissions the app requests, and read the withdrawal terms and KYC requirements before depositing.",
+          "The same safety checks that apply to Teen Patti apps apply here: download only from the platform's own linked source, verify what permissions the app requests, and read its terms before signing up.",
           "Be wary of any \"123 Rummy APK\" link circulating outside our [123 Rummy directory page](/games/123-rummy). Unofficial mirrors are not from the platform's source.",
         ],
       },
       {
         heading: "Legal Note",
         paragraphs: [
-          "Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Players should confirm 123 Rummy's classification and their state's specific regulations before playing.",
+          "Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Real-money rummy falls under that ban, whether or not it is treated as a game of skill.",
         ],
       },
     ],
@@ -2045,7 +2045,7 @@ export const posts: Article[] = [
     category: "Legal and Industry Updates",
     featuredImage: "/images/blog/rush-gala-game-launch.webp",
     publishedAt: "2026-11-23",
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-23",
     relatedSlugs: ["123-rummy-game-launch", "teen-patti-and-indian-online-gaming-awareness"],
     sections: [
       {
@@ -2086,7 +2086,7 @@ export const posts: Article[] = [
       {
         heading: "Four Chance-Based Games",
         paragraphs: [
-          "Slots, Fishing, Fly, and Roulette are the four modes named in Rush Gala's own listing. All four are chance-based: the outcome rests on a random result rather than a player's decisions during the round. That's a meaningful distinction from rummy, which Indian courts have repeatedly classified as a game of skill. That skill-game precedent, often cited to defend Teen Patti and rummy apps, doesn't automatically carry over to Slots, Fishing, Fly, or Roulette, since none of them involve the kind of decision-making that courts have pointed to when drawing that line.",
+          "Slots, Fishing, Fly, and Roulette are the four modes named in Rush Gala's own listing. All four are chance-based: the outcome rests on a random result rather than a player's decisions during the round. That's a meaningful distinction from rummy, which Indian courts have repeatedly classified as a game of skill. Since 1 May 2026 that distinction no longer matters for online play with money: the 2025 Act bans online money games whether they are based on skill or chance.",
         ],
       },
       {
@@ -2098,8 +2098,8 @@ export const posts: Article[] = [
       {
         heading: "Before You Install: Where the Law Stands",
         paragraphs: [
-          "Online money games have been prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Because Rush Gala's four games are chance-based rather than skill-based, the legal reasoning that has historically protected rummy and certain card games doesn't apply here in the same way. Anyone considering Rush Gala should check its current classification and their own state's rules before depositing any money.",
-          "The same basic safety checks that apply to any newly launched app apply here too: install only from the operator's own linked source, review the permissions it asks for, and read the withdrawal terms before you deposit.",
+          "Online money games have been prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. The ban covers games of skill and chance alike, so it applies to any of Rush Gala's four modes played for money or other stakes.",
+          "The same basic safety checks that apply to any newly launched app apply here too: install only from the operator's own linked source, review the permissions it asks for, and read its terms before signing up.",
         ],
       },
     ],
@@ -2127,7 +2127,7 @@ export const posts: Article[] = [
       {
         question: "Are Rush Gala's games skill-based like rummy?",
         answer:
-          "No. Slots, Fishing, Fly, and Roulette are all chance-based. Rummy's skill-game legal precedent in Indian courts does not automatically extend to these formats.",
+          "No. Slots, Fishing, Fly, and Roulette are all chance-based. For online play with money the difference no longer matters: the 2025 Act bans online money games whether skill or chance.",
       },
       {
         question: "What are the minimum deposit and withdrawal amounts?",
@@ -2145,7 +2145,7 @@ export const posts: Article[] = [
     category: "Legal and Industry Updates",
     featuredImage: "/images/blog/spin-dost-game-launch.webp",
     publishedAt: "2026-12-01",
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-23",
     relatedSlugs: ["rush-gala-game-launch", "teen-patti-and-indian-online-gaming-awareness"],
     sections: [
       {
@@ -2197,7 +2197,7 @@ export const posts: Article[] = [
       {
         heading: "Before You Install: Where the Law Stands",
         paragraphs: [
-          "Online money games have been prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Because Spin Dost's game type isn't confirmed, its legal classification isn't settled either — anyone considering it should check its current status and their own state's rules before depositing any money.",
+          "Online money games have been prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. That ban applies to Spin Dost whatever its game type turns out to be, if it is played for money or other stakes.",
           "A few checks are worth doing before you touch the install button on any new app like this one: get it only through the link the operator itself provides, look over what permissions it's asking for on setup, and read through the withdrawal terms rather than assuming they match what you've seen elsewhere.",
         ],
       },
@@ -2414,7 +2414,7 @@ export const posts: Article[] = [
     featuredImageAlt:
       "Two separate network diagrams showing DhanGame as an isolated node disconnected from the connected Yono app cluster.",
     publishedAt: "2026-11-27",
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-23",
     relatedSlugs: [
       "does-this-app-include-teen-patti",
       "how-to-identify-fake-teen-patti-apps",
@@ -2472,7 +2472,7 @@ export const posts: Article[] = [
       {
         heading: "Before Installing Either",
         paragraphs: [
-          "Whether it's DhanGame or any Yono-branded app, confirm the exact app name, publisher, and download source before creating an account or depositing anything — names in this category repeat and get misspelled often enough that a similar name is not proof of a shared operator. This directory's [guide to spotting fake Teen Patti apps](/blog/how-to-identify-fake-teen-patti-apps) and its [platform safety checklist](/guides/how-to-review-a-teen-patti-platform-safely) both apply here.",
+          "Whether it's DhanGame or any Yono-branded app, confirm the exact app name, publisher, and download source before creating an account — names in this category repeat and get misspelled often enough that a similar name is not proof of a shared operator. This directory's [guide to spotting fake Teen Patti apps](/blog/how-to-identify-fake-teen-patti-apps) and its [platform safety checklist](/guides/how-to-review-a-teen-patti-platform-safely) both apply here.",
         ],
       },
     ],

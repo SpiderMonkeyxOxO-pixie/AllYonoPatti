@@ -394,9 +394,9 @@ export default async function GamePage({ params }: PageProps) {
         )}
         <ul className="mt-3 list-disc space-y-1.5 pl-6 text-slate-700">
           <li>Identify the operator and check that it publishes real contact details.</li>
-          <li>Read deposit, withdrawal, and bonus terms in full before paying anything.</li>
-          <li>Confirm the app&apos;s legal availability in your state.</li>
-          <li>Start with no money committed and set a time and spending limit first.</li>
+          <li>Read the app&apos;s terms in full before signing up.</li>
+          <li>Check whether the app takes money or other stakes: online money games have been banned across India since 1 May 2026.</li>
+          <li>Set a time limit before you start.</li>
           <li>Never share OTPs, banking passwords, or KYC documents over chat.</li>
         </ul>
       </section>

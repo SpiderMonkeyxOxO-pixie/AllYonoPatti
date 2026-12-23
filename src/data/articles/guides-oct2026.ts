@@ -1180,7 +1180,7 @@ export const guidesOct2026: Article[] = [
     "featuredImage": "/images/blog/teen-patti-beginner-mistakes.webp",
     "featuredImageAlt": "Warning triangle above a card fan and a hand pulling back from a disc, showing common Teen Patti beginner mistakes",
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-10-11",
+    "updatedAt": "2026-12-23",
     "relatedSlugs": [
       "what-is-teen-patti",
       "teen-patti-rules",
@@ -1223,7 +1223,7 @@ export const guidesOct2026: Article[] = [
           "Read the table rules: boot, limits, A-2-3, sideshow and variation.",
           "Set your limit: the most you will spend, and the time you will stop.",
           "Check the app: make sure it is genuine before you install or share details.",
-          "Start small or play for tokens first. A game at home costs nothing and teaches the flow. See [play at home](/guides/play-teen-patti-at-home-with-cards).",
+          "Play for tokens first. A game at home costs nothing and teaches the flow. See [play at home](/guides/play-teen-patti-at-home-with-cards).",
           "Stop when the plan says stop. Win or lose, the limit is the limit."
         ]
       },
@@ -1614,7 +1614,7 @@ export const guidesOct2026: Article[] = [
     "description": "Jaiho Play has Teen Patti and rummy as of its 15 Oct 2026 launch. See what we confirmed, what we have not recorded, and how to check a table yourself.",
     "category": "Platform Guides",
     "publishedAt": "2026-10-15",
-    "updatedAt": "2026-10-15",
+    "updatedAt": "2026-12-23",
     "relatedSlugs": [
       "teen-patti-rules",
       "teen-patti-terms",
@@ -1721,12 +1721,12 @@ export const guidesOct2026: Article[] = [
         "paragraphs": [
           "Our sponsored referral link is below. It is not an official store link, and we may earn a commission if you use it.",
           "**Download Jaiho Play (sponsored link):** https://jaihogo.com/?code=E4VW58CDZFY&t=1792035058",
-          "Set a spending limit before your first table and keep to it. You can read how we label what we have and have not checked in the [platform directory](/games) and on our [about page](/about)."
+          "You can read how we label what we have and have not checked in the [platform directory](/games) and on our [about page](/about)."
         ]
       },
       {
         "paragraphs": [
-          "18+ only. Online games involving money carry financial risk and may be restricted where you live. Play responsibly. AllYonoPatti is informational and not affiliated with any app. Download links on this page are referral links and may earn a commission."
+          "18+ only. Online money games have been banned across India since 1 May 2026, and they carry financial risk. Play responsibly. AllYonoPatti is informational and not affiliated with any app. Download links on this page are referral links and may earn a commission."
         ]
       }
     ],
@@ -2195,7 +2195,7 @@ export const guidesOct2026: Article[] = [
     "featuredImage": "/images/blog/teen-patti-kyc.webp",
     "featuredImageAlt": "Identity card and smartphone with a checkmark, representing Teen Patti KYC verification",
     "publishedAt": "2026-10-27",
-    "updatedAt": "2026-10-27",
+    "updatedAt": "2026-12-23",
     "relatedSlugs": [
       "teen-patti-withdrawal-explained",
       "teen-patti-minimum-deposit"
@@ -2228,7 +2228,7 @@ export const guidesOct2026: Article[] = [
       {
         "heading": "What to do before you need to withdraw",
         "list": [
-          "Check the app's stated KYC policy (often in its FAQ or terms) before you deposit, not after you've tried to withdraw.",
+          "Check the app's stated KYC policy (often in its FAQ or terms) before you sign up, not after you've tried to withdraw.",
           "Have a clear photo of your ID ready if document KYC is likely to apply.",
           "Be cautious of any KYC request made outside the app itself (e.g., via a chat link) — legitimate KYC happens inside the app or its official website flow."
         ]
@@ -2269,7 +2269,7 @@ export const guidesOct2026: Article[] = [
     "featuredImage": "/images/blog/is-vip-rummy-safe.webp",
     "featuredImageAlt": "Magnifying glass over a VIP Rummy app icon with an unverified status badge",
     "publishedAt": "2026-10-20",
-    "updatedAt": "2026-10-20",
+    "updatedAt": "2026-12-23",
     "relatedSlugs": [
       "teen-patti-mod-apk-risks",
       "teen-patti-app-permissions"
@@ -2300,7 +2300,7 @@ export const guidesOct2026: Article[] = [
       },
       {
         "paragraphs": [
-          "This is 18+ real-money gaming content. A new app with zero track record carries more uncertainty than an established one — budget accordingly and don't deposit more than you'd be comfortable losing while the app is still unverified."
+          "This is 18+ real-money gaming content. Online money games have been banned across India since 1 May 2026, and a new app with zero track record carries more uncertainty than an established one."
         ]
       }
     ],

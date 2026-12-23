@@ -272,8 +272,8 @@ export default function HomePage() {
                 Legalities overview
               </h3>
               <p className="mt-1.5 text-sm text-slate-600">
-                A high-level look at how online real-money gaming is
-                regulated in India and why the answer depends on your state.
+                A plain overview of India's online gaming law, including the
+                nationwide ban on online money games since 1 May 2026.
               </p>
             </Link>
           </div>

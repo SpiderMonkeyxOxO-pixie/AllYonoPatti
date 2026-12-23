@@ -16,7 +16,7 @@ export const postsOct2026: Article[] = [
     "featuredImage": "/images/blog/teen-patti-vs-rummy.webp",
     "featuredImageAlt": "Three-card hand beside a thirteen-card rummy hand grouped into sets, comparing Teen Patti and Rummy",
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-10-12",
+    "updatedAt": "2026-12-23",
     "relatedSlugs": [
       "win-rummy-teen-patti-card-games",
       "money-rummy-teen-patti-card-games",
@@ -125,7 +125,7 @@ export const postsOct2026: Article[] = [
       {
         "heading": "Skill and chance",
         "paragraphs": [
-          "Both games involve luck in the deal. Rummy has a larger planning element across many turns, while Teen Patti outcomes depend more heavily on the three cards you are dealt, with skill showing up mainly in betting. How each is treated legally can differ by state, so read [Is Teen Patti a game of skill or chance?](/blog/is-teen-patti-skill-or-chance) and our [legalities page](/legalities)."
+          "Both games involve luck in the deal. Rummy has a larger planning element across many turns, while Teen Patti outcomes depend more heavily on the three cards you are dealt, with skill showing up mainly in betting. For online play with money the difference no longer matters legally: since 1 May 2026 the 2025 Act bans online money games whether skill or chance. See [Is Teen Patti a game of skill or chance?](/blog/is-teen-patti-skill-or-chance) and our [legalities page](/legalities)."
         ]
       },
       {
@@ -184,12 +184,12 @@ export const postsOct2026: Article[] = [
     "slug": "is-teen-patti-skill-or-chance",
     "title": "Is Teen Patti a Game of Skill or Chance in India?",
     "seoTitle": "Is Teen Patti a Game of Skill or Chance in India?",
-    "description": "Is Teen Patti skill or chance under Indian law? A plain-language look at how courts and states treat card games. Not legal advice.",
+    "description": "Is Teen Patti skill or chance? How Indian courts have looked at card games, and why the 2025 Act settles it for online money play. Not legal advice.",
     "category": "Legal and Industry Updates",
     "featuredImage": "/images/blog/is-teen-patti-skill-or-chance.webp",
     "featuredImageAlt": "Balanced golden scale with a brain icon on one side and a cube on the other, weighing skill against chance",
     "publishedAt": "2026-10-14",
-    "updatedAt": "2026-10-14",
+    "updatedAt": "2026-12-23",
     "relatedSlugs": [
       "teen-patti-and-indian-online-gaming-awareness",
       "teen-patti-vs-rummy",
@@ -198,14 +198,14 @@ export const postsOct2026: Article[] = [
     "sections": [
       {
         "paragraphs": [
-          "Quick answer: Teen Patti is generally treated as a game of chance because the cards dealt decide most outcomes, even though skill plays a part in betting decisions. Indian rules on card games vary by state and have changed for online real-money play, so check current rules and take legal advice for your situation.",
+          "Quick answer: Teen Patti is generally treated as a game of chance because the cards dealt decide most outcomes, even though skill plays a part in betting decisions. For online play with money the question no longer decides anything: since 1 May 2026 the 2025 Act bans online money games across India, whether skill or chance.",
           "This is one of the most searched questions about Teen Patti, and it does not have a one-line answer. This page explains the distinction in plain language. It is not legal advice."
         ]
       },
       {
         "heading": "Why the question matters",
         "paragraphs": [
-          "Indian law has long distinguished between games of skill and games of chance. Games treated as predominantly skill-based have generally been given more room, while games of chance played for stakes are typically restricted under gambling laws. Where a game falls can affect whether and how it may be offered."
+          "Indian law has long distinguished between games of skill and games of chance. Games treated as predominantly skill-based have generally been given more room, while games of chance played for stakes are typically restricted under gambling laws. For online money games, the 2025 Act ended that distinction: they are banned whether skill or chance."
         ]
       },
       {
@@ -237,13 +237,13 @@ export const postsOct2026: Article[] = [
       {
         "heading": "How Indian law treats card games",
         "paragraphs": [
-          "Indian courts have considered the skill-and-chance question for various card games over the years. Rummy has been discussed by courts as a game involving substantial skill, while games that depend mainly on the deal have generally been viewed differently. States also have their own public gambling laws, and these do not all match. You cannot assume one rule applies everywhere in the country."
+          "Indian courts have considered the skill-and-chance question for various card games over the years. Rummy has been discussed by courts as a game involving substantial skill, while games that depend mainly on the deal have generally been viewed differently. State gambling laws, which do not all match, still govern card games played in person. Online money games now fall under one national rule."
         ]
       },
       {
         "heading": "Online rules have changed",
         "paragraphs": [
-          "Rules on online games played for money have been evolving at both national and state levels. Because the position can change, this site keeps its up-to-date information on our [legalities page](/legalities), and our [awareness primer](/blog/teen-patti-and-indian-online-gaming-awareness) explains the wider context. Check those pages and an official source before relying on anything here."
+          "The Promotion and Regulation of Online Gaming Act, 2025 received presidential assent on 22 August 2025. It and the Online Gaming Rules, 2026 came into force on 1 May 2026, and together they ban online money games across India, whether based on skill or chance. Advertising them is also an offence. Our [legalities page](/legalities) and [awareness primer](/blog/teen-patti-and-indian-online-gaming-awareness) have more."
         ]
       },
       {
@@ -252,9 +252,9 @@ export const postsOct2026: Article[] = [
           "Search results are full of confident one-line answers, such as \"Teen Patti is legal\" or \"Teen Patti is banned\". Both are usually too simple. A few questions help you judge any claim:"
         ],
         "list": [
-          "Which state? Gambling laws differ across India.",
+          "Online or in person? State gambling laws differ, but they matter mainly for play in person.",
           "Is money involved? Playing with tokens at home is very different from playing for stakes.",
-          "Is it online or offline? Online games have faced their own changing rules.",
+          "If it is online, is it a money game? Those have been banned across India since 1 May 2026.",
           "When was it written? An older page may be out of date.",
           "Who wrote it? A lawyer, a government source or a news report is more reliable than a promotional page."
         ]
@@ -269,7 +269,6 @@ export const postsOct2026: Article[] = [
         "heading": "What this means for you",
         "list": [
           "Do not rely on a blog to decide legality. Use it to understand the question, then check current official or legal sources.",
-          "Know your own state's position before playing for stakes.",
           "Be aware that rules change. Check again from time to time.",
           "Choose reputable platforms. Our [fake app guide](/blog/how-to-identify-fake-teen-patti-apps) and [app permissions guide](/blog/understanding-app-permissions) help you spot risky ones.",
           "Consult a qualified lawyer for personal legal questions, and set limits first: [responsible gaming](/responsible-gaming)."
@@ -286,15 +285,15 @@ export const postsOct2026: Article[] = [
     "faq": [
       {
         "question": "Is Teen Patti legal in India?",
-        "answer": "It depends on the state, on whether money is involved and on current rules. Check the latest position and take legal advice."
+        "answer": "Online Teen Patti for money or other stakes has been banned across India since 1 May 2026 under the 2025 Act. Free play with no stakes is treated differently, and state laws cover play in person. This is not legal advice."
       },
       {
         "question": "Is Teen Patti the same as gambling?",
-        "answer": "Games of chance played for stakes are commonly treated as gambling under many state laws."
+        "answer": "Played for stakes in person, games of chance are commonly treated as gambling under state laws. Online, play for stakes is banned under the 2025 Act."
       },
       {
         "question": "Is Rummy treated differently?",
-        "answer": "Courts have discussed Rummy as involving substantial skill, which is one reason it is often treated differently. Current rules should still be checked."
+        "answer": "Courts have discussed Rummy as involving substantial skill, which is why it was often treated differently in the past. For online play with money that no longer helps: the 2025 Act covers games of skill and chance alike."
       },
       {
         "question": "Does skill matter at all in Teen Patti?",
@@ -759,7 +758,7 @@ export const postsOct2026: Article[] = [
     "featuredImage": "/images/blog/teen-patti-minimum-deposit.webp",
     "featuredImageAlt": "UPI payment icon beside a smartphone showing a Teen Patti app deposit screen",
     "publishedAt": "2026-10-30",
-    "updatedAt": "2026-10-30",
+    "updatedAt": "2026-12-23",
     "relatedSlugs": [
       "teen-patti-withdrawal-explained",
       "teen-patti-kyc"
@@ -767,7 +766,7 @@ export const postsOct2026: Article[] = [
     "sections": [
       {
         "paragraphs": [
-          "Minimum deposit figures across Teen Patti apps commonly fall in a low range — often ₹10 to ₹100 — but the exact number is set by each app individually and can change. Check the figure inside the specific app before depositing, and read this alongside our [withdrawal explainer](/blog/teen-patti-withdrawal-explained) since the two often have different (and sometimes mismatched) thresholds."
+          "Online money games, including Teen Patti played for money, have been banned across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. This page explains what minimum deposit figures in such apps mean; it is not a suggestion to deposit. Figures across apps in this category commonly fall in a low range — often ₹10 to ₹100 — and are set by each app individually. Our [withdrawal explainer](/blog/teen-patti-withdrawal-explained) covers the other side, since the two often have different thresholds."
         ]
       },
       {
@@ -775,7 +774,7 @@ export const postsOct2026: Article[] = [
         "list": [
           "Low minimums are common, often lower than the minimum withdrawal amount — a pattern worth noting, since it means you can deposit a small amount but may need to add more before you can withdraw anything at all.",
           "UPI is the most commonly shown payment method, often alongside Paytm or direct bank transfer options.",
-          "First-deposit bonuses or matches are frequently advertised, with terms (wagering requirements, expiry, maximum bonus) that vary significantly and deserve their own read before you deposit expecting a bonus to apply automatically."
+          "First-deposit bonuses or matches are frequently advertised, with terms (wagering requirements, expiry, maximum bonus) that vary significantly and are rarely applied automatically."
         ]
       },
       {
@@ -785,7 +784,7 @@ export const postsOct2026: Article[] = [
         ]
       },
       {
-        "heading": "What to check before you deposit",
+        "heading": "Other numbers in the same terms",
         "list": [
           "The minimum withdrawal figure, not just the minimum deposit — a mismatch between the two is common and worth knowing in advance.",
           "Whether a deposit bonus has wagering requirements that delay access to the bonus amount (and sometimes your own deposit) until conditions are met.",
@@ -796,7 +795,7 @@ export const postsOct2026: Article[] = [
       {
         "heading": "A sensible approach",
         "paragraphs": [
-          "Start with an amount you're fully comfortable not getting back, regardless of what any minimum or bonus structure suggests. Real-money gaming carries genuine financial risk, and minimum deposit figures are an accessibility detail, not a signal of safety.",
+          "Real-money gaming carries genuine financial risk, and a minimum deposit figure is an accessibility detail, not a signal of safety.",
           "18+ only."
         ]
       }
@@ -808,11 +807,11 @@ export const postsOct2026: Article[] = [
       },
       {
         "question": "Is the minimum deposit the same as the minimum withdrawal?",
-        "answer": "Not usually — minimum withdrawal figures are frequently higher, which is worth knowing before you deposit."
+        "answer": "Not usually — minimum withdrawal figures are frequently higher."
       },
       {
         "question": "Do first-deposit bonuses apply automatically?",
-        "answer": "Not always — many come with wagering requirements or conditions that delay or limit access. Read the specific terms before depositing expecting a bonus."
+        "answer": "Not always — many come with wagering requirements or conditions that delay or limit access. The terms, not the headline, decide how a bonus works."
       },
       {
         "question": "Which payment method is most commonly offered?",

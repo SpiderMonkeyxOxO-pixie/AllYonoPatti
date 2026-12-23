@@ -70,10 +70,11 @@ export default function AboutPage() {
           code, tested their payment flows, or verified their operators unless
           a listing explicitly says otherwise. Listing here is not a
           recommendation, a safety endorsement, or a legality assessment.
-          Real-money gaming carries genuine financial risk, is regulated
-          differently across Indian states, and involves platforms whose
-          quality varies enormously. The final checks — operator identity,
-          terms, and your own state&apos;s law — always belong to you. Our{" "}
+          Online money games have been banned across India since 1 May 2026,
+          real-money gaming carries genuine financial risk, and platforms in
+          this category vary enormously in quality. The final checks — operator
+          identity, terms, and whether an app takes money at all — always
+          belong to you. Our{" "}
           <Link href="/guides/how-to-review-a-teen-patti-platform-safely">
             platform review guide
           </Link>{" "}

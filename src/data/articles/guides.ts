@@ -501,7 +501,7 @@ export const guides: Article[] = [
     category: "Rules and Hand Rankings",
     featuredImage: "/images/blog/teen-patti-hand-rankings.webp",
     publishedAt: "2026-07-17",
-    updatedAt: "2026-11-14",
+    updatedAt: "2026-12-23",
     relatedSlugs: ["teen-patti-rules", "teen-patti-terms", "what-is-teen-patti"],
     sections: [
       {
@@ -575,7 +575,7 @@ export const guides: Article[] = [
       {
         question: "Does a sequence beat a colour in Teen Patti?",
         answer:
-          "Yes. A sequence (straight) beats a colour (flush) — the reverse of poker's order. In three-card hands, runs are rarer than same-suit collections, and the rankings follow rarity.",
+          "Yes. A sequence (straight) beats a colour (flush) — the reverse of poker's order. In three-card hands, runs are rarer than same-suit hands (720 plain sequences against 1,096 plain colours out of 22,100), so the sequence ranks higher.",
       },
       {
         question: "What is the worst hand in Teen Patti?",
@@ -672,71 +672,149 @@ export const guides: Article[] = [
   },
   {
     slug: "teen-patti-vs-poker",
-    title: "Teen Patti vs Poker: What's Actually Different",
+    title: "Teen Patti vs Poker: Are They the Same Game?",
+    seoTitle: "Teen Patti vs Poker: Differences and Hand Odds",
     description:
-      "Teen Patti is often called Indian poker, but the games differ in hand size, betting structure, information, and pace. A side-by-side comparison.",
+      "Teen Patti and poker are related, but not the same game. Cards, hand rankings, blind play and pace compared, with exact hand counts for three and five cards.",
     category: "Game Comparisons",
     featuredImage: "/images/blog/teen-patti-vs-poker.webp",
     publishedAt: "2026-07-17",
-    updatedAt: "2026-07-17",
-    relatedSlugs: ["what-is-teen-patti", "teen-patti-hand-rankings", "teen-patti-rules"],
+    updatedAt: "2026-12-23",
+    relatedSlugs: ["teen-patti-hand-rankings", "trail-vs-pure-sequence-teen-patti", "teen-patti-rules"],
     sections: [
       {
         paragraphs: [
-          "Calling Teen Patti 'Indian poker' is a useful shorthand and a misleading one. The games share ancestry — both descend from European vying games — and both revolve around betting on concealed hands. Almost everything else differs. Here is the comparison, point by point.",
+          "Quick answer: no. Teen Patti and poker are related card games, but they are not the same game. Teen Patti gives each player three cards that never change, ranks a sequence (straight) above a colour (flush), and lets you bet without looking at your cards. Poker builds a five-card hand, ranks a flush above a straight, and has nothing like blind play. Calling Teen Patti 'Indian poker' is a handy shorthand, nothing more.",
+          "Below is the side-by-side comparison, then the hand counts that explain why the two games rank hands differently.",
         ],
       },
       {
-        heading: "Cards and hands",
+        heading: "Teen Patti and poker side by side",
         paragraphs: [
-          "Teen Patti deals three cards, all private, and that is your hand — no draws, no community cards, no improvement. Texas hold'em, poker's dominant form, deals two private cards and five shared ones, with hands built from the best five of seven available cards. The result: poker hands develop across streets, while a Teen Patti hand is fixed from the deal. Teen Patti's drama comes entirely from the betting, not the cards changing.",
+          "The poker column uses Texas hold'em, the most widely played form, unless it says otherwise.",
         ],
+        table: {
+          headers: ["", "Teen Patti", "Poker (Texas hold'em)"],
+          rows: [
+            ["Cards", "3 per player, all private", "2 private per player plus 5 shared; best 5 of the 7 count"],
+            ["Does your hand change?", "No, it is fixed from the deal", "Yes, as the shared cards are turned over"],
+            ["Hand types", "6", "9 (a royal flush is the top straight flush)"],
+            ["Best hand", "Trail (three of a kind), A-A-A highest", "Straight flush, with the royal flush at the top"],
+            ["Straight vs flush", "Sequence beats colour", "Flush beats straight"],
+            ["Betting without looking", "Yes: a blind player pays half what a seen player pays", "No. Poker's 'blinds' are forced bets, and those players still see their cards"],
+            ["Comparing hands before the end", "Sideshow: a private comparison with the previous seen player", "None; hands are compared only at the showdown"],
+            ["Betting rounds", "One running sequence until a show or everyone else packs", "Four (before the flop, flop, turn and river)"],
+          ],
+        },
       },
       {
-        heading: "Hand rankings",
+        heading: "Hand rankings and how often each hand comes up",
         paragraphs: [
-          "Both games rank hands by rarity, but [three-card maths](/guides/teen-patti-sequence-guide) reorders things: in Teen Patti a sequence (straight) beats a colour (flush), the opposite of poker. Poker's larger hand space also has ranks Teen Patti simply lacks — full houses, four of a kind, two pair. Our [hand rankings guide](/guides/teen-patti-hand-rankings) lists Teen Patti's full order.",
+          "Both games rank hands mostly by how rare they are. The counts below cover every possible hand from a standard 52-card deck: all 22,100 three-card hands and all 2,598,960 five-card hands.",
+        ],
+        table: {
+          headers: ["Teen Patti hand (highest first)", "Hands out of 22,100", "Share"],
+          rows: [
+            ["Trail (three of a kind)", "52", "0.24%"],
+            ["Pure sequence (straight flush)", "48", "0.22%"],
+            ["Sequence (straight)", "720", "3.26%"],
+            ["Colour (flush)", "1,096", "4.96%"],
+            ["Pair", "3,744", "16.94%"],
+            ["High card", "16,440", "74.39%"],
+          ],
+        },
+      },
+      {
+        paragraphs: [
+          "And the five-card poker order, with the same kind of count:",
+        ],
+        table: {
+          headers: ["Poker hand (highest first)", "Hands out of 2,598,960", "Share"],
+          rows: [
+            ["Straight flush (includes the 4 royal flushes)", "40", "0.0015%"],
+            ["Four of a kind", "624", "0.024%"],
+            ["Full house", "3,744", "0.144%"],
+            ["Flush", "5,108", "0.197%"],
+            ["Straight", "10,200", "0.392%"],
+            ["Three of a kind", "54,912", "2.11%"],
+            ["Two pair", "123,552", "4.75%"],
+            ["One pair", "1,098,240", "42.26%"],
+            ["High card", "1,302,540", "50.12%"],
+          ],
+        },
+      },
+      {
+        heading: "Why a straight beats a flush in one game and not the other",
+        paragraphs: [
+          "The number of cards decides it. With three cards there are 720 plain sequences and 1,096 plain colours, so the sequence is the rarer hand and ranks higher. With five cards it flips: 10,200 straights against 5,108 flushes, so the flush is rarer and ranks higher. Neither game is being contrary; each ranks the rarer hand first. Our [sequence guide](/guides/teen-patti-sequence-guide) walks through the three-card arithmetic.",
+          "Three of a kind shows the gap most clearly. In Teen Patti it is the best hand there is, at 52 hands in 22,100 (about 1 in 425). In five-card poker it comes up 54,912 times in 2,598,960 (about 1 in 47) and ranks sixth of nine, below straights and flushes.",
+          "There is one place where a ranking does not follow rarity, and it is in Teen Patti: a trail (52 hands) ranks above a pure sequence (48 hands), even though the pure sequence is slightly rarer. That is tradition, explained in [trail vs pure sequence](/guides/trail-vs-pure-sequence-teen-patti). Poker has hand types Teen Patti cannot have at all: two pair, a full house and four of a kind each need more than three cards.",
+          "How we counted: a short program checked every hand. Aces play high or low in a run, so A-2-3 and A-K-Q are both Teen Patti sequences, and A-2-3-4-5 and 10-J-Q-K-A are both poker straights. The Teen Patti figures match the ones in our [hand rankings guide](/guides/teen-patti-hand-rankings).",
         ],
       },
       {
         heading: "Blind play",
         paragraphs: [
-          "Teen Patti's defining mechanic has no poker equivalent: choosing not to look at your own cards in exchange for cheaper betting. Poker's 'blinds' are just forced bets; the players still see their cards. A Teen Patti table where two players stay blind and keep raising is a dynamic poker cannot produce — betting on pure nerve, priced at a discount.",
+          "Teen Patti's defining mechanic has no poker equivalent: choosing not to look at your own cards in exchange for cheaper betting. A blind player pays the current stake; once you look, you are a seen player and pay double. Poker's 'blinds' are just forced bets, and the players who post them still see their cards. Two players staying blind and raising each other is something poker cannot produce. The full blind and seen rules are in our [blind vs seen guide](/guides/blind-vs-seen-teen-patti).",
         ],
       },
       {
-        heading: "Information and skill",
+        heading: "Information and decisions",
         paragraphs: [
-          "Poker gives players public information to reason about — community cards, bet sizing across multiple streets, position. Skilled play compounds over time. Teen Patti offers far less to analyse: no shared cards, one escalating betting sequence, and the sideshow as its only information-buying tool. Psychology and stake management matter in both, but poker has more room for technical edge, which is one reason Indian courts have treated some poker and rummy formats as skill-predominant while the position on Teen Patti differs. That legal distinction varies by state and continues to evolve — our [Indian online gaming awareness primer](/blog/teen-patti-and-indian-online-gaming-awareness) maps the landscape, and current local rules beat any assumption.",
+          "Poker gives players public information to work with: the shared cards, bet sizes across four rounds, and position at the table. Teen Patti gives far less: no shared cards, one betting sequence, and the sideshow as the only way to learn something about another hand before the show. The deal decides most Teen Patti hands; about three hands in four (16,440 of 22,100) are just a high card.",
+          "For online play with money, none of this changes the legal position. Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games across India, whether they are based on skill or chance, and advertising them is also an offence. That covers online poker and online Teen Patti played for money alike. A home game with tokens and no cash value is a different matter. Our [legal explainer](/guides/teen-patti-legal-india-2025) has the details.",
+        ],
+      },
+      {
+        heading: "If you already know poker",
+        paragraphs: [
+          "Five things to unlearn before your first Teen Patti hand:",
+        ],
+        list: [
+          "A sequence beats a colour. Poker players expect the opposite.",
+          "Three of a kind is the best hand, not a middling one.",
+          "A-2-3 is usually the second-highest run, just below A-K-Q. In poker, A-2-3-4-5 is the lowest straight. Some Teen Patti tables rank A-2-3 lowest, so check the table's rule.",
+          "There is no two pair, full house or four of a kind.",
+          "Looking at your cards has a price: once you are seen, every bet costs double the blind stake.",
         ],
       },
       {
         heading: "Pace and culture",
         paragraphs: [
-          "A Teen Patti round takes a fraction of the time of a poker hand, which makes it more social — and, in staked play, means money moves faster. Culturally the games sit in different rooms: poker in card rooms and online tournaments, Teen Patti at festival gatherings and family tables. The app ecosystems mirror this: poker apps tend toward the competitive, [Teen Patti apps](/games) toward the casual — a casualness worth staying alert to when real money is involved.",
+          "A Teen Patti round is short: one deal, one betting sequence, then a show or everyone else packing. A hold'em hand runs through four betting rounds. The games also sit in different places: poker in card rooms and tournaments, Teen Patti at family tables, especially around Diwali. If you want to learn Teen Patti with nothing at stake, a deck and some tokens are enough; see [playing Teen Patti at home](/guides/play-teen-patti-at-home-with-cards).",
         ],
       },
     ],
     faq: [
       {
-        question: "Is Teen Patti just Indian poker?",
+        question: "Is Teen Patti the same as poker?",
         answer:
-          "The shorthand is useful but loose. The games share ancestry, but Teen Patti deals three fixed cards with no draws or community cards, prices blind play at a discount, and moves much faster than a poker hand.",
+          "No. They are related card games, but Teen Patti deals three fixed cards with no draws or shared cards, ranks a sequence above a colour, lets players bet blind, and has a single betting sequence. Poker builds a five-card hand and ranks a flush above a straight.",
       },
       {
-        question: "Why does a straight beat a flush in Teen Patti?",
+        question: "Why does a straight beat a flush in Teen Patti but not in poker?",
         answer:
-          "Three-card maths. With three cards, sequences are rarer than same-suit hands, so they rank higher — the exact reverse of five-card poker, where flushes are the rarer hand.",
+          "Because of the number of cards. Of the 22,100 three-card hands, 720 are plain sequences and 1,096 are plain colours, so the sequence is rarer. Of the 2,598,960 five-card hands, 10,200 are straights and 5,108 are flushes, so the flush is rarer. Each game ranks the rarer hand higher.",
       },
       {
-        question: "Which game involves more skill?",
+        question: "Is three of a kind a good hand in poker?",
         answer:
-          "Poker gives players more public information to reason about — community cards, multiple betting streets, position — so there is more room for technical edge. Teen Patti leans more on psychology and stake management. That difference is one reason some poker and rummy formats have been treated as skill-predominant in Indian court rulings while the position on Teen Patti differs; the legal picture varies by state and continues to evolve.",
+          "It is a middling one. In five-card poker it ranks sixth of nine and comes up about once in 47 hands. In Teen Patti a trail is the best hand and comes up about once in 425 hands.",
       },
       {
         question: "Does poker have blind play like Teen Patti?",
         answer:
-          "No. Poker's 'blinds' are just forced bets — those players still see their cards. Choosing not to look at your own cards in exchange for cheaper betting is unique to Teen Patti between the two games.",
+          "No. Poker's 'blinds' are forced bets, and those players still see their cards. Choosing not to look at your own cards in exchange for cheaper betting is unique to Teen Patti between the two games.",
+      },
+      {
+        question: "Which game involves more decisions?",
+        answer:
+          "Poker gives players more to reason about: shared cards, four betting rounds and table position. In Teen Patti the deal decides most hands, and decisions come down to staying blind or seen, the sideshow, and when to pack.",
+      },
+      {
+        question: "Is online poker or Teen Patti for money legal in India?",
+        answer:
+          "No. Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games across India, whether based on skill or chance. A home game with tokens and no cash value is a different matter. This is not legal advice.",
       },
     ],
   },
@@ -748,7 +826,7 @@ export const guides: Article[] = [
     category: "Platform Guides",
     featuredImage: "/images/blog/how-to-review-a-teen-patti-platform-safely.webp",
     publishedAt: "2026-07-17",
-    updatedAt: "2026-07-17",
+    updatedAt: "2026-12-23",
     relatedSlugs: ["what-is-teen-patti", "teen-patti-rules"],
     sections: [
       {
@@ -771,7 +849,7 @@ export const guides: Article[] = [
       {
         heading: "Step 3: Check the legal position",
         paragraphs: [
-          "Online real-money gaming is [regulated state by state in India](/blog/teen-patti-and-indian-online-gaming-awareness), and several states restrict or prohibit it. Confirm the current position where you live — not where the app claims to operate from. A platform accepting players from restricted states without any geographic controls is telling you something about its general approach to compliance.",
+          "Online money games have been [banned across India since 1 May 2026](/guides/teen-patti-legal-india-2025) under the Promotion and Regulation of Online Gaming Act, 2025, whether they are based on skill or chance. So the legal question is a simple one: does the app take money or other stakes and pay out winnings? If it does, the ban covers it, whatever the app says about where it operates from. An operator still taking payments from players in India is telling you how seriously it takes the law.",
         ],
       },
       {
@@ -783,7 +861,7 @@ export const guides: Article[] = [
       {
         heading: "Step 5: Test with nothing at stake",
         paragraphs: [
-          "If the app passes the first four steps and you proceed, start with zero commitment: explore free tables if they exist, and test any deposit path with the smallest possible amount — then test withdrawal immediately, before playing. A platform that pays out a small withdrawal promptly has passed a more meaningful test than any review can offer. One that makes withdrawal difficult at ₹100 will not improve at ₹10,000.",
+          "If the app passes the first four steps and you still want a closer look, use only free tables or practice modes, if it has them. Do not pay anything to test a platform: online money games have been banned across India since 1 May 2026.",
         ],
       },
       {
@@ -815,9 +893,9 @@ export const guides: Article[] = [
           "No. This directory's position is simple: no sideloaded APKs from forwarded links or mirror sites, ever. Tampered APKs are the single most common way fake gaming apps reach phones in India.",
       },
       {
-        question: "How can I test a platform without risking much?",
+        question: "Can I test a platform with a small deposit?",
         answer:
-          "Start with zero commitment: explore free tables if they exist, then test any deposit path with the smallest possible amount and withdraw immediately, before playing. A platform that pays a small withdrawal promptly has passed a more meaningful test than any review can offer.",
+          "No. Use only free tables or practice modes, if the app has them. Online money games have been banned across India since 1 May 2026, and an operator still taking payments from players in India is ignoring the law.",
       },
       {
         question: "Which red flags should end a review immediately?",
