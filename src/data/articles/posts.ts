@@ -2408,11 +2408,11 @@ export const posts: Article[] = [
     title: "Is DhanGame Part of the Yono Network? What's Actually Confirmed",
     seoTitle: "DhanGame & the Yono Network — Are They the Same Platform?",
     description:
-      "DhanGame and the Yono network are often searched together — but this directory lists them as separate, unrelated platforms. Here's what's confirmed about each.",
+      "DhanGame and the Yono network are often searched together — and their app files carry the same signing certificate. Here's what that shows, and what it doesn't.",
     category: "Game Comparisons",
     featuredImage: "/images/blog/dhangame-yono-network.webp",
     featuredImageAlt:
-      "Two separate network diagrams showing DhanGame as an isolated node disconnected from the connected Yono app cluster.",
+      "Illustration of user icons linked in two groups, with one icon on its own.",
     publishedAt: "2026-11-27",
     updatedAt: "2026-12-23",
     relatedSlugs: [
@@ -2422,13 +2422,13 @@ export const posts: Article[] = [
     sections: [
       {
         paragraphs: [
-          "DhanGame and \"the Yono network\" show up together in a lot of searches, which makes sense given how many similarly-built real-money card and arcade apps have launched under the Yono name this year. But in this directory's own listings, DhanGame and the Yono-branded family are tracked as separate, unrelated platforms. This page lays out exactly what's confirmed about each, and why the two keep getting searched as if they're connected.",
+          "DhanGame and \"the Yono network\" show up together in a lot of searches, which makes sense given how many similarly-built real-money card and arcade apps have launched under the Yono name this year. There is a real technical link: on 24 December 2026 we checked the DhanGame file and the files of all seven Yono-named apps listed below, and every one carried the same signing certificate. They were signed with the same key. That doesn't show who owns each brand, and we haven't found a statement from DhanGame that it belongs to a \"Yono network\". An earlier version of this page called them unrelated; that was wrong.",
         ],
       },
       {
-        heading: "DhanGame Sits Outside the Yono Family in This Directory",
+        heading: "How This Directory Lists DhanGame",
         paragraphs: [
-          "This directory groups the apps it tracks into naming families — Yono, Jaiho, and a handful of others — based on shared branding, shared domains, or the operator's own positioning. DhanGame (reachable at dhanwinplay.com, also advertised under the names Dhan Win Play and DhanWinPlay) is catalogued separately from every Yono-branded entry here. Nothing in DhanGame's own promotional material names the Yono network, and nothing in this directory's Yono-family coverage names DhanGame either. The two are tracked as unrelated platforms unless new information changes that.",
+          "This directory groups the apps it tracks into naming families — Yono, Jaiho, and a handful of others — based on shared branding, shared domains, or the operator's own positioning. DhanGame (reachable at dhanwinplay.com, also advertised under the names Dhan Win Play and DhanWinPlay) is catalogued separately from every Yono-branded entry here. Nothing in DhanGame's own promotional material names the Yono network, and nothing in this directory's Yono-family coverage names DhanGame either. We list them separately because the names, download sites and package names differ. The shared certificate is the one connection we have confirmed.",
         ],
       },
       {
@@ -2459,14 +2459,14 @@ export const posts: Article[] = [
           "A few real reasons this search pattern exists, as far as can be confirmed:",
         ],
         list: [
-          "Both DhanGame and the Yono-network apps are real-money platforms downloaded directly from the operator's own domain rather than an app-store listing, which makes them feel like the same kind of product even when they're unrelated operators.",
-          "The Yono network has published several new launches in a short window (Jeet Spin, Money Rummy, 123 Rummy, Rush Gala), which keeps \"new app + Yono\" searches active. DhanGame's own July 2026 launch likely got swept into that same search pattern by proximity, not by any confirmed connection.",
+          "Both DhanGame and the Yono-network apps are real-money platforms downloaded directly from the operator's own domain rather than an app-store listing, which makes them feel like the same kind of product whoever operates them.",
+          "The Yono network has published several new launches in a short window (Jeet Spin, Money Rummy, 123 Rummy, Rush Gala), which keeps \"new app + Yono\" searches active. DhanGame's own July 2026 launch likely got swept into that same search pattern.",
           "\"Dhanwin\" — one of DhanGame's own advertised names — and \"Yono\" are both short, generic-sounding brand words in this app category, which makes them easy to type together even without a specific reason to connect them.",
         ],
       },
       {
         paragraphs: [
-          "None of that amounts to an actual link between the two. If DhanGame's own materials ever state a Yono-network connection, or a Yono-network launch post names DhanGame, this page will be updated to match — the same standard applied to every listing in this directory.",
+          "Those reasons explain the searches. The evidence for a link is the shared certificate. If DhanGame's own materials ever state a Yono-network connection, or a Yono-network launch post names DhanGame, this page will be updated to match — the same standard applied to every listing in this directory.",
         ],
       },
       {
@@ -2480,7 +2480,7 @@ export const posts: Article[] = [
       {
         question: "Is DhanGame part of the Yono network?",
         answer:
-          "Not based on anything confirmed so far. This directory catalogues DhanGame separately from every Yono-branded app and from the other platforms reported as joining the Yono network this year (Jeet Spin, Money Rummy, 123 Rummy, Rush Gala). Nothing in DhanGame's own materials names the Yono network, and nothing in this directory's Yono-network coverage names DhanGame.",
+          "Its app file carries the same signing certificate as the seven Yono-named apps we checked on 24 December 2026, so they were signed with the same key. Common ownership isn't confirmed. This directory catalogues DhanGame separately from every Yono-branded app and from the other platforms reported as joining the Yono network this year (Jeet Spin, Money Rummy, 123 Rummy, Rush Gala). Nothing in DhanGame's own materials names the Yono network, and nothing in this directory's Yono-network coverage names DhanGame.",
       },
       {
         question: "Is \"Dhanwin\" the same as DhanGame?",
