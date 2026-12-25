@@ -28,7 +28,17 @@ export type UpcomingGame = {
 // launched 2026-11-16, Rush Gala launched 2026-11-23, and Spin Dost
 // launched 2026-12-01; all moved into the main game collection
 // (src/data/games).
-export const upcomingGames: UpcomingGame[] = [];
+export const upcomingGames: UpcomingGame[] = [
+  {
+    slug: "glow-rummy",
+    name: "Glow Rummy",
+    logo: "/images/games/glow-rummy.webp",
+    releaseDate: "2027-01-04",
+    windowStart: "08:00",
+    blurb:
+      "A new name for the new year. We can't say yet whether it includes Teen Patti: its games, link and bonus still need checking.",
+  },
+];
 
 const IST_OFFSET_MINUTES = 5 * 60 + 30;
 

@@ -112,13 +112,13 @@ export function UpcomingGameCard({ game }: UpcomingGameCardProps) {
           className="h-20 w-20 shrink-0 rounded-xl border border-slate-100 object-cover sm:h-24 sm:w-24"
         />
         <div
-          className="flex gap-2"
+          className="flex min-w-0 flex-1 gap-1.5 sm:gap-2"
           aria-hidden="true"
         >
           {units.map((u) => (
             <div
               key={u.label}
-              className="flex w-14 flex-col items-center rounded-lg border border-slate-200 bg-slate-50 py-1.5"
+              className="flex min-w-0 flex-1 flex-col sm:w-14 sm:flex-none items-center rounded-lg border border-slate-200 bg-slate-50 py-1.5"
             >
               <span className="font-display text-lg font-bold text-slate-900">
                 {mounted ? String(u.value).padStart(2, "0") : "—"}
